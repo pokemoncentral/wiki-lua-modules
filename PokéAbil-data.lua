@@ -2548,7 +2548,7 @@ t.scovillainM = { ability1 = "Spargipiccante" }
 t["0952M"] = t.scovillainM
 t.glimmoraM = { ability1 = "Adattabilità" }
 t["0970M"] = t.glimmoraM
-t.tatsugiriM = { ability1 = "Sconosciuta" }
+t.tatsugiriM = { ability1 = "Primascelta" }
 t["0978M"] = t.tatsugiriM
 t.baxcaliburM = { ability1 = "Termoscambio" }
 t["0998M"] = t.baxcaliburM
