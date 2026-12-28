@@ -28,7 +28,6 @@ local txt = require('Wikilib-strings')
 local multigen = require('Wikilib-multigen')
 local links = require('AbbrLink')
 local css = require('Css')
-local cc = require('ChooseColor')
 local machines = require("Machines-data")
 local gens = require("Gens-data")
 local moves = require("Move-data")
@@ -37,18 +36,18 @@ local moves = require("Move-data")
 local strings = {
     MAIN_BOX = [=[
 <br class="clear-all" />
-<div class="roundy pull-center text-center mw-collapsible${collapsed} width-xl-55 width-md-75 width-sm-100" style="${bg} padding: 0.5ex; padding-bottom: 0.01ex;">
-<div class="roundy text-center ${text}" style="font-weight: bold; margin-bottom: 0.5ex;">[[MT]] nelle varie generazioni</div>
+<div class="roundy pull-center text-center mw-collapsible${collapsed} width-xl-55 width-md-75 width-sm-100 bg-gradient" style="${bg} padding: 0.5ex; padding-bottom: 0.01ex;">
+<div class="roundy text-center" style="font-weight: bold; margin-bottom: 0.5ex;">[[MT]] nelle varie generazioni</div>
 <div class="mw-collapsible-content">${mtGens}
 </div></div>
 [[Categoria:Mosse Macchina]]]=],
     GEN_BOX = [=[
-<div class="roundy text-center pull-center text-small" style="${bg} width: ${wd}; padding: 0.5ex; margin-bottom: 0.5ex;">
+<div class="roundy text-center pull-center text-small bg" style="--bg: ${bg}; width: ${wd}; padding: 0.5ex; margin-bottom: 0.5ex;">
 ${listmt}${listmn}${listdt}
 </div>]=],
     LIST_BOX = [=[
-<div class="black-text" style="margin-top: 2px; font-weight: bold;">[[${kind}]] di [[${gen} generazione]]</div>
-<div class="${roundy}" style="background: #eaeaea; margin-bottom: 2px; padding: 0px 2px;">${list}</div>
+<div class="text-black" style="margin-top: 2px; font-weight: bold;">[[${kind}]] di [[${gen} generazione]]</div>
+<div class="${roundy} bg" style="--bg: #eaeaea; margin-bottom: 2px; padding: 0px 2px;">${list}</div>
 ]=],
 }
 
@@ -104,10 +103,7 @@ width è opzionale, default 65%
 
 local function MTGen(gen, width)
     return txt.interp(strings.GEN_BOX, {
-        --bg = css.horizGradLua{type = gens[gen].region},
-        bg = txt.interp("background: #{{#invoke: colore | ${color} | light}};", {
-            color = gens[gen].region,
-        }),
+        bg = css.color(gens[gen].region, "light"),
         wd = width or "65%",
         gen = gens[gen].ext,
         listmt = txt.interp(strings.LIST_BOX, {
@@ -170,10 +166,9 @@ m.MTCompatto = function(frame)
     end
 
     return txt.interp(strings.MAIN_BOX, {
-        bg = css.horizGradLua({ type = color }),
+        bg = css.gradient(color),
         collapsed = #gens > 1 and " mw-collapsed" or "",
         mtGens = table.concat(gens),
-        text = cc.forModGradBgLua(color),
     })
 end
 

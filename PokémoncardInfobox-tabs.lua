@@ -3,6 +3,7 @@
 -- con più immagini genera un gruppo di tab (vedi Template:Tabs e MediaWiki:Common.css).
 -- Chiamata dal Template:PokémoncardInfobox:
 -- {{#invoke: PokémoncardInfobox/tabs | main | bordercolor = ... | bordercolor2 = ... | size = ... }}
+-- bordercolor e bordercolor2 sono nomi di colori, come "erba gcc".
 -- Con bordercolor2 diverso da bordercolor il bordo delle etichette è sfumato
 -- fra i due colori (carte a doppio tipo).
 --
@@ -21,6 +22,7 @@ local tabs = {}
 -- stylua: ignore start
 local mw = require('mw')
 
+local css = require('Css')
 local txt = require('Wikilib-strings')
 local gccp = require("GCCPocket-data")
 -- stylua: ignore end
@@ -40,7 +42,7 @@ end
 local box = function(content)
     return table.concat({
         '<div class="width-xl-100" style="padding: 0.2em;">',
-        '<div class="roundy white-bg text-center" style="padding: 0.5em;">',
+        '<div class="roundy bg-white text-center" style="padding: 0.5em;">',
         content,
         "</div></div>",
     })
@@ -72,8 +74,11 @@ tabs.main = function(frame)
         data = conf
     end
     local size = get(conf, "size") or "180px"
-    local border = get(conf, "bordercolor")
-    local border2 = get(conf, "bordercolor2")
+    local color = function(key)
+        local name = get(conf, key)
+        return name and css.color(name)
+    end
+    local border, border2 = color("bordercolor"), color("bordercolor2")
     local labelclass = get(conf, "labelclass") or "text-center width-xl-30"
 
     -- segnala le espansioni non ancora presenti in Modulo:GCCPocket/data
@@ -189,11 +194,11 @@ tabs.main = function(frame)
         '<div class="tabs tabs-card-labels',
         grad and " tabs-grad-border" or "",
         '" style="',
-        border and table.concat({ "border-color: #", border, "; " }) or "",
+        border and table.concat({ "border-color: ", border, "; " }) or "",
         grad and table.concat({
-            "--tabs-border-grad: linear-gradient(to right, #",
+            "--tabs-border-grad: linear-gradient(to right, ",
             border,
-            ", #",
+            ", ",
             border2,
             "); ",
         }) or "",

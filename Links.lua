@@ -5,26 +5,21 @@ local l = {}
 -- stylua: ignore start
 local txt = require('Wikilib-strings')
 local tab = require('Wikilib-tables')
-local c = require("Colore-data")
+local css = require('Css')
 -- stylua: ignore end
 
 --[[
 
 Template:ColoreTipo
 
-Tipo colorato in campo colorato: il colore
-della scritta ha default #FFF, il campo il
-colore normale del tipo
+Tipo su sfondo colorato. Lo sfondo è il nome di un colore, con la tonalità:
+se manca è quello del tipo. Il testo nero o bianco lo sceglie il CSS.
 
 --]]
-l.colorType = function(type, bgColor, textColor)
+l.colorType = function(type, color, shade)
     return txt.interp(
-        '<span style="padding: 0.1ex 0.3em 0.2ex 0.3em; background: #${bg};">[[${type}|<span style="color: #${tc};">${type}</span>]]</span>',
-        {
-            type = txt.fu(type),
-            bg = bgColor or c[type].normale,
-            tc = textColor or "FFF",
-        }
+        '<span class="bg" style="--bg: ${bg}; padding: 0.1ex 0.3em 0.2ex 0.3em;">[[${type}]]</span>',
+        { type = txt.fu(type), bg = css.color(color or type, shade) }
     )
 end
 
@@ -32,68 +27,19 @@ l.color_type, l.typeColor, l.type_color = l.colorType, l.colorType, l.colorType
 
 --[[
 
-Template:Coloretipo2
-
-Tipo colorato (preceduto da 'tipo') in campo colorato:
-il colore della scritta è di default #fff,
-il campo è del colore del tipo
-
---]]
-l.colorType2 = function(type, bgColor, textColor)
-    return txt.interp(
-        '<span style="padding: 0.1ex 0.3em 0.2ex 0.3em; background: #${bgColor}">[[${type}|<span style="color: #${tc};">tipo ${type}</span>]]</span>',
-        {
-            bgColor = bgColor or c[type].normale,
-            type = txt.fu(type),
-            tc = textColor or "fff",
-        }
-    )
-end
-
-l.color_type2, l.typeColor2, l.type_color2 =
-    l.colorType2, l.colorType2, l.colorType2
-
---[[
-
 Template:Acolore
 
-Collegamento all'abilità con scritta colorata:
-il colore della scritta è di default #000
+Collegamento all'abilità con scritta nera
 
 --]]
-l.aColor = function(ability, textColor, name)
+l.aColor = function(ability, name)
     return txt.interp(
-        '[[${ability}|<span style="color:#${tc};">${name}</span>]]',
-        {
-            ability = ability,
-            tc = textColor or "000",
-            name = name or txt.fu(ability),
-        }
+        '[[${ability}|<span class="text-black">${name}</span>]]',
+        { ability = ability, name = name or txt.fu(ability) }
     )
 end
 
 l.a_color = l.aColor
-
---[[
-
-Template:catColore
-
-Collegamento alla categoria danno con scritta colorata:
-il colore è di default cat_text
-
---]]
-l.catColor = function(category, textColor)
-    local cat = txt.fu(category) or "Fisico"
-    return txt.interp(
-        '[[${cat} (categoria danno)|<span style="color: #${tc};">${cat}</span>]]',
-        {
-            cat = cat,
-            tc = textColor or c[cat .. "_text"],
-        }
-    )
-end
-
-l.cat_color = l.catColor
 
 --[[
 

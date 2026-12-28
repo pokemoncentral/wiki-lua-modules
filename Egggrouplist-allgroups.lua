@@ -58,19 +58,18 @@ to print the correct amount of group columns.
 --]]
 local makeHeader = function(group, groupsCount)
     return txt.interp(
-        [=[{| class="roundy-corners sortable pull-center text-center white-rows" style="border-spacing: 0; padding: 0.3ex; ${bg};"
+        [=[{| class="roundy-corners sortable pull-center text-center white-rows bg-gradient" style="border-spacing: 0; padding: 0.3ex; ${bg}"
 |- class="hidden-xs"
-! style="padding-top: 0.5ex; padding-bottom: 0.5ex; padding-left: 0.5ex;" | [[Elenco Pokémon secondo il Pokédex Nazionale|<span style="color:#000">#</span>]]
+! style="padding-top: 0.5ex; padding-bottom: 0.5ex; padding-left: 0.5ex;" | [[Elenco Pokémon secondo il Pokédex Nazionale|#]]
 ! class="unsortable" | <span class="hidden-xs">&nbsp;</span>
-! [[Pokémon|<span style="color:#000">Pokémon</span>]]
-! class="unsortable" | [[Tipo|<span style="color:#000">Tipo</span>]]
+! [[Pokémon]]
+! class="unsortable" | [[Tipo]]
 ${groups}]=],
         {
-            bg = css.horizGradLua({ type = group:gsub(" ", "_") .. "_uova" }),
+            bg = css.gradient(group .. " uova"),
             groups = table.concat({
-                '! [[Gruppi uova|<span style="color:#000">Primo gruppo</span>]]\n',
-                groupsCount < 2 and ""
-                    or '! [[Gruppi uova|<span style="color:#000">Altro gruppo</span>]]',
+                "! [[Gruppi uova|Primo gruppo]]\n",
+                groupsCount < 2 and "" or "! [[Gruppi uova|Altro gruppo]]",
             }),
         }
     )

@@ -38,7 +38,6 @@ local links = require('Links')
 local ms = require('MiniSprite')
 local resp = require('Resp')
 local blackabbr = require("Blackabbrev-data")
-local c = require("Colore-data")
 local pokes = require("Poké-data")
 local moves = require("Move-data")
 local groups = require("PokéEggGroup-data")
@@ -53,7 +52,7 @@ local mtdata = require("Machines-data")
 --     ======================== From Movelist-entry =======================
 ml.strings = {
 	CELLBOX = [[
-| class="black-text height-100" style="padding: 0.8ex 0.3ex;${cs}" | <div class="text-center height-100 roundy-5 vert-middle" style="${bg}; padding: 0 0.3ex;">${cnt}</div>]],
+| class="height-100" style="padding: 0.8ex 0.3ex;${cs}" | <div class="text-center height-100 roundy-5 vert-middle ${class}" style="${bg} padding: 0 0.3ex;">${cnt}</div>]],
 	CELLHEAD = [=[
 |- class="height-100"
 | class="hidden-xs" | ${num}
@@ -66,17 +65,17 @@ ml.strings = {
 	BOOLYES = '✔',
 
 	HEADERBASE = [=[
-{| class="roundy text-center white-rows roundy-footer" style="${bg}; border-spacing: 0; padding: 0.3ex;"
+{| class="roundy text-center white-rows roundy-footer bg-gradient" style="${bg} border-spacing: 0; padding: 0.3ex;"
 ! class="roundytl hidden-xs" rowspan="${rs}" | #
 ! rowspan="${rs}" colspan="2" | Pokémon
 ! class="hidden-sm" rowspan="${rs}" | Tipo
 ! class="hidden-sm" style="padding: 0 0.7ex;" rowspan="${rs}" | Gruppo uova
 ! class="roundytr" colspan="${cs}" | ]=],
 	HEADERTM = [=[
-! class="roundytop" style="background: #${bg}; min-width: 4ex; line-height: 1em;" colspan="${cs}" | [[${genl} generazione|${genr}]]<div class="text-small">${tm}</div>
+! class="roundytop bg" style="--bg: ${bg}; min-width: 4ex; line-height: 1em;" colspan="${cs}" | [[${genl} generazione|${genr}]]<div class="text-small">${tm}</div>
 ]=],
 	HEADERTUTOR = [=[
-! class="roundytop" style="background: #${bg}; min-width: 6ex;" | ${abbr}
+! class="roundytop bg" style="--bg: ${bg}; min-width: 6ex;" | ${abbr}
 ]=],
 
 	notes = {
@@ -155,15 +154,14 @@ Arguments:
 	- abbr: games abbr to add after text (optional)
 --]]
 ml.makeBox = function(text, bgcolor, bold, colspan, tt, abbr)
-	local bg = bgcolor:lower() == "fff"
-				and ""
-				or css.horizGradLua{ type = bgcolor }
+	local hasColor = bgcolor:lower() ~= "fff"
 	text = bold and table.concat{"'''", text, "'''"} or text
 	local cnt = tt and tt ~= "" and links.tt(text, tt) or text
 	return string.interp(
 		ml.strings.CELLBOX,
 		{
-			bg = bg,
+			class = hasColor and "bg-gradient" or "text-black",
+			bg = hasColor and css.gradient(bgcolor) or "",
 			cs = colspan and colspan ~= 1
 			     and ('" colspan="' .. colspan) or "",
 			cnt = abbr and table.concat{"<span>", cnt, blackabbr[abbr] or "",
@@ -175,7 +173,7 @@ end
 --     ========================== From Movelist-hf =========================
 ml.headers = function(tipo, kind, cs)
 	return string.interp(ml.strings.HEADERBASE, {
-		bg = css.horizGradLua{type = tipo},
+		bg = css.gradient(tipo),
 	    rs = kind == 'event' and 1 or 2,
 	    cs = cs,
 	})
@@ -192,7 +190,7 @@ ml.tmhlua = function(move)
 	end, ipairs)
 	local res = {
 		ml.headers(tipo, 'tm', totcs),
-		'Macchine\n|- class="white-text"\n',
+		'Macchine\n|-\n',
 	}
 	local link
 	for g = startgen, gendata.latest do
@@ -201,7 +199,7 @@ ml.tmhlua = function(move)
 		     and table.concat{'[[', tmkind, string.nFigures(tmnum, 2), ']]'}
 			 or 'Ness.'
 		table.insert(res, string.interp(ml.strings.HEADERTM, {
-			bg = c[gendata[g].region].normale,
+			bg = css.color(gendata[g].region),
 			genl = gendata[g].ext,
 			genr = gendata[g].roman,
 			tm = link,
@@ -229,11 +227,11 @@ ml.tutorhlua = function(move)
 	local tutorgames = movepokes.movetutorindexes[move] or {}
 	return table.concat{
 		ml.headers(tipo, 'tutor', #tutorgames),
-		'Gioco\n|- class="white-text"\n',
+		'Gioco\n|-\n',
 		wlib.mapAndConcat(tutorgames, function(idx)
 			local data = ml.tutorgames[idx]
 			return string.interp(ml.strings.HEADERTUTOR, {
-				bg = c[data.bg].normale,
+				bg = css.color(data.bg),
 				abbr = data.abbr,
 			})
 		end),

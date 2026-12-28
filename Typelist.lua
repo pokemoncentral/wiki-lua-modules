@@ -18,7 +18,6 @@ local form = require('Wikilib-forms')
 local list = require('Wikilib-lists')
 local oop = require('Wikilib-oop')
 local css = require('Css')
-local cc = require('ChooseColor')
 local ms = require('MiniSprite')
 local resp = require('Resp')
 local pokes = require('Poké-data')
@@ -175,25 +174,16 @@ types, to print the correct amount of type columns.
 --]]
 local makeHeader = function(type, typesCount)
     return txt.interp(
-        [=[{| class="roundy sortable pull-center text-center roundy-footer white-rows" style="border-spacing: 0; padding: 0.3ex; ${bg};"
+        [=[{| class="roundy sortable pull-center text-center roundy-footer white-rows bg-gradient" style="border-spacing: 0; padding: 0.3ex; ${bg}"
 |- class="hidden-xs"
-! class="${textcolor}" style="padding-top: 0.5ex; padding-bottom: 0.5ex; padding-left: 0.5ex;" | [[Elenco Pokémon secondo il Pokédex Nazionale|#]]
+! style="padding-top: 0.5ex; padding-bottom: 0.5ex; padding-left: 0.5ex;" | [[Elenco Pokémon secondo il Pokédex Nazionale|#]]
 ! class="unsortable" | &nbsp;
-! class="${textcolor}" | [[Pokémon]]
+! [[Pokémon]]
 ${types}]=],
         {
-            bg = css.horizGradLua({ type = type }),
-            textcolor = cc.forModGradBgLua(type),
-            types = typesCount < 2
-                    and txt.interp(
-                        [=[! class="${textcolor}" | [[Tipo]]]=],
-                        { textcolor = cc.forModGradBgLua(type) }
-                    )
-                or txt.interp(
-                    [=[! class="${textcolor}" | [[Tipo|Tipo 1]]
-! class="${textcolor}" | [[Tipo|Tipo 2]]]=],
-                    { textcolor = cc.forModGradBgLua(type) }
-                ),
+            bg = css.gradient(type),
+            types = typesCount < 2 and "! [[Tipo]]"
+                or "! [[Tipo|Tipo 1]]\n! [[Tipo|Tipo 2]]",
         }
     )
 end

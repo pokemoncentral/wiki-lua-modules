@@ -21,7 +21,6 @@ local list = require('Wikilib-lists')
 local mg = require('Wikilib-multigen')
 local oop = require('Wikilib-oop')
 local statsUtil = require('Wikilib-stats')
-local c = require("Colore-data")
 local gendata = require("Gens-data")
 local pokes = require('Poké-data')
 local stats = require('PokéStats-data')
@@ -37,6 +36,18 @@ sortNdex and makeList in Wikilib/lists
 
 --]]
 s.Entry = oop.makeClass(list.PokeLabelledEntry)
+
+-- Color names of the statistics. "pcwiki" is for the total and the average
+s.Entry.statColors = {
+    hp = "ps",
+    atk = "attacco",
+    def = "difesa",
+    spatk = "attacco-speciale",
+    spdef = "difesa-speciale",
+    spec = "speciali",
+    spe = "velocita",
+    pcwiki = "pcwiki",
+}
 
 --[[
 
@@ -99,7 +110,7 @@ values
 
 --]]
 s.Entry.printStatCell = function(stat, statName)
-    local interpData = { bg = c[statName].light }
+    local interpData = { color = s.Entry.statColors[statName] }
     if type(stat) == "number" then
         interpData.val = txt.printNumber(stat)
         interpData.latest = stat
@@ -108,7 +119,7 @@ s.Entry.printStatCell = function(stat, statName)
         interpData.latest = stat[#stat].val
     end
     return txt.interp(
-        '| style="padding: 0.3ex 0.8ex; font-weight: bolder; background: #${bg};" data-sort-value="${latest}" | ${val}',
+        '| class="bg" style="--bg: var(--c-${color}-light); padding: 0.3ex 0.8ex; font-weight: bolder;" data-sort-value="${latest}" | ${val}',
         interpData
     )
 end
@@ -190,7 +201,7 @@ s.Entry.__tostring = function(this)
     return txt.interp(
         [=[| style="padding: 0.3ex 0.8ex;" data-sort-value="${sortDex}" | ${ndex}
 | style="padding: 0.3ex 0.8ex;" data-sort-value="${sortName}" | ${ms}
-| class="black-text" style="padding: 0.3ex 0.8ex;" | [[${name}]]${form}
+| class="text-black" style="padding: 0.3ex 0.8ex;" | [[${name}]]${form}
 ${statsCells}]=],
         {
             sortDex = this.ndex or "???",
@@ -212,51 +223,51 @@ s.headers = {}
 
 -- List header
 s.headers.header = txt.interp(
-    [=[{| class="roundy-corners text-center pull-center white-rows sortable" style="border-spacing: 0; padding: 0.6ex; ${bg};"
+    [=[{| class="bg-gradient roundy-corners text-center pull-center white-rows sortable" style="border-spacing: 0; padding: 0.6ex; ${bg}"
 |-
-! class="black-text" style="padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex;" | [[Elenco Pokémon secondo il Pokédex Nazionale|#]]
+! style="padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex;" | [[Elenco Pokémon secondo il Pokédex Nazionale|#]]
 ! colspan="2" style="padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex;" | Pokémon
-! class="roundytop text-small white-text" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; background-color: #${hp};" | [[Statistiche#PS|PS]]
-! class="roundytop text-small white-text" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; background-color: #${atk};" | [[Statistiche#Attacco|Attacco]]
-! class="roundytop text-small white-text" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; background-color: #${def};" | [[Statistiche#Difesa|Difesa]]
-! class="roundytop text-small white-text" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; background-color: #${spatk};" | [[Statistiche#Attacco Speciale|Attacco Sp.]]
-! class="roundytop text-small white-text" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; background-color: #${spdef};" | [[Statistiche#Difesa Speciale|Difesa Sp.]]
-! class="roundytop text-small white-text" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; background-color: #${spe};" | [[Statistiche#Velocità|Velocità]]
-! class="roundytop text-small white-text" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; background-color: #${pcw};" | Totale
-! class="roundytop text-small white-text" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; background-color: #${pcw};" | Media]=],
+! class="bg roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: ${hp};" | [[Statistiche#PS|PS]]
+! class="bg roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: ${atk};" | [[Statistiche#Attacco|Attacco]]
+! class="bg roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: ${def};" | [[Statistiche#Difesa|Difesa]]
+! class="bg roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: ${spatk};" | [[Statistiche#Attacco Speciale|Attacco Sp.]]
+! class="bg roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: ${spdef};" | [[Statistiche#Difesa Speciale|Difesa Sp.]]
+! class="bg roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: ${spe};" | [[Statistiche#Velocità|Velocità]]
+! class="bg roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: ${pcw};" | Totale
+! class="bg roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: ${pcw};" | Media]=],
     {
-        bg = css.horizGradLua({ type = "pcwiki" }),
-        hp = c.ps.normale,
-        atk = c.attacco.normale,
-        def = c.difesa.normale,
-        spatk = c.attacco_speciale.normale,
-        spdef = c.difesa_speciale.normale,
-        spe = c.velocita.normale,
-        pcw = c.pcwiki.dark,
+        bg = css.gradient("pcwiki"),
+        hp = css.color("ps"),
+        atk = css.color("attacco"),
+        def = css.color("difesa"),
+        spatk = css.color("attacco speciale"),
+        spdef = css.color("difesa speciale"),
+        spe = css.color("velocita"),
+        pcw = css.color("pcwiki", "dark"),
     }
 )
 
 -- List header
 s.headers.firstGenHeader = txt.interp(
-    [=[{| class="roundy-corners text-center pull-center white-rows sortable" style="border-spacing: 0; padding: 0.6ex; ${bg};"
+    [=[{| class="bg-gradient roundy-corners text-center pull-center white-rows sortable" style="border-spacing: 0; padding: 0.6ex; ${bg}"
 |-
-! class="black-text" style="padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex;" | [[Elenco Pokémon secondo il Pokédex Nazionale|#]]
+! style="padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex;" | [[Elenco Pokémon secondo il Pokédex Nazionale|#]]
 ! colspan="2" style="padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex;" | Pokémon
-! class="roundytop text-small white-text" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; background-color: #${hp};" | [[Statistiche#PS|PS]]
-! class="roundytop text-small white-text" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; background-color: #${atk};" | [[Statistiche#Attacco|Attacco]]
-! class="roundytop text-small white-text" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; background-color: #${def};" | [[Statistiche#Difesa|Difesa]]
-! class="roundytop text-small white-text" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; background-color: #${spec};" | [[Statistiche#Speciali|Speciali]]
-! class="roundytop text-small white-text" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; background-color: #${spe};" | [[Statistiche#Velocità|Velocità]]
-! class="roundytop text-small white-text" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; background-color: #${pcw};" | Totale
-! class="roundytop text-small white-text" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; background-color: #${pcw};" | Media]=],
+! class="bg roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: ${hp};" | [[Statistiche#PS|PS]]
+! class="bg roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: ${atk};" | [[Statistiche#Attacco|Attacco]]
+! class="bg roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: ${def};" | [[Statistiche#Difesa|Difesa]]
+! class="bg roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: ${spec};" | [[Statistiche#Speciali|Speciali]]
+! class="bg roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: ${spe};" | [[Statistiche#Velocità|Velocità]]
+! class="bg roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: ${pcw};" | Totale
+! class="bg roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: ${pcw};" | Media]=],
     {
-        bg = css.horizGradLua({ type = "pcwiki" }),
-        hp = c.ps.normale,
-        atk = c.attacco.normale,
-        def = c.difesa.normale,
-        spec = c.speciale.normale,
-        spe = c.velocita.normale,
-        pcw = c.pcwiki.dark,
+        bg = css.gradient("pcwiki"),
+        hp = css.color("ps"),
+        atk = css.color("attacco"),
+        def = css.color("difesa"),
+        spec = css.color("speciale"),
+        spe = css.color("velocita"),
+        pcw = css.color("pcwiki", "dark"),
     }
 )
 

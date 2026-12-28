@@ -16,7 +16,6 @@ local multigen = require('Wikilib-multigen')
 local wform = require('Wikilib-forms')
 local w = require('Wikilib')
 local css = require('Css')
-local cc = require('ChooseColor')
 local gendata = require("Gens-data")
 local pokes = require("Poké-data")
 -- stylua: ignore end
@@ -99,38 +98,38 @@ cells[7], cells[8], cells[9] = cells.category, cells.category, cells.category
 local games = {}
 games[3] = [=[
 
-|- class="${textcolor}"
+|-
 ! style="min-width: 2.4em;" | [[Pokémon Rubino e Zaffiro|RZ]][[Pokémon Smeraldo|S]]
 ! style="min-width: 2.8em;" | [[Pokémon Rosso Fuoco e Verde Foglia|RFVF]]]=]
 games[4] = [=[
 
-|- class="${textcolor}"
+|-
 ! style="min-width: 2.2em;" | [[Pokémon Diamante e Perla|DP]]
 ! style="min-width: 2em;" | [[Pokémon Platino|Pt]]
 ! style="min-width: 3em;" | [[Pokémon Oro Heartgold e Argento Soulsilver|HGSS]]]=]
 games[5] = [=[
 
-|- class="${textcolor}"
+|-
 ! style="min-width: 2.2em;" | [[Pokémon Nero e Bianco|NB]]
 ! style="min-width: 3em;" | [[Pokémon Nero 2 e Bianco 2|N2B2]]]=]
 games[6] = [=[
 
-|- class="${textcolor}"
+|-
 ! style="min-width: 2.2em;" | [[Pokémon X e Y|XY]]
 ! style="min-width: 3em;" | [[Pokémon Rubino Omega e Zaffiro Alpha|ROZA]]]=]
 games[7] = [=[
 
-|- class="${textcolor}"
+|-
 ! style="min-width: 2.2em;" | [[Pokémon Sole e Luna|SL]]
 ! style="min-width: 3em;" | [[Pokémon Ultrasole e Ultraluna|USUL]]]=]
 games[8] = [=[
 
-|- class="${textcolor}"
+|-
 ! style="min-width: 2.2em;" | [[Pokémon Spada e Scudo|SpSc]]
 ! style="min-width: 3em;" | [[Pokémon Diamante Lucente e Perla Splendente|DLPS]]]=]
 -- games[9] = [=[
 --
--- |- class="${textcolor}"
+-- |-
 -- ! style="min-width: 2.2em;" | [[Pokémon Scarlatto e Violetto|SV]]]=]
 
 -- Tabella con i Pokémon baby ottenibili tramite incensi, necessaria
@@ -237,12 +236,11 @@ end
 
 -- Crea le celle dell'ultima riga degli headers
 
-local function lowrow(gen, kind, tc)
+local function lowrow(gen, kind)
     local values = {
         r = firstcell.rs[kind][gen],
         c = firstcell.cs[kind][gen],
         parent = gen > 5 and "Genitore" or "Padre",
-        textcolor = tc,
     }
 
     kind = (kind == "tm" and gen < 7) and "tmhm" or kind
@@ -289,8 +287,8 @@ local function header(pars, kind)
     return txt.interp(
         [=[
 <div class="text-center max-width-xl-100">
-<div class="roundy text-center inline-block max-width-xl-100" style="${bg} padding: 0.2em;">
-<div class="flex-row-center-around flex-wrap ${textcolor}" style="padding: 0.5ex;">
+<div class="roundy text-center inline-block max-width-xl-100 bg-gradient" style="${bg} padding: 0.2em;">
+<div class="flex-row-center-around flex-wrap" style="padding: 0.5ex;">
 <div><span class="big-font"><span class="big-font">'''${gentitle}&nbsp;generazione'''</span></span></div>
 <div class="text-center" style="font-weight: bold; padding: 0.5ex;">
 <div class="small-font" style="margin-top: 0.5ex;">Altre&nbsp;generazioni:</div>
@@ -299,14 +297,13 @@ local function header(pars, kind)
 </div>
 <div style="overflow-x: auto; margin: 0 0.3ex;">
 {| class="white-rows max-width-xl-100 width-xl-100 no-border-spacing" style="margin-top: 0; background: transparent;"
-|- class="text-center ${textcolor}"
+|- class="text-center"
 ${low_row}]=],
         {
-            textcolor = cc.forModGradBgLua(tipo1, tipo2),
-            bg = css.horizGradLua({ type1 = tipo1, type2 = tipo2 }),
+            bg = css.gradient(tipo1, tipo2),
             gentitle = string.fu(gendata[genh].ext),
             links = d.oldgenslinks(genh, genp, kind, poke),
-            low_row = lowrow(genh, kind, cc.forModGradBgLua(tipo1, tipo2)),
+            low_row = lowrow(genh, kind),
         }
     )
 end
@@ -314,14 +311,13 @@ end
 -- Genera i footer, chiamata da tutti i footer
 
 local function footer(pars, kind)
-    local tipo1, tipo2 = pars[2] or "Sconosciuto", pars[3] or "Sconosciuto"
     local form = string.lower(pars.form or "none")
     local genf, genp = tonumber(pars[4]) or 0, tonumber(pars[5]) or 0
     local poke = pars[1] or ""
     return txt.interp(
         [=[
 |}</div>
-<div class="text-left small-font ${textcolor}" style="line-height: 1em; padding: 0 0.5ex 1ex;">
+<div class="text-left small-font" style="line-height: 1em; padding: 0 0.5ex 1ex;">
 ${kindrows}
 *Il '''grassetto''' indica una mossa che ha il [[bonus di tipo]] quando viene usata da un ${poke}.
 *Il ''corsivo'' indica una mossa che ha il bonus di tipo solo quando viene usata da un${form} di ${poke}.${last}
@@ -329,7 +325,6 @@ ${kindrows}
 </div>
 </div>]=],
         {
-            textcolor = cc.forModGradBgLua(tipo1, tipo2),
             kindrows = rowf(kind, genf, poke),
             poke = poke,
             form = txt.interp(rowsf.forms[form], { poke = poke }) or "",
@@ -352,12 +347,12 @@ d.levelhLGPE = function(frame)
     return txt.interp(
         [=[
 <div class="text-center max-width-xl-100">
-<div class="roundy text-center inline-block max-width-xl-100" style="${bg} padding: 0.2em;">
-<div class="flex-row-center-around flex-wrap" style="padding: 0.5ex;"><div class="big-font"><span class="big-font ${textcolor}">'''Settima&nbsp;generazione: [[Pokémon: Let's Go, Pikachu! e Let's Go, Eevee!|LGPE]]'''</span></div>
+<div class="roundy text-center inline-block max-width-xl-100 bg-gradient" style="${bg} padding: 0.2em;">
+<div class="flex-row-center-around flex-wrap" style="padding: 0.5ex;"><div class="big-font"><span class="big-font">'''Settima&nbsp;generazione: [[Pokémon: Let's Go, Pikachu! e Let's Go, Eevee!|LGPE]]'''</span></div>
 </div>
 <div style="overflow-x: auto; margin: 0 0.3ex;">
 {| class="white-rows max-width-xl-100 width-xl-100 no-border-spacing" style="margin-top: 0; background: transparent;"
-|- class="text-center ${textcolor}"
+|- class="text-center"
 ! colspan="2" | [[Livello|Lv.]]
 ! [[Mossa]]
 ! [[Tipo]]
@@ -366,8 +361,7 @@ d.levelhLGPE = function(frame)
 ! [[Statistiche#Precisione|Prec.]]
 ! [[PP]]]=],
         {
-            textcolor = cc.forModGradBgLua(tipo1, tipo2),
-            bg = css.horizGradLua({ type1 = tipo1, type2 = tipo2 }),
+            bg = css.gradient(tipo1, tipo2),
         }
     )
 end
@@ -382,8 +376,8 @@ d.levelhLPA = function(frame)
     return txt.interp(
         [=[
 <div class="text-center max-width-xl-100">
-<div class="roundy text-center inline-block max-width-xl-100" style="${bg} padding: 0.2em;">
-<div class="flex-row-center-around flex-wrap ${textcolor}" style="padding: 0.5ex;">
+<div class="roundy text-center inline-block max-width-xl-100 bg-gradient" style="${bg} padding: 0.2em;">
+<div class="flex-row-center-around flex-wrap" style="padding: 0.5ex;">
 <div class="big-font"><span class="big-font">'''Ottava&nbsp;generazione: [[Leggende Pokémon: Arceus|LPA]]'''</span></div>
 <div class="text-center" style="font-weight: bold; padding: 0.5ex;">
 <div class="small-font" style="margin-top: 0.5ex;">Altre&nbsp;generazioni:</div>
@@ -392,7 +386,7 @@ d.levelhLPA = function(frame)
 </div>
 <div style="overflow-x: auto; margin: 0 0.3ex;">
 {| class="white-rows max-width-xl-100 width-xl-100 no-border-spacing" style="margin-top: 0; background: transparent;"
-|- class="text-center ${textcolor}"
+|- class="text-center"
 ! colspan="2" | [[Livello|Lv.]]
 ! rowspan="2" | [[Mossa]]
 ! rowspan="2" | [[Tipo]]
@@ -400,18 +394,17 @@ d.levelhLPA = function(frame)
 ! rowspan="2" | [[Potenza|Pot.]]
 ! rowspan="2" | [[Statistiche#Precisione|Prec.]]
 ! rowspan="2" | [[PP]]
-|- class="${textcolor}"
+|-
 ! Imp
 ! Master ]=],
         {
-            textcolor = cc.forModGradBgLua(pokedata.type1, pokedata.type2),
             links = d.oldgenslinks(
                 8,
                 genUtils.getGen.ndex(pokedata.ndex),
                 "level",
                 pokedata.name
             ),
-            bg = css.horizGradLua(pokedata),
+            bg = css.gradient(pokedata.type1, pokedata.type2),
         }
     )
 end
@@ -430,12 +423,12 @@ d.tmhLGPE = function(frame)
     return txt.interp(
         [=[
 <div class="text-center max-width-xl-100">
-<div class="roundy text-center inline-block max-width-xl-100" style="${bg} padding: 0.2em;">
-<div class="flex-row-center-around flex-wrap" style="padding: 0.5ex;"><div class="big-font"><span class="big-font ${textcolor}">'''Settima&nbsp;generazione: [[Pokémon: Let's Go, Pikachu! e Let's Go, Eevee!|LGPE]]'''</span></div>
+<div class="roundy text-center inline-block max-width-xl-100 bg-gradient" style="${bg} padding: 0.2em;">
+<div class="flex-row-center-around flex-wrap" style="padding: 0.5ex;"><div class="big-font"><span class="big-font">'''Settima&nbsp;generazione: [[Pokémon: Let's Go, Pikachu! e Let's Go, Eevee!|LGPE]]'''</span></div>
 </div>
 <div style="overflow-x: auto; margin: 0 0.3ex;">
 {| class="white-rows max-width-xl-100 width-xl-100 no-border-spacing" style="margin-top: 0; background: transparent;"
-|- class="text-center ${textcolor}"
+|- class="text-center"
 ! [[MT]]
 ! [[Mossa]]
 ! [[Tipo]]
@@ -444,8 +437,7 @@ d.tmhLGPE = function(frame)
 ! [[Statistiche#Precisione|Prec.]]
 ! [[PP]]]=],
         {
-            textcolor = cc.forModGradBgLua(tipo1, tipo2),
-            bg = css.horizGradLua({ type1 = tipo1, type2 = tipo2 }),
+            bg = css.gradient(tipo1, tipo2),
         }
     )
 end
@@ -475,8 +467,8 @@ d.tutorhLPA = function(frame)
     return txt.interp(
         [=[
 <div class="text-center max-width-xl-100">
-<div class="roundy text-center inline-block max-width-xl-100" style="${bg} padding: 0.2em;">
-<div class="flex-row-center-around flex-wrap ${textcolor}" style="padding: 0.5ex;">
+<div class="roundy text-center inline-block max-width-xl-100 bg-gradient" style="${bg} padding: 0.2em;">
+<div class="flex-row-center-around flex-wrap" style="padding: 0.5ex;">
 <div class="big-font"><span class="big-font">'''Ottava&nbsp;generazione: [[Leggende Pokémon: Arceus|LPA]]'''</span></div>
 <div class="text-center" style="font-weight: bold; padding: 0.5ex;">
 <div class="small-font" style="margin-top: 0.5ex;">Altre&nbsp;generazioni:</div>
@@ -485,7 +477,7 @@ d.tutorhLPA = function(frame)
 </div>
 <div style="overflow-x: auto; margin: 0 0.3ex;">
 {| class="white-rows max-width-xl-100 width-xl-100 no-border-spacing" style="margin-top: 0; background: transparent;"
-|- class="text-center ${textcolor}"
+|- class="text-center"
 ! colspan = "1" | &nbsp;[[Videogiochi Pokémon|Gioco]]&nbsp;
 ! [[Mossa]]
 ! [[Tipo]]
@@ -494,7 +486,6 @@ d.tutorhLPA = function(frame)
 ! [[Statistiche#Precisione|Prec.]]
 ! [[PP]]]=],
         {
-            textcolor = cc.forModGradBgLua(pokedata.type1, pokedata.type2),
             links = d.oldgenslinks(
                 8,
                 genUtils.getGen.ndex(pokedata.ndex),
@@ -502,7 +493,7 @@ d.tutorhLPA = function(frame)
                 pokedata.name
             ),
 
-            bg = css.horizGradLua(pokedata),
+            bg = css.gradient(pokedata.type1, pokedata.type2),
         }
     )
 end
@@ -545,7 +536,7 @@ d.levelfLPA = function(frame)
     return txt.interp(
         [=[
 |}</div>
-<div class="text-left small-font ${textcolor}" style="line-height: 1em; padding: 0 0.5ex 1ex;">
+<div class="text-left small-font" style="line-height: 1em; padding: 0 0.5ex 1ex;">
 ${kindrows}
 *Il '''grassetto''' indica una mossa che ha il [[bonus di tipo]] quando viene usata da un ${poke}.
 *Il ''corsivo'' indica una mossa che ha il bonus di tipo solo quando viene usata da un'evoluzione o una [[Differenze di forma|forma alternativa]] di ${poke}
@@ -553,7 +544,6 @@ ${kindrows}
 </div>
 </div>]=],
         {
-            textcolor = cc.forModGradBgLua(pokedata.type1, pokedata.type2),
             kindrows = rowf("level", genf, pokedata.name),
             poke = pokedata.name,
         }
@@ -596,7 +586,7 @@ d.tutorfLPA = function(frame)
     return txt.interp(
         [=[
 |}</div>
-<div class="text-left small-font ${textcolor}" style="line-height: 1em; padding: 0 0.5ex 1ex;">
+<div class="text-left small-font" style="line-height: 1em; padding: 0 0.5ex 1ex;">
 ${kindrows}
 *Il '''grassetto''' indica una mossa che ha il [[bonus di tipo]] quando viene usata da un ${poke}.
 *Il ''corsivo'' indica una mossa che ha il bonus di tipo solo quando viene usata da un'evoluzione o una [[Differenze di forma|forma alternativa]] di ${poke}
@@ -604,7 +594,6 @@ ${kindrows}
 </div>
 </div>]=],
         {
-            textcolor = cc.forModGradBgLua(pokedata.type1, pokedata.type2),
             kindrows = rowf("tutor", genf, pokedata.name),
             poke = pokedata.name,
         }

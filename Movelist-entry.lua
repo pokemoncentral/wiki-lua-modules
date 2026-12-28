@@ -15,7 +15,6 @@ local lib = require('Wikilib-learnlists')
 local ms = require('MiniSprite')
 local links = require('Links')
 local css = require('Css')
-local cc = require('ChooseColor')
 local resp = require('Resp')
 local gendata = require("Gens-data")
 local blackabbr = require("Blackabbrev-data")
@@ -71,7 +70,7 @@ end)
 
 -- Strings for printing
 entry.strings = {
-    CELLBOX = [[| class="${textcolor} height-100" style="padding: 0.8ex 0.3ex;${cs}" | <div class="text-center height-100 roundy-5 vert-middle" style="${bg}; padding: 0 0.3ex;">${cnt}</div>]],
+    CELLBOX = [[| class="height-100" style="padding: 0.8ex 0.3ex;${cs}" | <div class="text-center height-100 roundy-5 vert-middle ${class}" style="${bg} padding: 0 0.3ex;">${cnt}</div>]],
 }
 
 -- Sorted background colors of tutor cells
@@ -89,7 +88,7 @@ entry.tutorCellsColors = {
     "rubinoomega",
     "sole",
     "ultrasole",
-    "lgpikachu",
+    "lgp",
     "spada",
     "isolaarmatura",
     "diamantelucente",
@@ -213,19 +212,12 @@ Arguments:
 	- abbr: games abbr to add after text (optional)
 --]]
 entry.makeBox = function(text, bgcolor, bold, colspan, tt, abbr)
-    local bg = bgcolor:lower() == "fff" and ""
-        or css.horizGradLua({ type = bgcolor })
+    local hasColor = bgcolor:lower() ~= "fff"
     text = bold and table.concat({ "'''", text, "'''" }) or text
     local cnt = tt and tt ~= "" and links.tt(text, tt) or text
-    local tc
-    if bgcolor:lower() == "fff" then
-        tc = "black-text"
-    else
-        tc = cc.forModGradBgLua(bgcolor)
-    end
     return txt.interp(entry.strings.CELLBOX, {
-        bg = bg,
-        textcolor = tc,
+        class = hasColor and "bg-gradient" or "text-black",
+        bg = hasColor and css.gradient(bgcolor) or "",
         cs = colspan and colspan ~= 1 and ('" colspan="' .. colspan) or "",
         cnt = abbr and table.concat({
             "<span>",
@@ -241,7 +233,7 @@ end
 Table of functions that maps a single value (i.e: one argument of the module) to
 a cell, depending on the kind of the movelist.
 It's actually a wrapper for makeBox that changes the text depending on kind,
-chooses text color (often black) and chooses between tt and abbr.
+and chooses between tt and abbr.
 Parameters are named because of many possible nil:
 	- data: the value of the parameter as passed to the module
 	- bg: the bg color

@@ -26,9 +26,7 @@ local statsUtil = require('Wikilib-stats')
 local multigen = require('Wikilib-multigen')
 local w = require('Wikilib')
 local css = require('Css')
-local cc = require('ChooseColor')
 local alt = require("AltForms-data")
-local c = require("Colore-data")
 local gendata = require("Gens-data")
 local pokes = require('Poké-data')
 local stats = require("PokéStats-data")
@@ -45,7 +43,8 @@ local statNames = {
     spe = "Velocità",
 }
 
--- Mapping of stat keys to URL fragments in 'Statistiche' page
+-- Mapping of stat keys to URL fragments in 'Statistiche' page. They are also the
+-- names of the stat colors
 local statLinks = mw.clone(statNames)
 statLinks.spatk = "Attacco_Speciale"
 statLinks.spdef = "Difesa_Speciale"
@@ -62,7 +61,7 @@ local strings = {
 ${box}
 </div>]],
 
-    boxStats = [=[{| class="roundy text-center${align}${width} ${textcolor}" style="border-spacing: 0 0.3ex; padding: 0.3ex 0.5ex; font-weight: bolder; ${bg};"
+    boxStats = [=[{| class="bg-gradient roundy text-center${align}${width}" style="border-spacing: 0 0.3ex; padding: 0.3ex 0.5ex; font-weight: bolder; ${bg}"
 ! colspan="2" ${rs}style="padding: 0.3ex 0.8ex;" | Statistiche base${values}
 ${stats}
 |-
@@ -100,7 +99,7 @@ ${stats}
 
     oldValueFooter = [=[
 
-* La statistica <span style="background: #${stat_color}; padding: 0 0.3ex;">${stat}</span> di questo Pokémon ${when} era pari a '''${old_value}'''.]=],
+* La statistica <span class="bg" style="--bg: ${stat_color}; padding: 0 0.3ex;">${stat}</span> di questo Pokémon ${when} era pari a '''${old_value}'''.]=],
 
     singleGenFooter = [=[in [[${gen} generazione]]]=],
     beforeGenFooter = [=[prima della [[${gen} generazione]]]=],
@@ -110,17 +109,17 @@ ${stats}
 
 * Le statistiche di questo Pokémon sono cambiate nel corso delle generazioni. Tutti i valori sono disponibili [[Elenco Pokémon per statistiche base|qui]].]=],
 
-    statBar = [=[<div class="roundyright text-left" style="width: calc(1em + ${width}%); color: #${dark}; ${bg};">'''${val}'''</div>]=],
+    statBar = [=[<div class="bg-gradient roundyright text-left" style="width: calc(1em + ${width}%); color: ${dark}; ${bg}">'''${val}'''</div>]=],
 
     statBounds = [=[
 
 | class="hidden-xs" | &nbsp;
-| class="${rleft}text-small hidden-xs black-text" style="padding: 0.3ex 0.8ex; white-space: nowrap; background: #${bg};" | ${min50}—${max50}
-| class="${rright}text-small hidden-xs black-text" style="padding: 0.3ex 0.8ex; white-space: nowrap; background: #${bg};" | ${min100}—${max100}]=],
+| class="${rleft}text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: ${bg};" | ${min50}—${max50}
+| class="${rright}text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: ${bg};" | ${min100}—${max100}]=],
 
     statRow = [=[|-
-| ${rleft}style="width: 5.5em; padding: 0.3ex 0.8ex; background: #${light};" | [[Statistiche#${link}|<span style="color: #${normale};">${stat}</span>]]
-| ${rright}style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; background: #${light};" | ${statBar}${bounds}]=],
+| class="${rleft}bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: ${light};" | [[Statistiche#${link}|<span style="color: ${normale};">${stat}</span>]]
+| class="${rright}bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: ${light};" | ${statBar}${bounds}]=],
 
     totalLink = [=[<div class="flex flex-nowrap flex-row flex-main-start flex-items-center">${tot}<span class="text-small text-center" style="margin-left: 2ex;">[[:Categoria:Pokémon con statistiche base totali di ${tot}|Altri Pokémon con questo totale]]</span></div>]=],
 }
@@ -275,6 +274,7 @@ The interpretation of the generation is:
 --]]
 local statRow = function(stat, value, gen, roundyness)
     local computeBounds = genUtil.isValidGen(gen)
+    local light = css.color(statLinks[stat], "light")
 
     --[[
         Interpolation values for basic case,
@@ -286,12 +286,12 @@ local statRow = function(stat, value, gen, roundyness)
 
     if roundyness then
         local edge = roundyness:sub(1, 1)
-        roundy.left = table.concat({ 'class="roundy', edge, 'l" ' })
-        roundy.right = table.concat({ 'class="roundy', edge, 'r" ' })
+        roundy.left = table.concat({ "roundy", edge, "l " })
+        roundy.right = table.concat({ "roundy", edge, "r " })
 
         if computeBounds then
-            roundy.boundsLeft = table.concat({ "roundy", edge, "l " })
-            roundy.boundsRight = table.concat({ "roundy", edge, "r " })
+            roundy.boundsLeft = roundy.left
+            roundy.boundsRight = roundy.right
         end
     end
 
@@ -302,7 +302,7 @@ local statRow = function(stat, value, gen, roundyness)
         if value == 1 then
             interpVal = {
                 rleft = roundy.boundsLeft,
-                bg = c[stat].light,
+                bg = light,
                 min50 = 1,
                 max50 = 1,
                 rright = roundy.boundsRight,
@@ -322,7 +322,7 @@ local statRow = function(stat, value, gen, roundyness)
             --]]
             interpVal = {
                 rleft = roundy.boundsLeft,
-                bg = c[stat].light,
+                bg = light,
                 min50 = calcStat(0, value, 0, 50, 0.9),
                 max50 = calcStat(maxIV, value, maxEV, 50, 1.1),
                 rright = roundy.boundsRight,
@@ -336,9 +336,9 @@ local statRow = function(stat, value, gen, roundyness)
 
     return txt.interp(strings.statRow, {
         rleft = roundy.left,
-        light = c[stat].light,
+        light = light,
         link = statLinks[stat],
-        normale = c[stat].normale,
+        normale = css.color(statLinks[stat]),
         stat = statNames[stat],
         rright = roundy.right,
         statBar = s.statBarLua(stat, value),
@@ -358,7 +358,7 @@ local makeStatFooterLines = function(stat, values)
     for k, v in ipairs(spans) do ---@diagnostic disable-line: param-type-mismatch
         if k < #spans then -- the last value shouldn't be in the footer
             local interpVal = {
-                stat_color = c[stat].normale,
+                stat_color = css.color(statLinks[stat]),
                 stat = statLinks[stat]:gsub("_", " "),
                 old_value = v.val,
             }
@@ -522,8 +522,8 @@ Prints a statistics box. Arguments are named:
             multiple computations. Completely
             optional, if not passed will be
             computed from the passed stats.
-    - types: table of type names, in a format
-            accepted by css module
+    - types: table of type names, with keys type1
+            and type2. The latter is optional.
     - align: alignemnt of the table. One of
             'center', 'left' or 'right'
     - gen: generation, used for statistics min-max
@@ -567,11 +567,7 @@ s.boxStats = function(args)
     local interpVal = {
         align = align == "left" and "" or " pull-" .. align,
         width = " width-xl-30 width-md-50 width-sm-60 width-xs-100",
-        textcolor = cc.forModGradBgLua(
-            types["type1"] or "pcwiki",
-            types["type2"] or types["type1"] or "pcwiki"
-        ),
-        bg = css.horizGradLua(types),
+        bg = css.gradient(types.type1 or "pcwiki", types.type2),
         rs = "",
         values = "",
         stats = w.mapAndConcat(statRows, "\n", function(stat, index)
@@ -650,10 +646,11 @@ relatively to 255.
 
 --]]
 s.statBarLua = function(stat, value)
+    local color = statLinks[stat] or stat
     return txt.interp(strings.statBar, {
         width = value / 270 * 100,
-        bg = css.horizGradLua({ type = stat }),
-        dark = c[stat].dark,
+        bg = css.gradient(color),
+        dark = css.color(color, "dark"),
         val = txt.printNumber(value),
     })
 end
@@ -879,7 +876,6 @@ s.statsBox = function(frame)
         spec = p.spec,
     }
     p.types = {
-        type = p.type,
         type1 = p.type1 or p.type,
         type2 = p.type2,
     }

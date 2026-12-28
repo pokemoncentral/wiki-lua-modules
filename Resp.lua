@@ -223,9 +223,8 @@ r.twoTypeBoxesLua = function(type1, type2, pdfs, bp, classes, styles, concat)
     type1 = string.fu(string.trim(type1 or 'Sconosciuto'))
     type2 = hasTwoTypes and string.fu(string.trim(type2))
 
-    local box1 = {type1, type1, type1, pdfs, classes, styles, 'FFF'}
-    local box2 = hasTwoTypes and {type2, type2, type2, pdfs, classes, styles,
-        'FFF'}
+    local box1 = {type1, type1, type1, pdfs, classes, styles}
+    local box2 = hasTwoTypes and {type2, type2, type2, pdfs, classes, styles}
 	return r.twoBoxesLua(box1, box2, bp, concat)
 end
 r.two_type_boxes_lua = r.twoTypeBoxesLua
@@ -262,9 +261,9 @@ r.twoEggBoxesLua = function(egg1, egg2, pdfs, bp, classes, styles, concat)
     egg2 = hasTwoEggs and string.fu(string.trim(egg2))
 
     local box1 = {egg1, egg1 .. ' (gruppo uova)', egg1 .. '_uova', pdfs,
-        classes, styles, 'FFF'}
+        classes, styles}
     local box2 = hasTwoEggs and {egg2, egg2 .. ' (gruppo uova)',
-        egg2 .. '_uova', pdfs, classes, styles, 'FFF'}
+        egg2 .. '_uova', pdfs, classes, styles}
 	return r.twoBoxesLua(box1, box2, bp, concat)
 end
 r.two_egg_boxes_lua = r.twoEggBoxesLua

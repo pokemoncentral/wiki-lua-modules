@@ -439,6 +439,51 @@ css.print_classes = css.printClasses
 css.printStyles = parser.printStyles
 css.print_styles = css.printStyles
 
+--[[
+
+The CSS variable of a color, from MediaWiki:Stili.css. An unknown name gives
+the color of "sconosciuto". Lua only. Arguments:
+
+- name: a color name, with any mix of capitals, spaces, underscores and
+    accents, or a hexadecimal without "#".
+- shade: "light" or "dark". Optional, defaults to the normal shade.
+- known: true for a name written in a module, which cannot be wrong. It leaves
+    out the color for unknown names, so a page with thousands of colors stays
+    under the size limit of MediaWiki. Optional, defaults to false.
+
+--]]
+css.color = function(name, shade, known)
+    -- "999" is the type of a glitch Pokémon, not a grey
+    if
+        name ~= "999"
+        and (name:match("^%x%x%x$") or name:match("^%x%x%x%x%x%x$"))
+    then
+        return "#" .. name
+    end
+    shade = (shade and shade ~= "normale") and "-" .. shade or ""
+    local slug = mw.getCurrentFrame():callParserFunction("#slug", "c " .. name)
+    local unknown = known and "" or ", var(--c-sconosciuto" .. shade .. ")"
+    return "var(--" .. slug .. shade .. unknown .. ")"
+end
+
+--[[
+
+The gradient of one or two colors, as CSS variables for an element with class
+"bg-gradient" or "bg-radial". The CSS also picks black or white text, so none
+has to be set. One color goes from its light to its normal shade. Lua only.
+
+--]]
+css.gradient = function(name1, name2)
+    local color1, color2 = css.color(name1), css.color(name2 or name1)
+    if color1 == color2 then
+        color1 = css.color(name1, "light")
+    end
+    return txt.interp("--gradient: ${color1}, ${color2};", {
+        color1 = color1,
+        color2 = color2,
+    })
+end
+
 -- First uppercase aliases
 for name, funct in pairs(css) do
     css[txt.fu(name)] = funct

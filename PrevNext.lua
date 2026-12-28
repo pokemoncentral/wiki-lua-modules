@@ -15,8 +15,8 @@ template:PrevNext.
 
 Arguments are (in Italian, copied from the template):
     - colorscheme: colore, preso dal [[Modulo:Colorscheme|colorscheme]]
-    - color e color2: per usare colori del [[Modulo:Colore|modulo colore]]
-                      invece di quelli del colorscheme (facoltativo il secondo)
+    - color e color2: nomi di colori da usare invece del
+                      colorscheme (facoltativo il secondo)
     - prev: elemento precedente, da omettere se non presente
     - prevlink: se deve linkare da un'altra parte (facoltativo)
     - prevspr: se va mostrato un MiniSprite, numero di Dex di quest'ultimo
@@ -53,13 +53,13 @@ local sup = require("Sup-data")
 p.strings = {
     MAIN_BOX = [=[
 <div style="padding: 0.3em 0;">
-<div class="flex flex-row flex-wrap flex-items-stretch flex-main-stretch roundy text-center black-text" style="padding: 0.2em; ${bg}">${prevbox}${middlebox}${nextbox}</div></div>]=],
+<div class="flex flex-row flex-wrap flex-items-stretch flex-main-stretch roundy text-center bg-gradient text-black" style="padding: 0.2em; ${bg}">${prevbox}${middlebox}${nextbox}</div></div>]=],
     SIDE_BOX = [=[
 <div class="width-xl-30 ${class1}" style="padding: 0.2em;">
 <div class="flex flex-row flex-wrap flex-items-center flex-main-center roundy height-100 ${class2}" style="padding: 0.2em;">${content}</div></div>]=],
     MIDDLE_BOX = [=[
 <div class="width-xl-30 width-sm-100" style="padding: 0.2em;">
-<div class="flex flex-row flex-items-center flex-main-center roundy white-bg height-100" style="padding: 0.2em;">${imgpre}${list}${imgpost}</div></div>]=],
+<div class="flex flex-row flex-items-center flex-main-center roundy bg-white height-100" style="padding: 0.2em;">${imgpre}${list}${imgpost}</div></div>]=],
     PREV_CONTENT = [=[
 <div class="width-xl-100">[[${link}|&larr;]]${spr}${bag}&nbsp;[[${link}|${name}]]${sup}</div>]=],
     NEXT_CONTENT = [=[
@@ -101,7 +101,7 @@ Arguments:
 p.sideBox = function(presence, content)
     return txt.interp(p.strings.SIDE_BOX, {
         class1 = presence and "width-sm-100" or "hidden-sm",
-        class2 = presence and "white-bg" or "hidden-xl",
+        class2 = presence and "bg-white" or "hidden-xl",
         content = presence and content,
     })
 end
@@ -194,8 +194,13 @@ interface.
 
 --]]
 p.PrevNextLua = function(args)
-    local bgargs = args.color and { type = args.color, type2 = args.color2 }
-        or { colorscheme = args.colorscheme or "pcwiki" }
+    local bg = args.color and css.gradient(args.color, args.color2)
+        or txt.interp("--gradient: var(--${slug});", {
+            slug = mw.getCurrentFrame():callParserFunction(
+                "#slug",
+                "scheme " .. (args.colorscheme or "pcwiki")
+            ),
+        })
     local prevpresence = args.prev and args.prev ~= "Nessuna"
     local nextpresence = args.next and args.next ~= "Nessuna"
     local listlink = txt.interp("[[${link}|${name}]]", {
@@ -233,7 +238,7 @@ p.PrevNextLua = function(args)
         sup2 = args.nextsup2,
     })
     return txt.interp(p.strings.MAIN_BOX, {
-        bg = css.horizGradLua(bgargs),
+        bg = bg,
         prevbox = p.sideBox(prevpresence, prevcontent),
         nextbox = p.sideBox(nextpresence, nextcontent),
         middlebox = p.middleBox(listlink, args.img),

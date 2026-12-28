@@ -12,26 +12,24 @@ local txt = require('Wikilib-strings')
 local multigen = require('Wikilib-multigen')
 local mlentry = require('Movelist-entry')
 local css = require('Css')
-local c = require("Colore-data")
 local gendata = require("Gens-data")
 local moves = require("Move-data")
 local mtdata = require("Machines-data")
-local cc = require('ChooseColor')
 -- stylua: ignore end
 
 -- Tabelle dati
 
 j.strings = {
     HEADERBASE = [=[
-{| class="roundy text-center white-rows roundy-footer no-border-spacing" style="${bg}; padding: 0.3em;"
-|- class="${textcolor}"
+{| class="roundy text-center white-rows roundy-footer no-border-spacing bg-gradient" style="${bg} padding: 0.3em;"
+|-
 ! class="roundytl hidden-xs" rowspan="${rs}" | #
 ! rowspan="${rs}" colspan="2" | Pokémon
 ! class="hidden-sm" rowspan="${rs}" | Tipo
 ! class="hidden-sm" style="padding: 0 0.7ex;" rowspan="${rs}" | Gruppo Uova
 ! class="roundytr" colspan="${cs}" | ]=],
     HEADERTM = [=[
-! class="roundytop ${textcolor}" style="background: #${bg}; min-width: 4ex; line-height: 1em; position: sticky; top: 0; z-index: 10;" colspan="${cs}" | [[${genl} generazione|${genr}]]<div class="text-small">${tm}</div>
+! class="roundytop bg" style="--bg: ${bg}; min-width: 4ex; line-height: 1em; position: sticky; top: 0; z-index: 10;" colspan="${cs}" | [[${genl} generazione|${genr}]]<div class="text-small">${tm}</div>
 ]=],
 }
 
@@ -64,8 +62,7 @@ games[4] =
     { { "DP", "diamante" }, { "Pt", "platino" }, { "HGSS", "heartgold" } }
 games[5] = { { "NB", "nero" }, { "N2B2", "nero2" } }
 games[6] = { { "XY", "x" }, { "RΩZα", "rubinoomega" } }
-games[7] =
-    { { "SL", "sole" }, { "USUL", "ultrasole" }, { "LGPE", "lgpikachu" } }
+games[7] = { { "SL", "sole" }, { "USUL", "ultrasole" }, { "LGPE", "lgp" } }
 games[8] = {
     { "SpSc", "spada" },
     { "IA", "isolaarmatura" },
@@ -84,17 +81,16 @@ local cells = {}
 
 cells.level = function(gen)
     local str =
-        '! class="roundytop ${textcolor}" style="background: #${bg}; min-width: 4ex; position: sticky; top: 0; z-index: 10;" colspan="${cs}" | [[${genl} generazione|${genr}]]\n'
+        '! class="roundytop bg" style="--bg: ${bg}; min-width: 4ex; position: sticky; top: 0; z-index: 10;" colspan="${cs}" | [[${genl} generazione|${genr}]]\n'
     local row = {}
     for a = gen, gendata.latest do
         table.insert(
             row,
             txt.interp(str, {
-                bg = c[gendata[a].region].normale,
+                bg = css.color(gendata[a].region),
                 genl = gendata[a].ext,
                 genr = gendata[a].roman,
                 cs = mlentry.maxCellsNumber[a],
-                textcolor = cc.forModBgLua(gendata[a].region),
             })
         )
     end
@@ -105,7 +101,7 @@ end
 
 cells.tm = function(gen, tms)
     local str =
-        '! class="roundytop ${textcolor}" style="background: #${bg}; min-width: 4ex; line-height: 1em; position: sticky; top: 0; z-index: 10;" colspan="${cs}" | [[${genl} generazione|${genr}]]<div class="text-small">${tm}</div>\n'
+        '! class="roundytop bg" style="--bg: ${bg}; min-width: 4ex; line-height: 1em; position: sticky; top: 0; z-index: 10;" colspan="${cs}" | [[${genl} generazione|${genr}]]<div class="text-small">${tm}</div>\n'
     local row = {}
     local l
     for a = gen, gendata.latest do
@@ -114,12 +110,11 @@ cells.tm = function(gen, tms)
         table.insert(
             row,
             txt.interp(str, {
-                bg = c[gendata[a].region].normale,
+                bg = css.color(gendata[a].region),
                 genl = gendata[a].ext,
                 genr = gendata[a].roman,
                 tm = l,
                 cs = mlentry.maxCellsNumber[a],
-                textcolor = cc.forModBgLua(gendata[a].region),
             })
         )
     end
@@ -130,17 +125,16 @@ end
 
 cells.breed = function(gen)
     local str =
-        '! class="roundytop ${textcolor}" style="background: #${bg}; min-width: 4ex; position: sticky; top: 0; z-index: 10;" colspan="${cs}" | [[${genl} generazione|${genr}]]\n'
+        '! class="roundytop bg" style="--bg: ${bg}; min-width: 4ex; position: sticky; top: 0; z-index: 10;" colspan="${cs}" | [[${genl} generazione|${genr}]]\n'
     local row = {}
     for a = gen, gendata.latest do
         table.insert(
             row,
             txt.interp(str, {
-                bg = c[gendata[a].region].normale,
+                bg = css.color(gendata[a].region),
                 genl = gendata[a].ext,
                 genr = gendata[a].roman,
                 cs = mlentry.maxCellsNumber[a],
-                textcolor = cc.forModBgLua(gendata[a].region),
             })
         )
     end
@@ -151,16 +145,15 @@ end
 
 cells.tutor = function(gen, gms)
     local str =
-        '! class="roundytop ${textcolor}" style="background: #${bg}; min-width: 6ex; position: sticky; top: 0; z-index: 10;" | ${game}\n'
+        '! class="roundytop bg" style="--bg: ${bg}; min-width: 6ex; position: sticky; top: 0; z-index: 10;" | ${game}\n'
     local row = {}
     for a in ipairs(gms) do
         if gms[a] == "yes" then
             table.insert(
                 row,
                 txt.interp(str, {
-                    bg = c[games[gen][a][2]].normale,
+                    bg = css.color(games[gen][a][2]),
                     game = games[gen][a][1],
-                    textcolor = cc.forModBgLua(games[gen][a][2]),
                 })
             )
         end
@@ -172,8 +165,7 @@ end
 
 j.headers = function(tipo, gen, kind)
     return txt.interp(j.strings.HEADERBASE, {
-        bg = css.horizGradLua({ type = tipo }),
-        textcolor = cc.forModGradBgLua(tipo),
+        bg = css.gradient(tipo),
         rs = kind == "event" and 1 or 2,
         cs = cs[kind](gen),
     })
@@ -277,21 +269,20 @@ j.shadowh = function(frame)
     local game = p[1] or "xd"
 
     local colo = txt.interp(
-        '\n! class="roundytop ${textcolor}" style="background: #${bg}; width: 100px; position: sticky; top: 0; z-index: 10;" | [[Pokémon Colosseum|C]]\n',
-        { bg = c.colo.normale, textcolor = cc.forModBgLua(c.colo.normale) }
+        '\n! class="roundytop bg" style="--bg: ${bg}; width: 100px; position: sticky; top: 0; z-index: 10;" | [[Pokémon Colosseum|C]]\n',
+        { bg = css.color("colo") }
     )
     return txt.interp(
         [=[${str}Livello
 |-${colo}
-! class="roundytop ${textcolor}" style="background: #${bg}; width: 100px; position: sticky; top: 0; z-index: 10;" | [[Pokémon XD: Tempesta Oscura|XD]]]=],
+! class="roundytop bg" style="--bg: ${bg}; width: 100px; position: sticky; top: 0; z-index: 10;" | [[Pokémon XD: Tempesta Oscura|XD]]]=],
         {
             str = j.headers(
                 "xd",
                 game == "colo" and gendata.latest or gendata.latest - 1,
                 "level"
             ),
-            bg = c.xd.light,
-            textcolor = cc.forModBgLua(c.xd.light),
+            bg = css.color("xd", "light"),
             colo = game == "colo" and colo or "",
         }
     )
@@ -304,7 +295,7 @@ j.Shadowh = j.shadowh
 local function foot(interpData)
     return txt.interp(
         [=[|-
-! class="text-small text-left ${textcolor}" colspan="${cs}" |
+! class="text-small text-left" colspan="${cs}" |
 * I Pokémon in '''grassetto''' sono quelli che ricevono il [[bonus di tipo]] dalla mossa.
 * I Pokémon in ''corsivo'' sono quelli con evoluzioni o [[Differenze di forma|forme alternative]] che ricevono il bonus di tipo.${last}
 |}]=],
@@ -312,22 +303,18 @@ local function foot(interpData)
     )
 end
 
-j.footer = function(frame)
-    local p = w.trimAndMap(mw.clone(frame.args), string.lower)
+j.footer = function()
     return foot({
         cs = 5 + cs.level(1),
-        textcolor = cc.forModGradBgLua(p[1] or "Sconosciuto"),
         last = "",
     })
 end
 
 -- Footer per le mosse apprese per livello
 
-j.levelf = function(frame)
-    local p = w.trimAndMap(mw.clone(frame.args), string.lower)
+j.levelf = function()
     return foot({
         cs = 5 + cs.level(1),
-        textcolor = cc.forModGradBgLua(p[1] or "Sconosciuto"),
         last = [=[
 
 * Le mosse segnate al livello "Evo" possono essere apprese al momento dell'evoluzione.
@@ -337,11 +324,9 @@ end
 
 -- Footer per le mosse apprese per accoppiamento
 
-j.breedf = function(frame)
-    local p = w.trimAndMap(mw.clone(frame.args), string.lower)
+j.breedf = function()
     return foot({
         cs = 5 + cs.level(1),
-        textcolor = cc.forModGradBgLua(p[1] or "Sconosciuto"),
         last = [=[
 
 * Premendo su ✔ è possibile vedere i genitori da cui il Pokémon può imparare la mossa.]=],
@@ -358,11 +343,11 @@ j.div = function(frame)
         [=[
 
 |-
-! colspan="6" style="${bg}" | [[${genl} generazione|<span style="color:#${tc}">${genl} generazione</span>]]]=],
+! class="bg-gradient" colspan="6" style="${bg}" | [[${genl} generazione|<span style="color: ${tc}">${genl} generazione</span>]]]=],
         {
-            bg = css.horizGradLua({ type = genColor }),
+            bg = css.gradient(genColor),
             genl = txt.fu(gendata[gen].ext),
-            tc = c[gendata[gen].region].dark,
+            tc = css.color(genColor, "dark"),
         }
     )
 end
@@ -392,8 +377,7 @@ j.autotmhlua = function(move)
         table.insert(
             res,
             txt.interp(j.strings.HEADERTM, {
-                bg = c[gendata[g].region].normale,
-                textcolor = cc.forModBgLua(gendata[g].region),
+                bg = css.color(gendata[g].region),
                 genl = gendata[g].ext,
                 genr = gendata[g].roman,
                 tm = link,
@@ -436,7 +420,7 @@ j.alltm = function(frame)
 
     return txt.interp(
         [=[ |-
-! colspan="${cs}" class="black-text white-bg" style="padding: 0 1ex;" | ''Tutti'' i Pokémon che possono apprendere mosse tramite [[MT]]${genderlesspre} possono imparare ${move}${except}.${exceptCategory}]=],
+! colspan="${cs}" class="text-black bg-white" style="padding: 0 1ex;" | ''Tutti'' i Pokémon che possono apprendere mosse tramite [[MT]]${genderlesspre} possono imparare ${move}${except}.${exceptCategory}]=],
         {
             cs = cs,
             genderlesspre = genderless and " e hanno un [[sesso]]" or "",

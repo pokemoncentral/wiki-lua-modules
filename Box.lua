@@ -20,7 +20,7 @@ The basic function is called box, and has the following arguments:
 - 5: Space-separated list of CSS classes. Optional, defaults to no CSS classes.
 - 6: CSS styles, in the format of an HTML style attribute values. Optional,
     defaults to no CSS styles.
-- 7: Text color, defaults to #FFFFFF
+- 7: No longer used: the CSS picks white or black text.
 - 8: flag, set to "yes" to remove links from boxes
 
 Example call:
@@ -229,13 +229,7 @@ b.shortHands = {
     --]]
     type = function(tipo, pdfs, classes, styles, nolink)
         tipo = txt.fu(txt.trim(tipo or "Sconosciuto"))
-        if type(classes) == "table" then
-            classes = tab.copy(classes)
-            table.insert(classes, "box-" .. tipo:lower())
-        else
-            classes = table.concat({ classes or "", " box-", tipo:lower() })
-        end
-        return tipo, tipo, nil, pdfs, classes, styles, "FFF", nolink
+        return tipo, tipo, tipo, pdfs, classes, styles, nil, nolink
     end,
 
     --[[
@@ -250,7 +244,7 @@ b.shortHands = {
     --]]
     cat = function(cat, pdfs, classes, styles)
         cat = txt.fu(txt.trim(cat or "Stato"))
-        return cat, "Categoria danno#" .. cat, cat, pdfs, classes, styles, "FFF"
+        return cat, "Categoria danno#" .. cat, cat, pdfs, classes, styles
     end,
 
     --[[
@@ -271,8 +265,7 @@ b.shortHands = {
             egg .. "_uova",
             pdfs,
             classes,
-            styles,
-            "FFF"
+            styles
     end,
 }
 
@@ -290,35 +283,32 @@ Main function creating a box. Lua interface. Arguments:
     printClasses produce respectively. Optional, defaults to {}.
 - styles: Table/string of CSS styles, in the format parseStyles and
     printStyles produce respectively. Optional, defaults to {}.
-- textcolor: Text color, defaults to #FFFFFF
+- textcolor: No longer used: the CSS picks white or black text, whichever is
+    readable on the background.
 - nolink: flag to prevent adding a link to the box, defaults to no
 
 --]]
 b.boxLua = function(text, link, color, pdfs, classes, styles, textcolor, nolink)
+    local hasColor = color ~= nil
+    link = link or text
     classes, styles = css.classesStyles(predefs, pdfs, classes, styles)
-    local interp_str = nolink == "yes"
-            and [=[<div class="${class}" style="${bg}; ${style}"><span style="${tc};">${text}</span></div>]=]
-        or [=[<div class="${class}" style="${bg}; ${style}">[[${link}|<span style="${tc};">${text}</span>]]</div>]=]
-
-    -- Handles textcolor classes
-    local tcclass = false
-    if textcolor == "FFF" or textcolor == "FFFFFF" then
-        tcclass = true
-        table.insert(classes, "white-text")
-    end
-    if textcolor == "000" or textcolor == "000000" then
-        tcclass = true
-        table.insert(classes, "black-text")
-    end
-
-    return txt.interp(interp_str, {
-        class = css.printClasses(classes),
-        bg = color and css.horizGradLua({ color, "dark", color, "normale" })
-            or "",
-        tc = tcclass and "" or table.concat({ "color: #", textcolor or "FFF" }),
-        link = link or text,
-        text = text,
-        style = css.printStyles(styles),
+    return table.concat({
+        '<div class="',
+        css.printClasses(classes),
+        hasColor and " bg-gradient" or " text-white",
+        '" style="',
+        hasColor and table.concat({
+            "--gradient: ",
+            css.color(color, "dark"),
+            ", ",
+            css.color(color),
+            "; ",
+        }) or "",
+        css.printStyles(styles),
+        '">',
+        nolink == "yes" and text
+            or table.concat({ "[[", link, "|", text, "]]" }),
+        "</div>",
     })
 end
 b.box_lua = b.boxLua

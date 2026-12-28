@@ -37,7 +37,7 @@ local txt = require('Wikilib-strings')
 local tab = require('Wikilib-tables')
 local lib = require('Wikilib-sigle')
 local w = require('Wikilib')
-local c = require("Colore-data")
+local css = require('Css')
 -- stylua: ignore end
 
 --[[
@@ -71,7 +71,7 @@ local makeColoredLink = function(color, sep)
         local target, text = table.unpack(link)
 
         return txt.interp(
-            '[[${link}|<span style="color: #${color};">${text}</span>]]',
+            '[[${link}|<span style="color: ${color};">${text}</span>]]',
             {
                 color = color,
                 link = target,
@@ -94,11 +94,8 @@ local makeAllLinks = function(args, links)
 
     local color, shade = table.unpack(args)
 
-    --[[
-        First try to index colore/data: if such color does not exist, an
-        hexadecimal is assumed. If it is not, 'inherit' is used
-    --]]
-    color = c[color] and c[color][shade or "normale"] or color or "inherit"
+    -- With no color, the links keep their own
+    color = color and css.color(color, shade) or "inherit"
 
     -- All but the last links use the comma as a separator within a link
     local makeLink = makeColoredLink(color, ", ")

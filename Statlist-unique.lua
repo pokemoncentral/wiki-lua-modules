@@ -97,7 +97,7 @@ Entry.__tostring = function(this)
     return txt.interp(
         [=[| class="hidden-xs" style="padding: 0.3ex 0.6ex" | ${ndex}
 | style="padding: 0.3ex 0.6ex" | ${ms}
-| style="padding: 0.3ex 0.6ex" | [[${name}|<span style="color: #000;">${name}</span>]]${form}
+| style="padding: 0.3ex 0.6ex" | [[${name}|<span class="text-black">${name}</span>]]${form}
 | style="padding: 0.3ex 0.6ex" | '''${total}''']=],
         {
             ndex = genUtil.ndexToString(this.ndex),
@@ -135,13 +135,13 @@ u.statlistUnique = function(frame)
         source = uniqueStatTotal(pokestats, gen),
         makeEntry = Entry,
         header = txt.interp(
-            [=[{| class="sortable roundy-corners pull-center text-center white-rows" style="border-spacing: 0; padding: 0.3ex; ${bg};"
+            [=[{| class="bg-gradient sortable roundy-corners pull-center text-center white-rows" style="border-spacing: 0; padding: 0.3ex; ${bg}"
 |-
-! class="hidden-xs" style="padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 0.8ex;" | [[Pokédex Nazionale|<span style="color: #000;">#</span>]]
+! class="hidden-xs" style="padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 0.8ex;" | [[Pokédex Nazionale|#]]
 ! style="padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 0.8ex;" | &nbsp;
 ! style="padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 0.8ex;" | Pokémon
 ! style="padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 0.8ex;" | Totale]=],
-            { bg = css.horizGradLua({ type = "pcwiki" }) }
+            { bg = css.gradient("pcwiki") }
         ),
     })
 end

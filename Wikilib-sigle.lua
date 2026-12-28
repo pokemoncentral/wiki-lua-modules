@@ -11,8 +11,7 @@ local mw = require('mw')
 local txt = require('Wikilib-strings')      -- luacheck: no unused
 local tab = require('Wikilib-tables')       -- luacheck: no unused
 local w = require('Wikilib')
-local cc = require('ChooseColor')
-local c = require("Colore-data")
+local css = require('Css')
 local sig = require("Sigle-data")
 
 --[[
@@ -38,25 +37,22 @@ Arguments:
     - makeText: the function creating the text to be displayed. It takes the
         abbreviation of a single game, and returns the text to be displayed
         in the link. Defaults to tostring.
-    - makeColors: the function returning the colors to be used. It takes the
-        color name as an argument, and returns the background and text color
-        to be used in the link. Defaults to colorAndText.
 
 Return:
     - A list of strings, each one containing the text for the games grouped
         together in the abbreviation data.
 
 --]]
-q.backgroundAbbrs = function(data, makeText, makeColors)
-    makeColors = makeColors or q.colorAndText
+q.backgroundAbbrs = function(data, makeText)
     makeText = makeText or tostring
 
     return q.mapDisplay(data, function(text, color)
-        local background, textColor = makeColors(color)
-        return string.interp('<span style="padding: 0 0.3em; background: #${bg}; color: #${color};">${text}</span>', {
-            bg = background,
-            color = textColor,
-            text = makeText(text)
+        return table.concat({
+            '<span class="bg" style="--bg: ',
+            css.color(color or "background", nil, true),
+            '; padding: 0 0.3em;">',
+            makeText(text),
+            "</span>",
         })
     end)
 end
@@ -72,20 +68,16 @@ Arguments:
     - makeText: the function creating the text to be displayed. It takes the
         abbreviation of a single game, and returns the text to be displayed
         in the link. Defaults to tostring.
-    - makeColors: the function returning the colors to be used. It takes the
-        color name as an argument, and returns the background and text color
-        to be used in the link. Defaults to colorAndText.
 
 Return:
     - A list of strings, each one containing a single link.
 
 --]]
-q.backgroundAbbrLinks = function(data, makeText, makeColors)
-    makeColors = makeColors or q.colorAndText
+q.backgroundAbbrLinks = function(data, makeText)
     makeText = makeText or tostring
 
     return q.makeLinks(data, function(abbrData)
-        return q.backgroundAbbrs(abbrData, makeText, makeColors)
+        return q.backgroundAbbrs(abbrData, makeText)
     end)
 end
 
@@ -116,15 +108,13 @@ Return:
 
 --]]
 q.coloredAbbrs = function(data, makeText, textColor, shade)
-    shade = shade or 'normale'
     makeText = makeText or tostring
 
     return q.mapDisplay(data, function(text, gameColor)
-        -- If the game has no color, using the text color from q.colorAndText
-        local color = textColor or gameColor or ({q.colorAndText()})[2]
-        return string.interp('<span style="color: #${color};">${text}</span>', {
-            -- This is ok also for when c[color][shade] evaluates to false
-            color = c[color] and c[color][shade] or color,
+        -- A game with no color gets black text
+        local color = textColor or gameColor
+        return string.interp('<span style="color: ${color};">${text}</span>', {
+            color = color and css.color(color, shade, not textColor) or "#000",
             text = makeText(text)
         })
     end)
@@ -152,7 +142,6 @@ Return:
 
 --]]
 q.coloredAbbrLinks = function(data, makeText, textColor, shade)
-    shade = shade or 'normale'
     makeText = makeText or tostring
 
     return q.makeLinks(data, function(abbrData)
@@ -184,15 +173,13 @@ Return:
 --]]
 
 q.coloredSpaceAbbrs = function(data, makeText, textColor, shade)
-    shade = shade or 'normale'
     makeText = makeText or tostring
 
     return q.mapDisplay(data, function(text, gameColor)
-        -- If the game has no color, using the text color from q.colorAndText
-        local color = textColor or gameColor or ({q.colorAndText()})[2]
-        return string.interp('<span style="padding: 0 0.3em; color: #${color};">${text}</span>', {
-            -- This is ok also for when c[color][shade] evaluates to false
-            color = c[color] and c[color][shade] or color,
+        -- A game with no color gets black text
+        local color = textColor or gameColor
+        return string.interp('<span style="padding: 0 0.3em; color: ${color};">${text}</span>', {
+            color = color and css.color(color, shade, not textColor) or "#000",
             text = makeText(text)
         })
     end)
@@ -221,43 +208,11 @@ Return:
 
 --]]
 q.coloredSpaceAbbrLinks = function(data, makeText, textColor, shade)
-    shade = shade or 'normale'
     makeText = makeText or tostring
 
     return q.makeLinks(data, function(abbrData)
         return q.coloredSpaceAbbrs(abbrData, makeText, textColor, shade)
     end)
-end
-
---[[
-
-This function takes as input a color as found in the elements if display key
-in abbreviation data. It returns two hexadecimal colors: the first one is the
-passed color one, the second one is the color the text should have if the first
-color is used as a background.
-
-The color can be passed in the following formats. A named color, in which case
-the normale shade will be returned. An hexadecimal, that will be returned
-unchanged: however, in this case the text color will always be black. Nil, that
-implies returning a very light gray and black, as background and text color
-respectively.
-
-Arguments:
-    - color: input color, as found in display keys items.
-
---]]
-q.colorAndText = function(color)
-    if not color then
-        return c.background, '000'
-    end
-
-    -- This is ok also for when c[color].normale evaluates to false
-    local background = c[color] and c[color].normale or color
-    local text = cc.forBgLua(background) == 'white-text'
-                   and c.background
-                   or '000'
-
-    return background, text
 end
 
 --[[

@@ -832,7 +832,7 @@ x.PBR = {
     {
         link = "Pokémon Battle Revolution",
         display = {
-            { "BR", "battle_revolution" },
+            { "BR", "br" },
         },
     },
 }
@@ -843,7 +843,7 @@ x.PMDR = {
         link = "Pokémon Mystery Dungeon: Squadra Rossa e Squadra Blu",
         text = "Mystery Dungeon: Squadra Rossa",
         display = {
-            { "R", "mdrosso" },
+            { "R", "md_rosso" },
         },
     },
 }
@@ -852,7 +852,7 @@ x.PMDB = {
         link = "Pokémon Mystery Dungeon: Squadra Rossa e Squadra Blu",
         text = "Mystery Dungeon: Squadra Blu",
         display = {
-            { "B", "mdblu" },
+            { "B", "md_blu" },
         },
     },
 }
@@ -860,8 +860,8 @@ x.PMDRB = {
     {
         link = "Pokémon Mystery Dungeon: Squadra Rossa e Squadra Blu",
         display = {
-            { "R", "mdrosso" },
-            { "B", "mdblu" },
+            { "R", "md_rosso" },
+            { "B", "md_blu" },
         },
     },
 }
@@ -870,7 +870,7 @@ x.PMDT = {
         link = "Pokémon Mystery Dungeon: Esploratori del Tempo ed Esploratori dell'Oscurità",
         text = "Mystery Dungeon: Esploratori del Tempo",
         display = {
-            { "T", "mdtempo" },
+            { "T", "md_tempo" },
         },
     },
 }
@@ -880,7 +880,7 @@ x.PMDO = {
         link = "Pokémon Mystery Dungeon: Esploratori del Tempo ed Esploratori dell'Oscurità",
         text = "Mystery Dungeon: Esploratori dell'Oscurità",
         display = {
-            { "O", "mdoscurita" },
+            { "O", "md_oscurita" },
         },
     },
 }
@@ -890,8 +890,8 @@ x.PMDTO = {
     {
         link = "Pokémon Mystery Dungeon: Esploratori del Tempo ed Esploratori dell'Oscurità",
         display = {
-            { "T", "mdtempo" },
-            { "O", "mdoscurita" },
+            { "T", "md_tempo" },
+            { "O", "md_oscurita" },
         },
     },
 }
@@ -900,7 +900,7 @@ x.PMDC = {
     {
         link = "Pokémon Mystery Dungeon: Esploratori del Cielo",
         display = {
-            { "C", "mdcielo" },
+            { "C", "md_cielo" },
         },
     },
 }
@@ -915,7 +915,7 @@ x.PMDPSI = {
     {
         link = "Pokémon Mystery Dungeon: i portali sull'infinito",
         display = {
-            { "PSI", "mdportali" },
+            { "PSI", "md_portali" },
         },
     },
 }
@@ -926,7 +926,7 @@ x.PSMD = {
     {
         link = "Pokémon Super Mystery Dungeon",
         display = {
-            { "SMD", "mdsuper" },
+            { "SMD", "md_super" },
         },
     },
 }
@@ -1084,7 +1084,7 @@ x.DW = {
     {
         link = "Pokémon Dream World",
         display = {
-            { "DW", "dream_world" },
+            { "DW", "dw" },
         },
     },
 }
@@ -1108,7 +1108,7 @@ x.PA = {
     {
         link = "Parco Amici",
         display = {
-            { "PA", "parco_amici" },
+            { "PA", "zona_terra" },
         },
     },
 }

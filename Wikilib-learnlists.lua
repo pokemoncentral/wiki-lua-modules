@@ -7,7 +7,6 @@ local w = require('Wikilib')
 local txt = require('Wikilib-strings')
 local ms = require('MiniSprite')
 local box = require('Box')
-local c = require("Colore-data")
 local css = require('Css')
 local sig = require("Sigle-data")
 local s = require("Sup-data")
@@ -27,7 +26,7 @@ local strings = {
     GAMELEVELCELL = "| ",
     -- Wikicode per gli entrynull
     ENTRYNULL = [[|-
-! class="white-bg" style="padding: 0.1em 0.3em;" colspan="${cs}" | Questo Pokémon non impara nessuna mossa ${ending}.]],
+! class="bg-white" style="padding: 0.1em 0.3em;" colspan="${cs}" | Questo Pokémon non impara nessuna mossa ${ending}.]],
 }
 
 -- local trimOnly = {'x v zA'}
@@ -212,8 +211,8 @@ lib.insertnwlns = function(str, linelength, gen, nobox)
                 res,
                 1,
                 txt.interp(
-                    '<div class="roundy-5 mw-collapsible mw-collapsed" style="background: #${bg}; margin: 0.3em 0;">&nbsp;<div class="mw-collapsible-content">',
-                    { bg = c.background }
+                    '<div class="roundy-5 mw-collapsible mw-collapsed bg" style="--bg: ${bg}; margin: 0.3em 0;">&nbsp;<div class="mw-collapsible-content">',
+                    { bg = css.color("background") }
                 )
             )
             table.insert(res, "</div>")
@@ -222,8 +221,8 @@ lib.insertnwlns = function(str, linelength, gen, nobox)
                 res,
                 1,
                 txt.interp(
-                    '<div class="roundy-5" style="background: #${bg}; margin: 0.3em 0;">',
-                    { bg = c.background }
+                    '<div class="roundy-5 bg" style="--bg: ${bg}; margin: 0.3em 0;">',
+                    { bg = css.color("background") }
                 )
             )
         end
@@ -247,7 +246,7 @@ lib.toModal = function(str, textDisplay)
     return table.concat({
         '<span class="open-popup-element explain">',
         textDisplay or "✔",
-        '<div class="mfp-hide pull-center max-width-xl-80 roundy white-bg" style="display: table; padding: 0.5em;">',
+        '<div class="mfp-hide pull-center max-width-xl-80 roundy bg-white" style="display: table; padding: 0.5em;">',
         str,
         "</div></span>",
     })
@@ -369,10 +368,10 @@ lib.basicentry = function(stab, mossa, notes, tipo, pw, acc, pp)
     if table.search(_allTypes, tipo:lower()) then
         tipobox = box.boxTipoLua(tipo, { "thick" })
     else
-        tipobox = box.boxLua(tipo, tipo, nil, "thick", "box-sconosciuto")
+        tipobox = box.boxLua(tipo, tipo, "sconosciuto", "thick")
     end
     return txt.interp(
-        [=[|| style="padding: 0.3em;" class="black-text" | ${stab}${mossa}${stab}${notes}
+        [=[|| style="padding: 0.3em;" class="text-black" | ${stab}${mossa}${stab}${notes}
 | style="padding: 0.8ex 0.3ex; height: 100%;" | ${tipo}
 | style="padding: 0.1em 0.3em;" | ${pw}
 | style="padding: 0.1em 0.3em;" | ${acc}%
@@ -402,12 +401,12 @@ lib.categoryentry = function(stab, mossa, notes, tipo, cat, pw, acc, pp)
     if table.search(_allTypes, tipo:lower()) then
         tipobox = box.boxTipoLua(tipo, { "thick" })
     else
-        tipobox = box.boxLua(tipo, tipo, nil, "thick", "box-sconosciuto")
+        tipobox = box.boxLua(tipo, tipo, "sconosciuto", "thick")
     end
     return txt.interp(
         [=[
 
-| class="black-text" style="padding: 0.1em 0.3em;" | ${stab}${mossa}${stab}${notes}
+| class="text-black" style="padding: 0.1em 0.3em;" | ${stab}${mossa}${stab}${notes}
 | class="height-100" style="padding: 0.8ex 0.3ex;" | ${tipo}
 | class="height-100" style="padding: 0.8ex 0.3ex;" | ${cat}
 | style="padding: 0.1em 0.3em;" | ${pw}
@@ -419,15 +418,7 @@ lib.categoryentry = function(stab, mossa, notes, tipo, cat, pw, acc, pp)
             stab = stab,
             notes = notes,
             tipo = tipobox,
-            cat = box.boxLua(
-                cat,
-                "Categoria danno#" .. cat,
-                cat,
-                { "thick" },
-                nil,
-                nil,
-                c[cat .. "_text"]
-            ),
+            cat = box.boxLua(cat, "Categoria danno#" .. cat, cat, { "thick" }),
             pw = pw,
             acc = acc,
             pp = pp,
@@ -580,14 +571,10 @@ lib.tutorgames = function(games)
                     cell,
                     txt.interp(
                         [=[
-<div class="text-center roundy-5 white-text" style="${bg}; padding: 0 0.5ex; margin-bottom: 0.2ex;">[[${gamesLink}|<span style="padding: 0.3em 0;">'''${game1sig}'''</span><span style="padding: 0.3em 0;">'''${game2sig}'''</span>]]</div>]=],
+<div class="text-center roundy-5 bg-gradient" style="--gradient: ${color1}, ${color2}; padding: 0 0.5ex; margin-bottom: 0.2ex;">[[${gamesLink}|<span style="padding: 0.3em 0;">'''${game1sig}'''</span><span style="padding: 0.3em 0;">'''${game2sig}'''</span>]]</div>]=],
                         {
-                            bg = css.horizGradLua({
-                                gameData.display[1][2],
-                                "dark",
-                                gameData.display[2][2],
-                                "dark",
-                            }),
+                            color1 = css.color(gameData.display[1][2], "dark"),
+                            color2 = css.color(gameData.display[2][2], "dark"),
                             gamesLink = gameData.link,
                             game1sig = gameData.display[1][1],
                             game2sig = gameData.display[2][1],
@@ -599,14 +586,10 @@ lib.tutorgames = function(games)
                     cell,
                     txt.interp(
                         [=[
-<div class="text-center roundy-5 white-text" style="${bg}; padding: 0 0.5ex; margin-bottom: 0.2ex;">[[${gamesLink}|<span style="padding: 0.3em 0;">'''${gamesig}'''</span>]]</div>]=],
+<div class="text-center roundy-5 bg-gradient" style="--gradient: ${color1}, ${color2}; padding: 0 0.5ex; margin-bottom: 0.2ex;">[[${gamesLink}|<span style="padding: 0.3em 0;">'''${gamesig}'''</span>]]</div>]=],
                         {
-                            bg = css.horizGradLua({
-                                gameData.display[1][2],
-                                "dark",
-                                gameData.display[1][2],
-                                "normale",
-                            }),
+                            color1 = css.color(gameData.display[1][2], "dark"),
+                            color2 = css.color(gameData.display[1][2]),
                             gamesLink = gameData.link,
                             gamesig = gameData.display[1][1],
                         }
@@ -619,13 +602,19 @@ lib.tutorgames = function(games)
                     cell,
                     txt.interp(
                         [=[
-[[${gamesLink}|<span style="padding: 0.3em 0; color: #${game1color};">'''${game1sig}'''</span><span style="padding: 0.3em 0; color: #${game2color};">'''${game2sig}'''</span>]]]=],
+[[${gamesLink}|<span style="padding: 0.3em 0; color: ${game1color};">'''${game1sig}'''</span><span style="padding: 0.3em 0; color: ${game2color};">'''${game2sig}'''</span>]]]=],
                         {
                             gamesLink = gameData.link,
                             game1sig = gameData.display[1][1],
                             game2sig = gameData.display[2][1],
-                            game1color = c[gameData.display[1][2]].dark,
-                            game2color = c[gameData.display[2][2]].dark,
+                            game1color = css.color(
+                                gameData.display[1][2],
+                                "dark"
+                            ),
+                            game2color = css.color(
+                                gameData.display[2][2],
+                                "dark"
+                            ),
                         }
                     )
                 )
@@ -634,11 +623,14 @@ lib.tutorgames = function(games)
                     cell,
                     txt.interp(
                         [=[
-[[${gamesLink}|<span style="padding: 0.3em 0; color: #${gamecolor};">'''${gamesig}'''</span>]]]=],
+[[${gamesLink}|<span style="padding: 0.3em 0; color: ${gamecolor};">'''${gamesig}'''</span>]]]=],
                         {
                             gamesLink = gameData.link,
                             gamesig = gameData.display[1][1],
-                            gamecolor = c[gameData.display[1][2]].dark,
+                            gamecolor = css.color(
+                                gameData.display[1][2],
+                                "dark"
+                            ),
                         }
                     )
                 )

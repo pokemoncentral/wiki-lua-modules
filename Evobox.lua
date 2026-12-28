@@ -29,9 +29,7 @@ local w = require('Wikilib')
 local links = require('Links')
 local ms = require('MiniSprite')
 local css = require('Css')
-local cc = require('ChooseColor')
 local spr = require('Spr')
-local c = require("Colore-data")
 local pokes = require("Poké-data")
 local moves = require("Move-data")
 local evodata = require("Evo-data")
@@ -48,8 +46,8 @@ Utility strings
 --]]
 
 eb.strings = {
-    BOX_CONTAINER = [=[<div class="text-center"><div class="roundy inline-flex flex-row flex-nowrap flex-items-stretch inline-block-md width-sm-100 ${textcolor}" style="padding: 0.5em; ${background}">${content}</div></div><br style="clear: both;">]=],
-    BOX_CONTAINER_UNRESPONSIVE = [=[<div class="text-center"><div class="roundy inline-flex flex-row flex-nowrap flex-items-center width-sm-100 ${textcolor}" style="padding: 0.5em; ${background}">${content}</div></div><br style="clear: both;">]=],
+    BOX_CONTAINER = [=[<div class="text-center"><div class="roundy inline-flex flex-row flex-nowrap flex-items-stretch inline-block-md width-sm-100 bg-gradient" style="padding: 0.5em; ${background}">${content}</div></div><br style="clear: both;">]=],
+    BOX_CONTAINER_UNRESPONSIVE = [=[<div class="text-center"><div class="roundy inline-flex flex-row flex-nowrap flex-items-center width-sm-100 bg-gradient" style="padding: 0.5em; ${background}">${content}</div></div><br style="clear: both;">]=],
 
     ROW_ONE = [=[<div class="vert-middle">${box1}</div>]=],
     ROW_TWO = [=[<div class="flex-md flex-row flex-nowrap flex-items-center"><div class="width-md-50 vert-middle" style="margin: 0 0.5ex; height: 50%;">${box1}</div><div class="width-md-50 vert-middle" style="margin: 0 0.5ex; height: 50%;">${box2}</div></div>]=],
@@ -58,7 +56,7 @@ eb.strings = {
     GRID_ROW = [=[<div><div class="align-middle">${arrow}</div><div class="align-middle">${box}</div></div>]=],
 
     BOX_POKEMON = [=[<div class="text-center" style="margin: 0.5ex;">${notes}
-<div class="roundy-full inline-block img-fluid white-bg" style="padding: 1ex;"><div class="roundy-full" style="padding: 0.5ex; ${background}">${spr}</div></div>
+<div class="roundy-full inline-block img-fluid white-bg" style="padding: 1ex;"><div class="roundy-full bg-radial" style="padding: 0.5ex; ${background}">${spr}</div></div>
 <div class="small-text" style="padding-top: 0.5ex;">${phase}</div>
 <div>
 <div>[[${name}|${shownName}]]</div>
@@ -121,25 +119,23 @@ eb.boxPokemon = function(args)
         notes = args.notes and txt.interp(eb.strings.SMALL_TEXT_NEWLINE, {
             text = args.notes,
         }) or "",
-        background = css.radialGradLua({
-            type1 = args.type1,
-            type2 = args.type2,
-        }),
+        background = css.gradient(args.type1, args.type2),
         spr = args.spr,
         phase = args.phase or "Non si evolve",
         name = args.name,
         shownName = args.shownName or args.name,
         type1rect = links.colorType(
             args.type1,
-            c[args.disptype1 or args.type1].dark
+            args.disptype1 or args.type1,
+            "dark"
         ),
-        type2rect = args.disptype2 and links.colorType(
-            args.type2,
-            c[args.disptype2].dark
-        ) or (args.type2 ~= args.type1 and links.colorType(
-            args.type2,
-            c[args.type2].dark
-        ) or ""),
+        type2rect = args.disptype2
+                and links.colorType(args.type2, args.disptype2, "dark")
+            or (
+                args.type2 ~= args.type1
+                    and links.colorType(args.type2, args.type2, "dark")
+                or ""
+            ),
     })
 end
 
@@ -632,14 +628,10 @@ eb.Evobox = function(frame)
 
     local evobox = {
         txt.interp(boxContainer, {
-            textcolor = cc.forModGradBgLua(
+            background = css.gradient(
                 pokeData.type1 or "sconosciuto",
                 pokeData.type2 or "sconosciuto"
             ),
-            background = css.horizGradLua({
-                type1 = pokeData.type1 or "sconosciuto",
-                type2 = pokeData.type2 or "sconosciuto",
-            }),
             content = table.concat(evoboxcontent),
         }),
     }
@@ -906,8 +898,7 @@ eb.GlitchEvobox = function(frame)
     table.insert(evoboxcontent, eb.makeGlitchPhaseRows(p, 4))
 
     return txt.interp(eb.strings.BOX_CONTAINER, {
-        textcolor = cc.forModGradBgLua(p[1], p[2] or p[1]),
-        background = css.horizGradLua({ type1 = p[1], type2 = p[2] or p[1] }),
+        background = css.gradient(p[1], p[2] or p[1]),
         content = table.concat(evoboxcontent),
     })
 end
@@ -1099,11 +1090,7 @@ eb.Formbox = function(frame)
     end
 
     return txt.interp(eb.strings.BOX_CONTAINER, {
-        textcolor = cc.forModGradBgLua(pagepoke.type1, pagepoke.type2),
-        background = css.horizGradLua({
-            type1 = pagepoke.type1,
-            type2 = pagepoke.type2,
-        }),
+        background = css.gradient(pagepoke.type1, pagepoke.type2),
         content = table.concat(formboxcontent),
     })
 end

@@ -23,7 +23,6 @@ local gl = {}
 -- stylua: ignore start
 local txt = require('Wikilib-strings')
 local css = require('Css')
-local colors = require("Colore-data")
 local glitches = require("Glitch-data")
 -- stylua: ignore end
 
@@ -116,7 +115,8 @@ gl.Name = gl.name
 
 Ritorna uno dei tipi del Pokémon glitch, usando il tipo "esibito"
 (typeNDisplay) quando è presente, che è quello di cui si usano i
-colori. Se il tipo non è tra i colori, ritorna 'sconosciuto'.
+colori. Se il glitch non è nel modulo dati, o se il tipo non contiene
+lettere (come '???' o '999'), ritorna 'sconosciuto'.
 
 --]]
 
@@ -128,7 +128,7 @@ local function getType(args, number)
             or entry["type" .. number]
             or entry.type1
         )
-    if not type_ or not colors[string.lower(type_)] then
+    if not type_ or not type_:find("%a") then
         type_ = "sconosciuto"
     end
     return type_
@@ -146,15 +146,13 @@ gl.Type2 = gl.type2
 
 --[[
 
-Ritorna lo stile CSS del gradiente dei tipi del Pokémon glitch.
+Ritorna lo stile CSS del gradiente dei tipi del Pokémon glitch, per
+un elemento con la classe bg-gradient.
 
 --]]
 
 gl.style = function(frame)
-    return css.horizGradLua({
-        type1 = getType(frame.args, 1),
-        type2 = getType(frame.args, 2),
-    })
+    return css.gradient(getType(frame.args, 1), getType(frame.args, 2))
 end
 gl.Style = gl.style
 

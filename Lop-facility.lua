@@ -35,7 +35,7 @@ local w = require('Wikilib')
 local forms = require('Wikilib-forms')
 local ms = require('MiniSprite')
 local box = require('Box')
-local colore = require('Colore')
+local css = require('Css')
 -- stylua: ignore end
 
 -- I grassetti del wikitesto: fuori da una stringa per non impazzire con gli apici.
@@ -44,21 +44,6 @@ local TQ = "'''"
 -- Le forme alternative servono ai link dopo il nome del Pokémon (getLink):
 -- si caricano una volta per pagina invece che a ogni riga.
 forms.loadUseless(true)
-
---[[
-
-Ritorna un esadecimale del modulo Colore senza passare dal parser: le funzioni
-di Modulo:Colore leggono frame.args[1] come variante ("light", "dark" o niente
-per il colore normale), quindi basta un finto frame.
-
---]]
-local function hex(name, variant)
-    local f = colore[name]
-    if type(f) ~= "function" then
-        error("Colore sconosciuto: " .. tostring(name))
-    end
-    return f({ args = variant and { variant } or {} })
-end
 
 -- Un parametro è "vero" per #if quando non è né assente né vuoto.
 local function truthy(value)
@@ -205,25 +190,6 @@ end
 
 --[[
 
-Template:Colore2, riscritto: link colorato, con le classi per testo bianco o
-nero quando l'esadecimale è FFF o 000.
-
---]]
-local function colore2(hexv, link, text)
-    local upper = string.upper(hexv)
-    local attribute
-    if upper == "FFF" or upper == "FFFFFF" then
-        attribute = 'class="white-text"'
-    elseif upper == "000" or upper == "000000" then
-        attribute = 'class="black-text"'
-    else
-        attribute = 'style="color:#' .. hexv .. ';"'
-    end
-    return "[[" .. link .. "|<span " .. attribute .. ">" .. text .. "</span>]]"
-end
-
---[[
-
 Statistiche: parametro, colore, pagina e sigla di ciascuna cella, con il
 ripiego di Template:Stat quando il valore non c'è.
 
@@ -270,7 +236,6 @@ local stats = {
         link = "Statistiche#Velocità",
         label = "V.",
         fallback = "[[Statistiche#Velocità|V.]]",
-        plain = true,
     },
 }
 
@@ -278,24 +243,17 @@ local function statCell(value, stat)
     if not truthy(value) then
         return "—<br>" .. stat.fallback
     end
-    local content
-    if stat.plain then
-        content = "[[Statistiche#Velocità|V.]]"
-    else
-        local dark = hex(stat.color, "dark")
-        content = colore2(dark, stat.link, stat.label)
-    end
-    local light = hex(stat.color, "light")
-    local dark = hex(stat.color, "dark")
-    return '<div class="roundy-5" style="background: #'
-        .. light
-        .. "; padding: 0.1em; color: #"
-        .. dark
+    return '<div class="roundy-5 bg" style="--bg: '
+        .. css.color(stat.color, "light")
+        .. "; padding: 0.1em; color: "
+        .. css.color(stat.color, "dark")
         .. ';">'
         .. value
-        .. "<br>"
-        .. content
-        .. "</div>"
+        .. "<br>[["
+        .. stat.link
+        .. "|"
+        .. stat.label
+        .. "]]</div>"
 end
 
 local DEXLINK = "[[Elenco dei Pokémon secondo il Pokédex Nazionale|#Dex]]"

@@ -13,7 +13,6 @@ local txt = require('Wikilib-strings') -- luacheck: no unused
 local tab = require('Wikilib-tables')  -- luacheck: no unused
 local wlib = require('Wikilib')
 local ot = require('Wikilib-others')
-local c = require("Colore-data")
 
 --[[
 
@@ -186,25 +185,6 @@ switches.border = function(frame)
 	return table.concat(cssstrings)
 end
 switches.Border = switches.border
-
---[[
-
-Ritorna il colore del testo, con tanto di ombreggiatura, per i valori
-'Prime', 'Leggenda' o 'Ex' del primo parametro, sulla base degli altri due;
-
-chiamata: {{#invoke | PokémoncardInfobox | color | <parametroSwitch> | {{{type|}}} | {{{type2|{{{type|}}}}}} }}
-
-NOTE: this function is (probably) no longer used
-
---]]
-switches.color = function(frame)
-	local p = wlib.trimAll(mw.clone(frame.args))
-	local textColor = {Prime = p[2] == 'Incolore' and c.heartgold.normale or c.soulsilver.normale,
-		Leggenda = table.concat{c.heartgold.normale, '; text-shadow: #', c.soulsilver.normale, ' 0px 1px 1px'},
-		EX = p[2] == 'Oscurità' and 'FFF' or '000'}
-	return (textColor[p[1]] or p[3] == 'Oscurità' and 'FFF' or '000') .. ';"'
-end
-switches.Color = switches.color
 
 --[[
 

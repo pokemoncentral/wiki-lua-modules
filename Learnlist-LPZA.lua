@@ -17,7 +17,6 @@ local genUtils = require('Wikilib-gens')
 local multigen = require('Wikilib-multigen')
 local w = require('Wikilib')
 local box = require('Box')
-local cc = require('ChooseColor')
 local css = require('Css')
 local learnlistHf = require('Learnlist-hf')
 local render = require('Render')
@@ -65,7 +64,7 @@ end
 local rightColumns = function(moveData, pokeTypes, relatedTypes, nameNotes)
     return string.interp(
         [=[
-| class="black-text" style="padding: 0.1em 0.3em;" | ${stab}[[${name}]]${stab}${nameNotes}
+| class="text-black" style="padding: 0.1em 0.3em;" | ${stab}[[${name}]]${stab}${nameNotes}
 | class="height-100" style="padding: 0.8ex 0.3ex;" | ${type}
 | class="height-100" style="padding: 0.8ex 0.3ex;" | ${category}
 | style="padding: 0.1em 0.3em;" | ${power}
@@ -88,8 +87,8 @@ local levelEntry = function(level, plusLevel, moveName, pokeTypes, relatedTypes)
     return string.interp(
         [=[
 |-
-| class="black-text" style="padding: 0.1em 0.3em;" | ${level}
-| class="black-text" style="padding: 0.1em 0.3em;" | ${plusLevel}
+| class="text-black" style="padding: 0.1em 0.3em;" | ${level}
+| class="text-black" style="padding: 0.1em 0.3em;" | ${plusLevel}
 ${rightColumns}]=],
         {
             level = level,
@@ -113,8 +112,8 @@ l.level = function(frame)
     return string.interp(
         [=[
 <div class="text-center">
-<div class="roundy inline-block max-width-xl-100" style="${bg} padding: 0.2em;">
-<div class="flex-row-center-around flex-wrap big-font ${textcolor}" style="padding: 0.5ex;">
+<div class="roundy inline-block max-width-xl-100 bg-gradient" style="${bg} padding: 0.2em;">
+<div class="flex-row-center-around flex-wrap big-font" style="padding: 0.5ex;">
 <div><span class="big-font">'''Nona&nbsp;generazione: [[Leggende Pokémon: Z-A|LPZA]]'''</span></div>
 <div class="text-center" style="font-weight: bold; padding: 0.5ex;">
 <div class="small-font" style="margin-top: 0.5ex;">Altre&nbsp;generazioni:</div>
@@ -123,7 +122,7 @@ l.level = function(frame)
 </div>
 <div style="overflow-x: auto; margin: 0 0.3ex;">
 {| class="white-rows max-width-xl-100 width-xl-100 no-border-spacing" style="margin-top: 0; background: transparent;"
-|- class="text-center ${textcolor}"
+|- class="text-center"
 ! colspan="2" | [[Livello]]
 ! rowspan="2" | [[Mossa]]
 ! rowspan="2" | [[Tipo]]
@@ -131,13 +130,13 @@ l.level = function(frame)
 ! rowspan="2" | [[Potenza]]
 ! rowspan="2" | '''[[Lotta Pokémon (Z-A)#Tempo di recupero e Velocità|Tempo di recupero]]'''
 ! rowspan="2" | '''[[Raggio#In Leggende Pokémon: Z-A|Raggio]]'''
-|- class="${textcolor}"
+|-
 ! Imp
 ! [[File:Icona Mossa più.png|Mossa +|25px]]
 ${levelMoves}
 |}
 </div>
-<div class="text-left small-font ${textcolor}" style="line-height: 1em; padding: 0 0.5ex 1ex;">
+<div class="text-left small-font" style="line-height: 1em; padding: 0 0.5ex 1ex;">
 ${kindrows}
 *Il '''grassetto''' indica una mossa che ha il [[bonus di tipo]] quando viene usata da un ${poke}.
 *Il ''corsivo'' indica una mossa che ha il bonus di tipo solo quando viene usata da un'evoluzione o una [[Differenze di forma|forma alternativa]] di ${poke}
@@ -145,8 +144,7 @@ ${kindrows}
 </div>
 </div>]=],
         {
-            textcolor = cc.forModGradBgLua(pokeData.type1, pokeData.type2),
-            bg = css.horizGradLua(pokeData),
+            bg = css.gradient(pokeData.type1, pokeData.type2),
             levelMoves = render.renderLua(entryFunc, p),
             kindrows = learnlistHf.rowf("level", 9, pokeData.name),
             links = learnlistHf.oldgenslinks(
@@ -166,7 +164,7 @@ local tmEntry = function(tm, moveName, isAlphaPlus, pokeTypes, relatedTypes)
     return string.interp(
         [=[
 |-
-| class="black-text" style="padding: 0.1em 0.3em;" | [[File:MT_${type}_VI_Sprite_Zaino.png]] [[${tm}]]
+| class="text-black" style="padding: 0.1em 0.3em;" | [[File:MT_${type}_VI_Sprite_Zaino.png]] [[${tm}]]
 ${rightColumns}]=],
         {
             tm = tm,
@@ -197,8 +195,8 @@ l.tm = function(frame)
     return string.interp(
         [=[
 <div class="text-center">
-<div class="roundy inline-block max-width-xl-100" style="${bg} padding: 0.2em;">
-<div class="flex-row-center-around flex-wrap big-font ${textcolor}" style="padding: 0.5ex;">
+<div class="roundy inline-block max-width-xl-100 bg-gradient" style="${bg} padding: 0.2em;">
+<div class="flex-row-center-around flex-wrap big-font" style="padding: 0.5ex;">
 <div><span class="big-font">'''Nona&nbsp;generazione: [[Leggende Pokémon: Z-A|LPZA]]'''</span></div>
 <div class="text-center" style="font-weight: bold; padding: 0.5ex;">
 <div class="small-font" style="margin-top: 0.5ex;">Altre&nbsp;generazioni:</div>
@@ -207,7 +205,7 @@ l.tm = function(frame)
 </div>
 <div style="overflow-x: auto; margin: 0 0.3ex;">
 {| class="white-rows max-width-xl-100 width-xl-100 no-border-spacing" style="margin-top: 0; background: transparent;"
-|- class="text-center ${textcolor}"
+|- class="text-center"
 ! [[MT]]
 ! [[Mossa]]
 ! [[Tipo]]
@@ -218,7 +216,7 @@ l.tm = function(frame)
 ${levelMoves}
 |}
 </div>
-<div class="text-left small-font ${textcolor}" style="line-height: 1em; padding: 0 0.5ex 1ex;">
+<div class="text-left small-font" style="line-height: 1em; padding: 0 0.5ex 1ex;">
 ${kindrows}
 *Il '''grassetto''' indica una mossa che ha il [[bonus di tipo]] quando viene usata da un ${poke}.
 *Il ''corsivo'' indica una mossa che ha il bonus di tipo solo quando viene usata da un'evoluzione o una [[Differenze di forma|forma alternativa]] di ${poke}
@@ -227,8 +225,7 @@ ${kindrows}
 </div>
 </div>]=],
         {
-            textcolor = cc.forModGradBgLua(pokeData.type1, pokeData.type2),
-            bg = css.horizGradLua(pokeData),
+            bg = css.gradient(pokeData.type1, pokeData.type2),
             levelMoves = render.renderLua(entryFunc, p),
             kindrows = learnlistHf.rowf("tm", 9, pokeData.name),
             links = learnlistHf.oldgenslinks(
@@ -271,8 +268,8 @@ l.event = function(frame)
     return string.interp(
         [=[
 <div class="text-center">
-<div class="roundy inline-block max-width-xl-100" style="${bg} padding: 0.2em;">
-<div class="flex-row-center-around flex-wrap big-font ${textcolor}" style="padding: 0.5ex;">
+<div class="roundy inline-block max-width-xl-100 bg-gradient" style="${bg} padding: 0.2em;">
+<div class="flex-row-center-around flex-wrap big-font" style="padding: 0.5ex;">
 <div><span class="big-font">'''Nona&nbsp;generazione: [[Leggende Pokémon: Z-A|LPZA]]'''</span></div>
 <div class="text-center" style="font-weight: bold; padding: 0.5ex;">
 <div class="small-font" style="margin-top: 0.5ex;">Altre&nbsp;generazioni:</div>
@@ -281,7 +278,7 @@ l.event = function(frame)
 </div>
 <div style="overflow-x: auto; margin: 0 0.3ex;">
 {| class="white-rows max-width-xl-100 width-xl-100 no-border-spacing" style="margin-top: 0; background: transparent;"
-|- class="text-center ${textcolor}"
+|- class="text-center"
 ! Evento
 ! [[Mossa]]
 ! [[Tipo]]
@@ -292,7 +289,7 @@ l.event = function(frame)
 ${levelMoves}
 |}
 </div>
-<div class="text-left small-font ${textcolor}" style="line-height: 1em; padding: 0 0.5ex 1ex;">
+<div class="text-left small-font" style="line-height: 1em; padding: 0 0.5ex 1ex;">
 ${kindrows}
 *Il '''grassetto''' indica una mossa che ha il [[bonus di tipo]] quando viene usata da un ${poke}.
 *Il ''corsivo'' indica una mossa che ha il bonus di tipo solo quando viene usata da un'evoluzione o una [[Differenze di forma|forma alternativa]] di ${poke}
@@ -300,8 +297,7 @@ ${kindrows}
 </div>
 </div>]=],
         {
-            textcolor = cc.forModGradBgLua(pokeData.type1, pokeData.type2),
-            bg = css.horizGradLua(pokeData),
+            bg = css.gradient(pokeData.type1, pokeData.type2),
             levelMoves = render.renderLua(entryFunc, p),
             kindrows = learnlistHf.rowf("event", 9, pokeData.name),
             links = learnlistHf.oldgenslinks(

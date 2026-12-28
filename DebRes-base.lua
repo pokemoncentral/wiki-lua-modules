@@ -23,7 +23,6 @@ local w = require('Wikilib')
 local box = require('Box')
 local link = require('Links')
 local css = require('Css')
-local cc = require('ChooseColor')
 local abilData = require("PokéAbil-data")
 local pokes = require("Poké-data")
 -- stylua: ignore end
@@ -44,13 +43,13 @@ dr.EffTable = oop.makeClass(list.Labelled)
 dr.EffTable.strings = {
 
     -- Wikicode for the external DebRes box
-    DEBRES_CONTAINER = [[<div class="roundy pull-center text-center overflow-auto width-xl-80 width-md-100 ${textcolor}" style="padding: 0.5ex; padding-bottom: 0.01ex; ${bg}">${effBoxes}${foot}</div>]],
+    DEBRES_CONTAINER = [[<div class="roundy pull-center text-center overflow-auto width-xl-80 width-md-100 bg-gradient" style="padding: 0.5ex; padding-bottom: 0.01ex; ${bg}">${effBoxes}${foot}</div>]],
 
     -- Wikicode for the beginning of a box (Weaknesses, Resistances, etc)
     BOX_INIT = [=[<div style="padding: 0.5em 0;"><span class="inline-block align-middle text-center width-xl-30 width-xs-100" style="padding: 0.3em;">'''${text}'''</span><div class="inline-block align-middle width-xl-70 width-xs-100" style="padding: 0;">]=],
 
     -- Wikicode for an effextiveness line
-    BOX_LINE = [=[<div class="flex flex-row flex-wrap flex-items-stretch width-xl-100" style="padding: 0.1em;"><div class="roundy vert-middle width-xl-5 width-md-10 width-xs-100 black-text" style="padding: 0 0.2em; background: #FFF;"><span>${eff}&times;</span></div><div class="text-left text-center-xs width-xl-95 width-md-90 width-xs-100" style="padding-left: 0.2em;">${types}</div></div>]=],
+    BOX_LINE = [=[<div class="flex flex-row flex-wrap flex-items-stretch width-xl-100" style="padding: 0.1em;"><div class="roundy vert-middle width-xl-5 width-md-10 width-xs-100 bg-white" style="padding: 0 0.2em;"><span>${eff}&times;</span></div><div class="text-left text-center-xs width-xl-95 width-md-90 width-xs-100" style="padding-left: 0.2em;">${types}</div></div>]=],
 
     -- Wikicode for footer container
     FOOTER_CONTAINER = [=[<div class="text-left text-small" style="padding: 0.5em 0; margin: 0;">${lines}</div>]=],
@@ -254,7 +253,7 @@ dr.EffTable.__tostring = function(this)
     local imm = { text = "Immunit&agrave;" }
 
     local interpData = {
-        bg = css.horizGradLua(this.colors),
+        bg = css.gradient(this.colors.type1, this.colors.type2),
         foot = #this.footer < 1 and ""
             or txt.interp(this.strings.FOOTER_CONTAINER, {
                 lines = w.mapAndConcat(this.footer, tostring),
@@ -281,9 +280,6 @@ dr.EffTable.__tostring = function(this)
     table.sort(weak, dr.EffTable.greatestEffFirst)
 
     interpData.effBoxes = dr.EffTable.printEffBoxes({ weak, std, res, imm })
-
-    interpData.textcolor =
-        cc.forModGradBgLua(this.colors.type1, this.colors.type2)
 
     local effTab = txt.interp(this.strings.DEBRES_CONTAINER, interpData)
 

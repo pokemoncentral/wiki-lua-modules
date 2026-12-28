@@ -11,7 +11,7 @@ local txt = require('Wikilib-strings')
 local tab = require('Wikilib-tables')
 local links = require('Links')
 local dex = require("Dex-data")
-local c = require("Colore-data")
+local css = require('Css')
 local sup = require("Sup-data")
 -- stylua: ignore end
 
@@ -97,8 +97,8 @@ local function regionNdexFormat(region, ndex)
 end
 
 local STRINGS = {
-    base = [=[<span><div class="small-font">'''[[Elenco Pokémon secondo il Pokédex ${pref}${reg}|<span class="black-text">${reg}</span>]]'''</div>#${rdex}</span>]=],
-    kalos = [=[<span><div class="small-font">'''[[Elenco Pokémon secondo i Pokédex di Kalos#Pokédex di Kalos ${reg}|<span style="color:#${c}">Kalos</span>]]'''</div>#${ttdex}</span>]=],
+    base = [=[<span><div class="small-font">'''[[Elenco Pokémon secondo il Pokédex ${pref}${reg}|<span class="text-black">${reg}</span>]]'''</div>#${rdex}</span>]=],
+    kalos = [=[<span><div class="small-font">'''[[Elenco Pokémon secondo i Pokédex di Kalos#Pokédex di Kalos ${reg}|<span style="color: ${color}">Kalos</span>]]'''</div>#${ttdex}</span>]=],
 }
 
 --[[
@@ -122,7 +122,7 @@ local function dexlist(dexes)
             table.insert(
                 store,
                 txt.interp(STRINGS.kalos, {
-                    c = c["kalos" .. zone].normale,
+                    color = css.color("kalos" .. zone),
                     ttdex = links.tt(rdexFigures, zone),
                     reg = zone,
                 })

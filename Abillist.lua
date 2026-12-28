@@ -14,7 +14,6 @@ local list = require('Wikilib-lists')
 local oop = require('Wikilib-oop')
 local genlib = require('Wikilib-multigen')
 local css = require('Css')
-local cc = require('ChooseColor')
 local ms = require('MiniSprite')
 local resp = require('Resp')
 local pokes = require("Poké-data")
@@ -101,11 +100,11 @@ k.Entry.__tostring = function(this)
 
     return txt.interp(
         [=[| class="min-width-sm-20" data-sort-value="${ndex}" | ${static}
-| class="black-text min-width-sm-40 min-width-xs-80" | [[${name}]]${form}
+| class="text-black min-width-sm-40 min-width-xs-80" | [[${name}]]${form}
 | class="min-width-xl-20 width-sm-40 width-xs-100" style="padding: 1ex 0.8ex;" | ${types}
-| class="black-text min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Prima abilit&agrave;</div>${abil1}${abilEv}
-| class="black-text min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>${abil2}
-| class="black-text min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>${abild}]=],
+| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Prima abilit&agrave;</div>${abil1}${abilEv}
+| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>${abil2}
+| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>${abild}]=],
         {
             ndex = this.ndex and txt.ff(this.ndex) or "???",
             static = ms.staticLua({
@@ -134,8 +133,8 @@ k.headers = {}
 -- Wikicode for list header: it takes the color name
 k.headers.makeHeader = function(color)
     return txt.interp(
-        [=[{| class="sortable roundy text-center pull-center white-rows" style="border-spacing: 0; padding: 0.3ex; ${bg};"
-|- class="hidden-sm ${text}"
+        [=[{| class="sortable roundy text-center pull-center white-rows bg-gradient" style="border-spacing: 0; padding: 0.3ex; ${bg}"
+|- class="hidden-sm"
 ! style="padding-top: 0.5ex; padding-bottom: 0.5ex;" | [[Elenco Pokémon secondo il Pokédex Nazionale|#]]
 ! Pok&eacute;mon
 ! [[Tipo|Tipi]]
@@ -143,8 +142,7 @@ k.headers.makeHeader = function(color)
 ! Seconda abilit&agrave;
 ! Abilit&agrave; speciale]=],
         {
-            bg = css.horizGradLua({ type = color }),
-            text = cc.forModGradBgLua(color),
+            bg = css.gradient(color),
         }
     )
 end
@@ -152,16 +150,11 @@ end
 k.headers.separator =
     '|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center" style="margin-top: 0.5rem;"'
 
-k.headers.makeFooter = function(color)
-    return txt.interp(
-        [=[|-
-! class="text-left font-small ${text}" colspan="6" style="padding: 0.3ex 0.3em;" |
+k.headers.makeFooter = function()
+    return [=[|-
+! class="text-left font-small" colspan="6" style="padding: 0.3ex 0.3em;" |
 * Le abilità in ''corsivo'' sono ottenibili solo in determinate circostanze.
-|}]=],
-        {
-            text = cc.forModGradBgLua(color),
-        }
-    )
+|}]=]
 end
 
 -- =============================== AbilEntry ===============================
@@ -204,7 +197,7 @@ k.abillist = function(frame)
         makeEntry = k.AbilEntry.new,
         header = k.headers.makeHeader(type),
         separator = k.headers.separator,
-        footer = k.headers.makeFooter(type),
+        footer = k.headers.makeFooter(),
     })
 end
 

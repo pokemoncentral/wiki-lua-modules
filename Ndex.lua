@@ -9,7 +9,7 @@ Example call from WikiCode:
 {{#invoke: ndex | list | 396 397 398 487 487O 422E | color = alola }}
 
 Takes a list of space separated ndexes and print the relative entries. The
-color argument specify the color of the background (a name from modulo colore).
+color argument specify the color of the background (a color name).
 
 The other interface prints only the header, with the color specified:
 {{#invoke: ndex | header | sinnoh }}
@@ -50,7 +50,7 @@ n.Entry.strings = {
     ENTRY = string.gsub(
         [=[
 <div class="width-xl-33 width-md-50 width-sm-100" style="padding: 0.2em;">
-<div class="flex flex-row flex-wrap flex-items-center flex-main-stretch roundy white-bg height-100 vert-middle" style="padding-right: 0.2em; padding-top: 0.1em;"><!--
+<div class="flex flex-row flex-wrap flex-items-center flex-main-stretch roundy bg-white height-100 vert-middle" style="padding-right: 0.2em; padding-top: 0.1em;"><!--
 --><div class="width-xl-15" style="padding: 0.3ex;">#${ndex}</div><!--
 --><div class="width-xl-15">${ms}</div><!--
 --><div class="text-center width-xl-30" style="padding: 0.3ex;">[[${name}]]${form}</div><!--
@@ -61,7 +61,7 @@ n.Entry.strings = {
     ),
 
     HEADER = [=[
-<div class="roundy pull-center text-center flex flex-row flex-wrap flex-items-stretch flex-main-space-evenly width-xl-100" style="${bg}; padding: 0.2em;">]=],
+<div class="bg-gradient roundy pull-center text-center flex flex-row flex-wrap flex-items-stretch flex-main-space-evenly width-xl-100" style="${bg} padding: 0.2em;">]=],
 }
 
 n.Entry.new = function(pokedata, name)
@@ -115,7 +115,7 @@ end
 -- ================================== Header ==================================
 n.headerLua = function(color)
     return txt.interp(n.Entry.strings.HEADER, {
-        bg = css.horizGradLua({ type = color or "pcwiki" }),
+        bg = css.gradient(color or "pcwiki"),
     })
 end
 
