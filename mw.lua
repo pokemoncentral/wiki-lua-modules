@@ -27,6 +27,13 @@ local htmlencode_map = {
 }
 local htmldecode_map = table.flip(htmlencode_map)
 
+-- Accented letters as the parser function #slug writes them
+local slug_map = {
+	['à'] = 'a', ['á'] = 'a', ['è'] = 'e', ['é'] = 'e', ['ì'] = 'i',
+	['ò'] = 'o', ['ù'] = 'u', ['ú'] = 'u', ['ō'] = 'o',
+	['À'] = 'a', ['È'] = 'e', ['É'] = 'e', ['Ì'] = 'i', ['Ò'] = 'o', ['Ù'] = 'u',
+}
+
 -- Title to return for a page. Can be changed for testing
 local pagetitle = "mw"
 
@@ -111,6 +118,17 @@ return {
     clone = function(value)
 		return type(value) ~= 'table' and value or
 				table.map(value, function(x) return x end)
+	end,
+
+	-- Only knows the parser function #slug, that Css uses for color names
+	getCurrentFrame = function()
+		return {
+			callParserFunction = function(_, name, input)
+				assert(name == "#slug", "parser function not mocked: " .. name)
+				local slug = input:gsub("[\195\197][\128-\191]", slug_map):lower()
+				return (slug:gsub("[^a-z0-9]+", "-"):gsub("^-", ""):gsub("-$", ""))
+			end,
+		}
 	end,
 
 	title = {
