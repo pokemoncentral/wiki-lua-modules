@@ -65,13 +65,13 @@ m[2] = {}
 -- stylua: ignore
 m[2].MT = {
 	"dinamipugno", "bottintesta", "maledizione", "rotolamento", "boato",
-	"tossina", "falcecannone", "spaccaroccia", "psicamisù", "introforza",
+	"tossina", "elettrocannone", "spaccaroccia", "psicamisù", "introforza",
 	"giornodisole", "profumino", "russare", "bora", "iper raggio",
 	"ventogelato", "protezione", "pioggiadanza", "gigassorbimento",
 	"resistenza", "frustrazione", "solarraggio", "codacciaio", "dragospiro",
 	"tuono", "terremoto", "ritorno", "fossa", "psichico", "palla ombra",
 	"fangosberla", "doppioteam", "gelopugno", "bullo", "sonnolalia",
-	"fangobomba", "terrempesta", "fuocobomba", "comete", "rafforzatore",
+	"fangobomba", "terrempesta", "fuocobomba", "comete", "ricciolscudo",
 	"tuonopugno", "mangiasogni", "individua", "riposo", "attrazione", "furto",
 	"alacciaio", "fuocopugno", "tagliofuria", "incubo",
 }
@@ -181,9 +181,8 @@ m[6].MN = {
     { { "ROZA", "spaccaroccia" } }, { { "ROZA", "sub" } },
 }
 
-m[7] = {}
 -- stylua: ignore
-m[7].MT = {
+local mt7slusul = {
     "cuordileone", "dragartigli", "psicoshock", "calmamente", "boato",
     "tossina", "grandine", "granfisico", "velenoshock", "introforza",
     "giornodisole", "provocazione", "geloraggio", "bora", "iper raggio",
@@ -206,6 +205,26 @@ m[7].MT = {
     "confidenza",
 }
 
+-- stylua: ignore
+local mt7lgpe = {
+	"bottintesta", "provocazione", "altruismo", "teletrasporto",
+	"riposo", "schermoluce", "protezione", "sostituto",
+	"riflesso", "fossa", "fuocofatuo", "facciata",
+	"breccia", "volo", "movimento sismico", "tuononda",
+	"codadrago", "retromarcia", "codacciaio", "neropulsar",
+	"ripicca", "frana", "tuonopugno", "forbice x",
+	"cascata", "velenpuntura", "tossina", "tripletta",
+	"idrovampata", "granfisico", "fuocopugno", "magibrillio",
+	"calmamente", "dragopulsar", "gelopugno", "fulmine",
+	"lanciafiamme", "tuono", "oltraggio", "psichico",
+	"terremoto", "autodistruzione", "palla ombra", "carineria",
+	"solarraggio", "fuocobomba", "surf", "iper raggio",
+	"troppoforte", "trespolo", "bora", "fangobomba",
+	"megassorbimento", "cannonflash", "geloraggio", "levitoroccia",
+	"giornopaga", "giravvita", "mangiasogni", "megacorno",
+}
+m[7] = { MT = zipLongestWithKeys("SLUSUL", mt7slusul, "LGPE", mt7lgpe) }
+ 
 -- stylua: ignore
 local mt8spsc = {
     [0] = "megapugno", "megacalcio", "giornopaga", "fuocopugno", "gelopugno",
@@ -266,7 +285,7 @@ m[8].DT = {
     "calciardente", "granvoce", "vampata", "cosmoforza", "fanghiglia",
     "ferroscudo", "dragartigli", "granfisico", "calmamente", "fendifoglia",
     "dragodanza", "vortexpalla", "zuffa", "fielepunte", "fuococarica",
-    "forzasfera", "velenpuntura", "neropulsar", "semebomba", "forbice x",
+    "sferapulsar", "velenpuntura", "neropulsar", "semebomba", "forbice x",
     "ronzio", "dragopulsar", "gemmoforza", "focalcolpo", "energipalla",
     "baldeali", "geoforza", "congiura", "cozzata zen", "cannonflash",
     "verdebufera", "vigorcolpo", "sporcolancio", "metaltestata",
@@ -358,7 +377,20 @@ local mt9lpza = {
     "punte", "fielepunte", "neropulsar", "maledizione", "magibrillio",
     "oltraggio", "turbine", "provocazione", "idropompa", "anticura",
     "cascata", "metronomo", "sporcolancio", "elettrotela", "focalcolpo",
-    "cuordileone", "fuococarica", "bora", "tuono", "zuffa"
+    "cuordileone", "fuococarica", "bora", "tuono", "zuffa",
+    -- first DLC
+    "cometapugno", "facciata", "doccia fredda", "canto", "acidobomba",
+    "calciobasso", "nitrocarica", "apripista", "giornopaga", "ventargenteo",
+    "pugnodombra", "funestovento", "forzantica", "attaccalite",
+    "falsofinale", "velenodenti", "psicozanna", "mimica", "bombagnete",
+    "mangiasogni", "semebomba", "ribaltiro", "raggioscossa", "assorbipugno",
+    "doppiosmash", "calciardente", "doppia ala", "doppiocolpo",
+    "sabbiardente", "tempestretta", "alitogelido", "bullo", "fanghiglia",
+    "bruciapelo", "schermaglia", "squamacolpo", "triplo axel",
+    "ventagliente", "capocciata", "tripletta", "idrovampata", "gelolancia",
+    "vuotonda", "petalodanza", "lama solare", "aeroattacco", "abisso",
+    "purogelo", "raggiometeora", "raggio d'acciaio", "incendio",
+    "idrocannone", "radicalbero"
 }
 
 m[9] = { MT = zipLongestWithKeys("SV", mt9sv, "LPZA", mt9lpza) }

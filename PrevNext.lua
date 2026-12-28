@@ -53,13 +53,13 @@ local sup = require("Sup-data")
 p.strings = {
     MAIN_BOX = [=[
 <div style="padding: 0.3em 0;">
-<div class="flex flex-row flex-wrap flex-items-stretch flex-main-stretch roundy text-center bg-gradient text-black" style="padding: 0.2em; ${bg}">${prevbox}${middlebox}${nextbox}</div></div>]=],
+<div class="flex flex-row flex-wrap flex-items-stretch flex-main-stretch roundy-10 text-center bg-gradient text-black" style="padding: 0.2em; ${bg}">${prevbox}${middlebox}${nextbox}</div></div>]=],
     SIDE_BOX = [=[
 <div class="width-xl-30 ${class1}" style="padding: 0.2em;">
-<div class="flex flex-row flex-wrap flex-items-center flex-main-center roundy height-100 ${class2}" style="padding: 0.2em;">${content}</div></div>]=],
+<div class="flex flex-row flex-wrap flex-items-center flex-main-center roundy-5 height-100 ${class2}" style="padding: 0.2em;">${content}</div></div>]=],
     MIDDLE_BOX = [=[
 <div class="width-xl-30 width-sm-100" style="padding: 0.2em;">
-<div class="flex flex-row flex-items-center flex-main-center roundy bg-white height-100" style="padding: 0.2em;">${imgpre}${list}${imgpost}</div></div>]=],
+<div class="flex flex-row flex-items-center flex-main-center roundy-5 bg-white height-100" style="padding: 0.2em;">${imgpre}${list}${imgpost}</div></div>]=],
     PREV_CONTENT = [=[
 <div class="width-xl-100">[[${link}|&larr;]]${spr}${bag}&nbsp;[[${link}|${name}]]${sup}</div>]=],
     NEXT_CONTENT = [=[

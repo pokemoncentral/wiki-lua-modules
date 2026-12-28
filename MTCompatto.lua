@@ -55,13 +55,16 @@ ${listmt}${listmn}${listdt}
 
 A partire da una lista di MT/MN del Modulo:Machines/data,
 ritorna una stringa che contiene i link a
-tutte le mosse in essa contenuta
+tutte le mosse in essa contenuta.
+gen è la generazione, e serve per il numero di cifre del
+numero di MT: dalla nona generazione sono tre.
 
 --]]
 
-local function makeMachinesList(list)
+local function makeMachinesList(list, gen)
+    local figures = (gen or 0) >= 9 and "%03d" or "%02d"
     local mapped = tab.map(list, function(move, num)
-        num = string.format("%02d", num)
+        num = string.format(figures, num)
         if type(move) == "table" then
             return txt.interp("${num} (${games})", {
                 num = num,
@@ -110,19 +113,19 @@ local function MTGen(gen, width)
             kind = "MT",
             roundy = (machines[gen].MN or machines[gen].DT) and ""
                 or "roundybottom",
-            list = makeMachinesList(machines[gen].MT),
+            list = makeMachinesList(machines[gen].MT, gen),
             gen = gens[gen].ext,
         }),
         listmn = machines[gen].MN and txt.interp(strings.LIST_BOX, {
             kind = "MN",
             roundy = "roundybottom",
-            list = makeMachinesList(machines[gen].MN),
+            list = makeMachinesList(machines[gen].MN, gen),
             gen = gens[gen].ext,
         }) or "",
         listdt = machines[gen].DT and txt.interp(strings.LIST_BOX, {
             kind = "DT",
             roundy = "roundybottom",
-            list = makeMachinesList(machines[gen].DT),
+            list = makeMachinesList(machines[gen].DT, gen),
             gen = gens[gen].ext,
         }) or "",
     })

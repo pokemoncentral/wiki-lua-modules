@@ -40,6 +40,7 @@ data.codes = {
 
     -- Serie C
     ['Fusione Duale'] = 'C1',
+    ["La Leggenda del Mare Argentato"] = "C2",
     ["Promo-C"] = "PROMO-C",
 
     -- Speciale

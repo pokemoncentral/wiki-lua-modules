@@ -225,7 +225,7 @@ s.headers = {}
 s.headers.header = txt.interp(
     [=[{| class="bg-gradient roundy-corners text-center pull-center white-rows sortable" style="border-spacing: 0; padding: 0.6ex; ${bg}"
 |-
-! style="padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex;" | [[Elenco Pokémon secondo il Pokédex Nazionale|#]]
+! style="padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex;" | [[Elenco dei Pokémon secondo il Pokédex Nazionale|#]]
 ! colspan="2" style="padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex;" | Pokémon
 ! class="bg roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: ${hp};" | [[Statistiche#PS|PS]]
 ! class="bg roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: ${atk};" | [[Statistiche#Attacco|Attacco]]
@@ -251,7 +251,7 @@ s.headers.header = txt.interp(
 s.headers.firstGenHeader = txt.interp(
     [=[{| class="bg-gradient roundy-corners text-center pull-center white-rows sortable" style="border-spacing: 0; padding: 0.6ex; ${bg}"
 |-
-! style="padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex;" | [[Elenco Pokémon secondo il Pokédex Nazionale|#]]
+! style="padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex;" | [[Elenco dei Pokémon secondo il Pokédex Nazionale|#]]
 ! colspan="2" style="padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex;" | Pokémon
 ! class="bg roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: ${hp};" | [[Statistiche#PS|PS]]
 ! class="bg roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: ${atk};" | [[Statistiche#Attacco|Attacco]]

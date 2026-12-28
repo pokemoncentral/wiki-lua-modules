@@ -113,7 +113,7 @@ s.single = function(frame)
 	local interpData = calcBaseInterpData(p, colors, p.back2 or p.bordercolor or '')
 	interpData.pkmnBackground = interpData.mainBackground
 
-	return string.interp([=[{| class="mw-collapsible mw-collapsed ${collapsiblelighttext} text-center pull-left roundy" style="padding: 0.5ex; ${mainBackground}"
+	return string.interp([=[{| class="mw-collapsible mw-collapsed ${collapsiblelighttext} text-center roundy" style="padding: 0.5ex; ${mainBackground}"
 |-
 | <div class="flex flex-row flex-nowrap flex-items-center flex-main-center" style="padding: 0 2.5em;">
 <div>
@@ -161,7 +161,7 @@ s.tag = function(frame)
 	interpData.sprite2Background = css.horizGradLua{colors.spr2color1, colors.spr2color2}
 	interpData.pkmnBackground = css.vertGradLua{colors.sprcolor1, colors.spr2color2}
 
-	return string.interp([=[{| class="mw-collapsible mw-collapsed ${collapsiblelighttext} text-center pull-left roundy" style="padding: 0.5ex; ${mainBackground}"
+	return string.interp([=[{| class="mw-collapsible mw-collapsed ${collapsiblelighttext} text-center roundy" style="padding: 0.5ex; ${mainBackground}"
 |-
 | <div class="flex flex-row flex-nowrap flex-items-center flex-main-center" style="padding: 0 2.5em;">
 <div>

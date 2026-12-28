@@ -14,7 +14,7 @@ Fusi orari (parametro tz):
 Date in ingresso: ISO 8601 (aaaa-mm-gg, eventualmente seguito da
 Thh:mm[:ss] e da Z o ±hh:mm; senza fuso vale UTC) oppure @<secondi Unix>.
 
-Usato da Template:Ora e Template:Switch a tempo.
+Usato da Template:Ora, Template:Switch a tempo e Template:Countdown.
 
 --]]
 
@@ -365,6 +365,106 @@ t.switch = function(frame)
             "default"
         )
     end
+    return tostring(radice)
+end
+
+--[[
+Testo del conto alla rovescia per r secondi rimanenti (se r è negativo,
+la data è passata e si usa il tempo trascorso). Con formato:
+%g giorni, %h ore, %m minuti, %s secondi (%H %M %S con due cifre),
+%% per il simbolo %. Senza formato: testo automatico in italiano,
+es. "3 giorni, 1 ora e 5 minuti". Stessa logica di MediaWiki:Tempo.js.
+--]]
+t.testoCountdown = function(r, formato)
+    r = math.floor(math.abs(r))
+    local g, h = math.floor(r / 86400), math.floor(r % 86400 / 3600)
+    local m, s = math.floor(r % 3600 / 60), r % 60
+    if formato and formato ~= "" then
+        local val = {
+            g = g,
+            h = h,
+            m = m,
+            s = s,
+            H = string.format("%02d", h),
+            M = string.format("%02d", m),
+            S = string.format("%02d", s),
+            ["%"] = "%",
+        }
+        return (
+            formato:gsub("%%([ghmsHMS%%])", function(c)
+                return tostring(val[c])
+            end)
+        )
+    end
+    if r < 60 then
+        return r > 0 and "meno di un minuto" or "0 minuti"
+    end
+    local pezzi = {}
+    for _, u in ipairs({
+        { g, "giorno", "giorni" },
+        { h, "ora", "ore" },
+        { m, "minuto", "minuti" },
+    }) do
+        if u[1] > 0 then
+            table.insert(pezzi, u[1] .. " " .. (u[1] == 1 and u[2] or u[3]))
+        end
+    end
+    if #pezzi == 1 then
+        return pezzi[1]
+    end
+    return table.concat(pezzi, ", ", 1, #pezzi - 1) .. " e " .. pezzi[#pezzi]
+end
+
+--[[
+{{#invoke: Tempo | countdown | <data ISO> | formato= | dopo= | live=yes }}
+Tempo rimanente fino alla data, oppure tempo trascorso se la data è passata.
+Con dopo= il testo (anche wikitext) viene mostrato al posto del conto alla
+rovescia quando la data è passata; può contenere a sua volta un countdown
+per indicare il tempo trascorso.
+Con %s o %S nel formato l'aggiornamento è al secondo.
+--]]
+t.countdown = function(frame)
+    local args = getArgs(frame)
+    local data = trim(args[1] or args.fine or "")
+    local fine = t.parseIso(data)
+    if not fine then
+        return errore("Countdown: data non valida: " .. mw.text.nowiki(data))
+    end
+    local formato = trim(args.formato or "")
+    local ora = os.time()
+    local span = mw.html
+        .create("span")
+        :addClass("tempo-ora")
+        :attr("data-countdown", intero(fine))
+    if formato ~= "" then
+        span:attr("data-formato", formato)
+    end
+    if args.live == "yes" or formato:find("%%[sS]") then
+        span:attr("data-live", "1")
+    end
+    span:wikitext(mw.text.nowiki(t.testoCountdown(fine - ora, formato)))
+    local dopo = args.dopo and trim(args.dopo) or ""
+    if dopo == "" then
+        return tostring(span)
+    end
+    local scaduto = ora >= fine
+    local radice = mw.html
+        .create("span")
+        :addClass("tempo-switch")
+        :css("display", "contents")
+        :attr("data-intervalli", "/" .. intero(fine))
+    radice
+        :tag("span")
+        :addClass("tempo-caso")
+        :css("display", scaduto and "none" or "contents")
+        :attr("data-caso", "durante")
+        :node(span)
+    radice
+        :tag("span")
+        :addClass("tempo-caso")
+        :css("display", scaduto and "contents" or "none")
+        :attr("data-caso", "dopo")
+        :wikitext(dopo)
     return tostring(radice)
 end
 

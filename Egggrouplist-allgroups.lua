@@ -60,7 +60,7 @@ local makeHeader = function(group, groupsCount)
     return txt.interp(
         [=[{| class="roundy-corners sortable pull-center text-center white-rows bg-gradient" style="border-spacing: 0; padding: 0.3ex; ${bg}"
 |- class="hidden-xs"
-! style="padding-top: 0.5ex; padding-bottom: 0.5ex; padding-left: 0.5ex;" | [[Elenco Pokémon secondo il Pokédex Nazionale|#]]
+! style="padding-top: 0.5ex; padding-bottom: 0.5ex; padding-left: 0.5ex;" | [[Elenco dei Pokémon secondo il Pokédex Nazionale|#]]
 ! class="unsortable" | <span class="hidden-xs">&nbsp;</span>
 ! [[Pokémon]]
 ! class="unsortable" | [[Tipo]]

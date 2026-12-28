@@ -95,7 +95,7 @@ d.butterfree = {
         { item = 'Argenpolvere', perc = 5, games = {'SLUSUL'} },
     },
     {
-        { item = 'Argenpolvere', perc = 5, games = {'SpSc'} },
+        { item = 'Argenpolvere', perc = 5, games = {'SpSc', 'DLPS'}, abbrTypes = {'black', 'color'} },
     },
 }
 d[12] = d.butterfree
@@ -132,6 +132,9 @@ d.beedrill = {
     },
     {
         { item = 'Velenaculeo', perc = 5, games = {'SL', 'UsUl'}, abbrTypes = {'color', 'black'} },
+    },
+    {
+        { item = 'Velenaculeo', perc = 5, games = {'DLPS'}, abbrTypes = {'color'} },
     },
 }
 d[15] = d.beedrill
@@ -191,6 +194,9 @@ d.spearow = {
     {
         { item = 'Beccaffilato', perc = 5, games = {'SLUSUL'} },
     },
+    {
+        { item = 'Beccaffilato', perc = 5, games = {'DLPS'} },
+    },
 }
 d[21] = d.spearow
 d.fearow = {
@@ -214,6 +220,9 @@ d.fearow = {
     },
     {
         { item = 'Beccaffilato', perc = 5, games = {'SLUSUL'} },
+    },
+    {
+        { item = 'Beccaffilato', perc = 5, games = {'DLPS'} },
     },
 }
 d[22] = d.fearow
@@ -261,7 +270,7 @@ d.pikachu = {
         { item = 'Elettropalla', perc = 5, games = {'SLUSUL'} },
     },
     {
-        { item = 'Elettropalla', perc = 5, games = {'SpSc'} },
+        { item = 'Elettropalla', perc = 5, games = {'SpSc', 'DLPS'} },
     },
 }
 d[25] = d.pikachu
@@ -304,6 +313,9 @@ d.sandshrew = {
     {
         { item = 'Presartigli', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
+    {
+        { item = 'Presartigli', perc = 5, games = {'SpSc', 'DL', 'PS'}, abbrTypes = {'black', 'color', 'black'} },
+    },
 }
 d[27] = d.sandshrew
 d.sandslash = {
@@ -327,6 +339,9 @@ d.sandslash = {
     },
     {
         { item = 'Presartigli', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
+    },
+    {
+        { item = 'Presartigli', perc = 5, games = {'SpSc', 'DL', 'PS'}, abbrTypes = {'black', 'color', 'black'} },
     },
 }
 d[28] = d.sandslash
@@ -394,7 +409,7 @@ d.clefairy = {
         { item = 'Pietralunare', perc = 5, games = {'SLUSUL'} },
     },
     {
-        { item = 'Pietralunare', perc = 5, games = {'SpSc'} },
+        { item = 'Pietralunare', perc = 5, games = {'SpSc', 'DLPS'} },
     },
 }
 d[35] = d.clefairy
@@ -426,7 +441,7 @@ d.clefable = {
         { item = 'Pietralunare', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
     {
-        { item = 'Pietralunare', perc = 5, games = {'SpSc'} },
+        { item = 'Pietralunare', perc = 5, games = {'SpSc', 'DLPS'}, abbrTypes = {'black', 'color'} },
     },
 }
 d[36] = d.clefable
@@ -455,7 +470,7 @@ d.vulpix = {
         { item = 'Carbonella', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
     {
-        { item = 'Carbonella', perc = 5, games = {'SpSc'} },
+        { item = 'Carbonella', perc = 5, games = {'SpSc', 'DL', 'PS'}, abbrTypes = {'black', 'color', 'black'} },
     },
 }
 d[37] = d.vulpix
@@ -484,7 +499,7 @@ d.ninetales = {
         { item = 'Carbonella', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
     {
-        { item = 'Carbonella', perc = 5, games = {'SpSc'} },
+        { item = 'Carbonella', perc = 5, games = {'Sp', 'Sc', 'DLPS'}, abbrTypes = {'black', 'color', 'color'} },
     },
 }
 d[38] = d.ninetales
@@ -500,6 +515,9 @@ d.jigglypuff = {
     {
         { item = 'Pietralunare', perc = 5, games = {'SLUSUL'} },
     },
+    {
+        { item = 'Pietralunare', perc = 5, games = {'SpSc', 'DLPS'}, abbrTypes = {'black', 'color'} },
+    },
 }
 d[39] = d.jigglypuff
 d.wigglytuff = {
@@ -513,6 +531,9 @@ d.wigglytuff = {
     {}, {}, {},
     {
         { item = 'Pietralunare', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
+    },
+    {
+        { item = 'Pietralunare', perc = 5, games = {'SpSc', 'DLPS'}, abbrTypes = {'black', 'color'} },
     },
 }
 d[40] = d.wigglytuff
@@ -540,7 +561,7 @@ d.oddish = {
         { item = 'Bulbo', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
     {
-        { item = 'Bulbo', perc = 5, games = {'SpSc'} },
+        { item = 'Bulbo', perc = 5, games = {'SpSc', 'DLPS'} },
     },
 }
 d[43] = d.oddish
@@ -556,7 +577,7 @@ d.gloom = {
         { item = 'Bulbo', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
     {
-        { item = 'Bulbo', perc = 5, games = {'SpSc'} },
+        { item = 'Bulbo', perc = 5, games = {'SpSc', 'DLPS'} },
     },
 }
 d[44] = d.gloom
@@ -572,7 +593,7 @@ d.vileplume = {
         { item = 'Bulbo', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
     {
-        { item = 'Bulbo', perc = 5, games = {'SpSc'} },
+        { item = 'Bulbo', perc = 5, games = {'SpSc', 'DLPS'}, abbrTypes = {'black', 'color'} },
     },
 }
 d[45] = d.vileplume
@@ -605,6 +626,10 @@ d.paras = {
         { item = 'Grande Fungo', perc = 5, games = {'SLUSUL'} },
         { item = 'Minifungo', perc = 50, games = {'SLUSUL'} },
     },
+    {
+        { item = 'Grande Fungo', perc = 5, games = {'DLPS'}, abbrTypes = {'color'} },
+        { item = 'Minifungo', perc = 50, games = {'DLPS'}, abbrTypes = {'color'} },
+    },
 }
 d[46] = d.paras
 d.parasect = {
@@ -636,6 +661,10 @@ d.parasect = {
         { item = 'Grande Fungo', perc = 5, games = {'SL', 'UsUl'}, abbrTypes = {'color', 'black'} },
         { item = 'Minifungo', perc = 50, games = {'SL', 'UsUl'}, abbrTypes = {'color', 'black'} },
     },
+    {
+        { item = 'Grande Fungo', perc = 5, games = {'DLPS'}, abbrTypes = {'color'} },
+        { item = 'Minifungo', perc = 50, games = {'DLPS'}, abbrTypes = {'color'} },
+    },
 }
 d[47] = d.parasect
 d.venonat = {
@@ -664,6 +693,9 @@ d.venomoth = {
     {
         { item = 'Disfoguscio', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
+    {
+        { item = 'Disfoguscio', perc = 5, games = {'DLPS'} },
+    },
 }
 d[49] = d.venomoth
 d.diglett = {
@@ -684,7 +716,7 @@ d.diglett = {
         { item = 'Sabbia Soffice', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
     {
-        { item = 'Sabbia Soffice', perc = 5, games = {'SpSc'} },
+        { item = 'Sabbia Soffice', perc = 5, games = {'SpSc', 'DLPS'} },
     },
 }
 d[50] = d.diglett
@@ -706,7 +738,7 @@ d.dugtrio = {
         { item = 'Sabbia Soffice', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
     {
-        { item = 'Sabbia Soffice', perc = 5, games = {'SpSc'} },
+        { item = 'Sabbia Soffice', perc = 5, games = {'SpSc', 'DLPS'} },
     },
 }
 d[51] = d.dugtrio
@@ -731,7 +763,7 @@ d.meowth = {
         { item = 'Rapidartigli', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
     {
-        { item = 'Rapidartigli', perc = 5, games = {'SpSc'}, abbrTypes = {'color'} },
+        { item = 'Rapidartigli', perc = 5, games = {'SpSc', 'DLPS'}, abbrTypes = {'color', 'color'} },
     },
 }
 d[52] = d.meowth
@@ -753,7 +785,7 @@ d.persian = {
         { item = 'Rapidartigli', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
     {
-        { item = 'Rapidartigli', perc = 5, games = {'SpSc'}, abbrTypes = {'color'} },
+        { item = 'Rapidartigli', perc = 5, games = {'SpSc', 'DLPS'}, abbrTypes = {'color', 'color'} },
     },
 }
 d[53] = d.persian
@@ -865,6 +897,9 @@ d.poliwhirl = {
     {
         { item = 'Roccia di Re', perc = 5, games = {'SLUSUL'} },
     },
+    {
+        { item = 'Roccia di Re', perc = 5, games = {'SpSc', 'DLPS'} },
+    },
 }
 d[61] = d.poliwhirl
 d.poliwrath = {
@@ -889,6 +924,9 @@ d.poliwrath = {
     {
         { item = 'Roccia di Re', perc = 5, games = {'SLUSUL'} },
     },
+    {
+        { item = 'Roccia di Re', perc = 5, games = {'SpSc', 'DLPS'}, abbrTypes = {'black', 'color'} },
+    },
 }
 d[62] = d.poliwrath
 d.abra = {
@@ -910,6 +948,9 @@ d.abra = {
     },
     {
         { item = 'Cucchiaio Torto', perc = 5, games = {'SLUSUL'} },
+    },
+    {
+        { item = 'Cucchiaio Torto', perc = 5, games = {'SpSc', 'DLPS'} },
     },
 }
 d[63] = d.abra
@@ -933,6 +974,9 @@ d.kadabra = {
     {
         { item = 'Cucchiaio Torto', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
+    {
+        { item = 'Cucchiaio Torto', perc = 5, games = {'SpSc', 'DLPS'} },
+    },
 }
 d[64] = d.kadabra
 d.alakazam = {
@@ -955,6 +999,9 @@ d.alakazam = {
     {
         { item = 'Cucchiaio Torto', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
+    {
+        { item = 'Cucchiaio Torto', perc = 5, games = {'SpSc', 'DLPS'}, abbrTypes = {'black', 'color'} },
+    },
 }
 d[65] = d.alakazam
 d.machop = {
@@ -969,7 +1016,7 @@ d.machop = {
         { item = 'Bandana', perc = 5, games = {'SLUSUL'} },
     },
     {
-        { item = 'Bandana', perc = 5, games = {'SpSc'} },
+        { item = 'Bandana', perc = 5, games = {'SpSc', 'DLPS'} },
     },
 }
 d[66] = d.machop
@@ -989,7 +1036,7 @@ d.machoke = {
         { item = 'Bandana', perc = 5, games = {'SLUSUL'} },
     },
     {
-        { item = 'Bandana', perc = 5, games = {'SpSc'} },
+        { item = 'Bandana', perc = 5, games = {'SpSc', 'DLPS'} },
     },
 }
 d[67] = d.machoke
@@ -1009,7 +1056,7 @@ d.machamp = {
         { item = 'Bandana', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
     {
-        { item = 'Bandana', perc = 5, games = {'SpSc'} },
+        { item = 'Bandana', perc = 5, games = {'SpSc', 'DLPS'}, abbrTypes = {'black', 'color'} },
     },
 }
 d[68] = d.machamp
@@ -1048,6 +1095,9 @@ d.tentacool = {
     {
         { item = 'Velenaculeo', perc = 5, games = {'SLUSUL'} },
     },
+    {
+        { item = 'Velenaculeo', perc = 5, games = {'SpSc', 'DLPS'} },
+    },
 }
 d[72] = d.tentacool
 d.tentacruel = {
@@ -1066,6 +1116,9 @@ d.tentacruel = {
     },
     {
         { item = 'Velenaculeo', perc = 5, games = {'SLUSUL'} },
+    },
+    {
+        { item = 'Velenaculeo', perc = 5, games = {'SpSc', 'DLPS'} },
     },
 }
 d[73] = d.tentacruel
@@ -1090,6 +1143,9 @@ d.geodude = {
     },
     {
         { item = 'Pietrastante', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
+    },
+    {
+        { item = 'Pietrastante', perc = 5, games = {'DLPS'} },
     },
 }
 d[74] = d.geodude
@@ -1116,6 +1172,9 @@ d.graveler = {
     {
         { item = 'Pietrastante', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
+    {
+        { item = 'Pietrastante', perc = 5, games = {'DLPS'} },
+    },
 }
 d[75] = d.graveler
 d.golem = {
@@ -1140,6 +1199,9 @@ d.golem = {
     },
     {
         { item = 'Pietrastante', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
+    },
+    {
+        { item = 'Pietrastante', perc = 5, games = {'DLPS'}, abbrTypes = {'color'} },
     },
 }
 d[76] = d.golem
@@ -1191,6 +1253,9 @@ d.slowpoke = {
     {
         { item = 'Rallentocoda', perc = 5, games = {'SLUSUL'} },
     },
+    {
+        { item = 'Rallentocoda', perc = 5, games = {'SpSc', 'DL', 'PS'}, abbrTypes = {'color', 'color', 'black'} },
+    },
 }
 d[79] = d.slowpoke
 d.slowbro = {
@@ -1215,6 +1280,9 @@ d.slowbro = {
     {
         { item = 'Roccia di Re', perc = 5, games = {'SLUSUL'} },
     },
+    {
+        { item = 'Roccia di Re', perc = 5, games = {'SpSc', 'DLPS'}, abbrTypes = {'color', 'color'} },
+    },
 }
 d[80] = d.slowbro
 d.magnemite = {
@@ -1238,6 +1306,9 @@ d.magnemite = {
     },
     {
         { item = 'Metalcoperta', perc = 5, games = {'SLUSUL'} },
+    },
+    {
+        { item = 'Metalcoperta', perc = 5, games = {'SpSc', 'DLPS'} },
     },
 }
 d[81] = d.magnemite
@@ -1264,6 +1335,9 @@ d.magneton = {
     {
         { item = 'Metalcoperta', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
+    {
+        { item = 'Metalcoperta', perc = 5, games = {'SpSc', 'DLPS'}, abbrTypes = {'black', 'color'} },
+    },
 }
 d[82] = d.magneton
 d["farfetch'd"] = {
@@ -1289,7 +1363,7 @@ d["farfetch'd"] = {
         { item = 'Gambo', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
     {
-        { item = 'Gambo', perc = 5, games = {'SpSc'}, abbrTypes = {'color'} },
+        { item = 'Gambo', perc = 5, games = {'SpSc', 'DLPS'}, abbrTypes = {'color', 'black'} },
     },
 }
 d[83] = d["farfetch'd"]
@@ -1312,6 +1386,9 @@ d.doduo = {
     },
     {
         { item = 'Beccaffilato', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
+    },
+    {
+        { item = 'Beccaffilato', perc = 5, games = {'DLPS'} },
     },
 }
 d[84] = d.doduo
@@ -1336,6 +1413,9 @@ d.dodrio = {
     },
     {
         { item = 'Beccaffilato', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
+    },
+    {
+        { item = 'Beccaffilato', perc = 5, games = {'DLPS'}, abbrTypes = {'color'} },
     },
 }
 d[85] = d.dodrio
@@ -1383,6 +1463,9 @@ d.grimer = {
     {
         { item = 'Fangopece', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
+    {
+        { item = 'Fangopece', perc = 5, games = {'DLPS'} },
+    },
 }
 d[88] = d.grimer
 d.muk = {
@@ -1408,6 +1491,9 @@ d.muk = {
     },
     {
         { item = 'Fangopece', perc = 50, games = {'SLUSUL'}, abbrTypes = {'color'} },
+    },
+    {
+        { item = 'Fangopece', perc = 50, games = {'DLPS'}, abbrTypes = {'color'} },
     },
 }
 d[89] = d.muk
@@ -1440,8 +1526,8 @@ d.shellder = {
         { item = 'Perla', perc = 50, games = {'SLUSUL'} },
     },
     {
-        { item = 'Grande Perla', perc = 5, games = {'SpSc'} },
-        { item = 'Perla', perc = 50, games = {'SpSc'} },
+        { item = 'Grande Perla', perc = 5, games = {'SpSc', 'DLPS'} },
+        { item = 'Perla', perc = 50, games = {'SpSc', 'DLPS'} },
     },
 }
 d[90] = d.shellder
@@ -1474,8 +1560,8 @@ d.cloyster = {
         { item = 'Perla', perc = 50, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
     {
-        { item = 'Grande Perla', perc = 5, games = {'SpSc'} },
-        { item = 'Perla', perc = 50, games = {'SpSc'} },
+        { item = 'Grande Perla', perc = 5, games = {'SpSc', 'DLPS'}, abbrTypes = {'black', 'color'} },
+        { item = 'Perla', perc = 50, games = {'SpSc', 'DLPS'}, abbrTypes = {'black', 'color'} },
     },
 }
 d[91] = d.cloyster
@@ -1559,6 +1645,9 @@ d.exeggcute = {
     {
         { item = 'Psicoseme', perc = 5, games = {'SLUSUL'} },
     },
+    {
+        { item = 'Psicoseme', perc = 5, games = {'SpSc'} },
+    },
 }
 d[102] = d.exeggcute
 d.exeggutor = {
@@ -1589,6 +1678,9 @@ d.cubone = {
     {
         { item = 'Ossospesso', perc = 5, games = {'SLUSUL'} },
     },
+    {
+        { item = 'Ossospesso', perc = 5, games = {'SpSc', 'DLPS'} },
+    },
 }
 d[104] = d.cubone
 d.marowak = {
@@ -1612,6 +1704,9 @@ d.marowak = {
     },
     {
         { item = 'Ossospesso', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
+    },
+    {
+        { item = 'Ossospesso', perc = 5, games = {'SpSc', 'DLPS'}, abbrTypes = {'black', 'color'} },
     },
 }
 d[105] = d.marowak
@@ -1644,6 +1739,9 @@ d.lickitung = {
     {
         { item = 'Rallentocoda', perc = 5, games = {'SL', 'UsUl'}, abbrTypes = {'color', 'black'} },
     },
+    {
+        { item = 'Rallentocoda', perc = 5, games = {'SpSc', 'DLPS'} },
+    },
 }
 d[108] = d.lickitung
 d.koffing = {
@@ -1667,7 +1765,7 @@ d.koffing = {
         { item = 'Palla Fumo', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
     {
-        { item = 'Palla Fumo', perc = 5, games = {'SpSc'} },
+        { item = 'Palla Fumo', perc = 5, games = {'SpSc', 'DLPS'}, abbrTypes = {'black', 'color'} },
     },
 }
 d[109] = d.koffing
@@ -1692,7 +1790,7 @@ d.weezing = {
         { item = 'Palla Fumo', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
     {
-        { item = 'Palla Fumo', perc = 5, games = {'SpSc'}, abbrTypes = {'color'} },
+        { item = 'Palla Fumo', perc = 5, games = {'SpSc', 'DLPS'}, abbrTypes = {'color', 'black'} },
     },
 }
 d[110] = d.weezing
@@ -1769,6 +1867,9 @@ d.horsea = {
     {
         { item = 'Squama Drago', perc = 5, games = {'SLUSUL'} },
     },
+    {
+        { item = 'Squama Drago', perc = 5, games = {'SpSc', 'DLPS'} },
+    },
 }
 d[116] = d.horsea
 d.seadra = {
@@ -1793,6 +1894,9 @@ d.seadra = {
     {
         { item = 'Squama Drago', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
+    {
+        { item = 'Squama Drago', perc = 5, games = {'SpSc', 'DLPS'} },
+    },
 }
 d[117] = d.seadra
 d.goldeen = {
@@ -1807,7 +1911,7 @@ d.goldeen = {
         { item = 'Acqua Magica', perc = 5, games = {'SLUSUL'} },
     },
     {
-        { item = 'Acqua Magica', perc = 5, games = {'SpSc'} },
+        { item = 'Acqua Magica', perc = 5, games = {'SpSc', 'DLPS'} },
     },
 }
 d[118] = d.goldeen
@@ -1823,7 +1927,7 @@ d.seaking = {
         { item = 'Acqua Magica', perc = 5, games = {'SLUSUL'} },
     },
     {
-        { item = 'Acqua Magica', perc = 5, games = {'SpSc'} },
+        { item = 'Acqua Magica', perc = 5, games = {'SpSc', 'DLPS'} },
     },
 }
 d[119] = d.seaking
@@ -1855,6 +1959,10 @@ d.staryu = {
         { item = 'Pezzo Stella', perc = 5, games = {'SLUSUL'} },
         { item = 'Polvostella', perc = 50, games = {'SLUSUL'} },
     },
+    {
+        { item = 'Pezzo Stella', perc = 5, games = {'SpSc', 'DLPS'} },
+        { item = 'Polvostella', perc = 50, games = {'SpSc', 'DLPS'} },
+    },
 }
 d[120] = d.staryu
 d.starmie = {
@@ -1884,6 +1992,10 @@ d.starmie = {
     {
         { item = 'Pezzo Stella', perc = 5, games = {'SLUSUL'} },
         { item = 'Polvostella', perc = 50, games = {'SLUSUL'} },
+    },
+    {
+        { item = 'Pezzo Stella', perc = 5, games = {'SpSc', 'DLPS'}, abbrTypes = {'black', 'color'} },
+        { item = 'Polvostella', perc = 50, games = {'SpSc', 'DLPS'}, abbrTypes = {'black', 'color'} },
     },
 }
 d[121] = d.starmie
@@ -1946,6 +2058,9 @@ d.electabuzz = {
     {
         { item = 'Elettritore', perc = 5, games = {'SLUSUL'} },
     },
+    {
+        { item = 'Elettritore', perc = 5, games = {'SpSc', 'DLPS'}, abbrTypes = {'black', 'color'} },
+    },
 }
 d[125] = d.electabuzz
 d.magmar = {
@@ -1969,6 +2084,9 @@ d.magmar = {
     },
     {
         { item = 'Magmatore', perc = 5, games = {'SLUSUL'} },
+    },
+    {
+        { item = 'Magmatore', perc = 5, games = {'SpSc', 'DLPS'}, abbrTypes = {'black', 'color'} },
     },
 }
 d[126] = d.magmar
@@ -2008,7 +2126,7 @@ d.lapras = {
         { item = 'Acqua Magica', perc = 100, games = {'SLUSUL'} },
     },
     {
-        { item = 'Acqua Magica', perc = 100, games = {'SpSc'} },
+        { item = 'Acqua Magica', perc = 100, games = {'SpSc', 'DLPS'} },
     },
 }
 d[131] = d.lapras
@@ -2037,8 +2155,8 @@ d.ditto = {
         { item = 'Velopolvere', perc = 50, games = {'SLUSUL'} },
     },
     {
-        { item = 'Metalpolvere', perc = 5, games = {'SpSc'} },
-        { item = 'Velopolvere', perc = 50, games = {'SpSc'} },
+        { item = 'Metalpolvere', perc = 5, games = {'SpSc', 'DLPS'} },
+        { item = 'Velopolvere', perc = 50, games = {'SpSc', 'DLPS'} },
     },
 }
 d[132] = d.ditto
@@ -2126,7 +2244,7 @@ d.snorlax = {
         { item = 'Avanzi', perc = 100, games = {'SLUSUL'} },
     },
     {
-        { item = 'Avanzi', perc = 100, games = {'SpSc'} },
+        { item = 'Avanzi', perc = 100, games = {'SpSc', 'DLPS'}, abbrTypes = {'black', 'color'} },
     },
 }
 d[143] = d.snorlax
@@ -2170,6 +2288,9 @@ d.dratini = {
     {
         { item = 'Squama Drago', perc = 5, games = {'SLUSUL'} },
     },
+    {
+        { item = 'Squama Drago', perc = 5, games = {'SpSc', 'DLPS'} },
+    },
 }
 d[147] = d.dratini
 d.dragonair = {
@@ -2194,6 +2315,9 @@ d.dragonair = {
     },
     {
         { item = 'Squama Drago', perc = 5, games = {'SLUSUL'} },
+    },
+    {
+        { item = 'Squama Drago', perc = 5, games = {'SpSc', 'DLPS'}, abbrTypes = {'black', 'color'} },
     },
 }
 d[148] = d.dragonair
@@ -2220,6 +2344,9 @@ d.dragonite = {
     {
         { item = 'Squama Drago', perc = 5, games = {'SLUSUL'} },
     },
+    {
+        { item = 'Squama Drago', perc = 5, games = {'SpSc', 'DLPS'}, abbrTypes = {'black', 'color'} },
+    },
 }
 d[149] = d.dragonite
 d.mewtwo = {
@@ -2236,7 +2363,7 @@ d.mew = {
         { item = 'Bacca Amara', perc = 100, games = {'RBG'} },
     },
     {
-        { item = 'Bacca Miracolosa', perc = 2, games = {'OAC'}, abbrTypes = {'color'} },
+        { item = 'Bacca Miracolo', perc = 2, games = {'OAC'}, abbrTypes = {'color'} },
     },
     {
         { item = 'Baccaprugna', perc = 100, games = {'RZ', 'S', 'RFVF'}, abbrTypes = {'color', 'black', 'color'} },
@@ -2254,7 +2381,7 @@ d.mew = {
         { item = 'Baccaprugna', perc = 100, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
     {
-        { item = 'Baccaprugna', perc = 100, games = {'SpSc'}, abbrTypes = {'color'} },
+        { item = 'Baccaprugna', perc = 100, games = {'SpSc', 'DLPS'}, abbrTypes = {'color', 'color'} },
     },
 }
 d[151] = d.mew
@@ -2406,7 +2533,7 @@ d.cleffa = {
         { item = 'Pietralunare', perc = 5, games = {'SLUSUL'} },
     },
     {
-        { item = 'Pietralunare', perc = 5, games = {'SpSc'} },
+        { item = 'Pietralunare', perc = 5, games = {'SpSc', 'DLPS'}, abbrTypes = {'color', 'black'} },
     },
 }
 d[173] = d.cleffa
@@ -2440,7 +2567,7 @@ d.bellossom = {
         { item = 'Bulbo', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
     {
-        { item = 'Bulbo', perc = 5, games = {'SpSc'} },
+        { item = 'Bulbo', perc = 5, games = {'SpSc', 'DLPS'}, abbrTypes = {'black', 'color'} },
     },
 }
 d[182] = d.bellossom
@@ -2469,6 +2596,9 @@ d.politoed = {
     },
     {
         { item = 'Roccia di Re', perc = 5, games = {'SLUSUL'} },
+    },
+    {
+        { item = 'Roccia di Re', perc = 5, games = {'SpSc', 'DLPS'}, abbrTypes = {'black', 'color'} },
     },
 }
 d[186] = d.politoed
@@ -2506,6 +2636,9 @@ d.yanma = {
     {
         { item = 'Grandelente', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
+    {
+        { item = 'Grandelente', perc = 5, games = {'DLPS'}, abbrTypes = {'color'} },
+    },
 }
 d[193] = d.yanma
 d.wooper = {}
@@ -2537,6 +2670,9 @@ d.slowking = {
     },
     {
         { item = 'Roccia di Re', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
+    },
+    {
+        { item = 'Roccia di Re', perc = 5, games = {'SpSc', 'DLPS'}, abbrTypes = {'color', 'color'} },
     },
 }
 d[199] = d.slowking
@@ -2596,7 +2732,7 @@ d.steelix = {
         { item = 'Metalcoperta', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
     {
-        { item = 'Metalcoperta', perc = 5, games = {'SpSc'} },
+        { item = 'Metalcoperta', perc = 5, games = {'SpSc', 'DLPS'} },
     },
 }
 d[208] = d.steelix
@@ -2619,7 +2755,7 @@ d.qwilfish = {
         { item = 'Velenaculeo', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
     {
-        { item = 'Velenaculeo', perc = 5, games = {'SpSc'} },
+        { item = 'Velenaculeo', perc = 5, games = {'SpSc', 'DLPS'} },
     },
 }
 d[211] = d.qwilfish
@@ -2647,7 +2783,7 @@ d.shuckle = {
         { item = 'Succo di Bacca', perc = 100, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
     {
-        { item = 'Succo di Bacca', perc = 100, games = {'SpSc'} },
+        { item = 'Succo di Bacca', perc = 100, games = {'SpSc', 'DLPS'} },
     },
 }
 d[213] = d.shuckle
@@ -2677,7 +2813,7 @@ d.sneasel = {
         { item = 'Rapidartigli', perc = 5, games = {'SLUSUL'} },
     },
     {
-        { item = 'Rapidartigli', perc = 5, games = {'SpSc'} },
+        { item = 'Rapidartigli', perc = 5, games = {'SpSc', 'DLPS'} },
     },
 }
 d[215] = d.sneasel
@@ -2736,6 +2872,7 @@ d.corsola = {
     },
     {
         { item = 'Muschioluce', perc = 5, games = {'SpSc'}, abbrTypes = {'color'} },
+        { item = 'Pietradura', perc = 5, games = {'DLPS'} },
     },
 }
 d[222] = d.corsola
@@ -2758,6 +2895,9 @@ d.skarmory = {
     },
     {
         { item = 'Metalcoperta', perc = 5, games = {'SLUSUL'} },
+    },
+    {
+        { item = 'Metalcoperta', perc = 5, games = {'SpSc', 'DLPS'} },
     },
 }
 d[227] = d.skarmory
@@ -2784,6 +2924,9 @@ d.kingdra = {
     },
     {
         { item = 'Squama Drago', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
+    },
+    {
+        { item = 'Squama Drago', perc = 5, games = {'SpSc', 'DLPS'}, abbrTypes = {'black', 'color'} },
     },
 }
 d[230] = d.kingdra
@@ -2852,6 +2995,9 @@ d.elekid = {
     {
         { item = 'Elettritore', perc = 5, games = {'SLUSUL'} },
     },
+    {
+        { item = 'Elettritore', perc = 5, games = {'SpSc', 'DL', 'PS'}, abbrTypes = {'black', 'black', 'color'} },
+    },
 }
 d[239] = d.elekid
 d.magby = {
@@ -2873,6 +3019,9 @@ d.magby = {
     },
     {
         { item = 'Magmatore', perc = 5, games = {'SLUSUL'} },
+    },
+    {
+        { item = 'Magmatore', perc = 5, games = {'SpSc', 'DL', 'PS'}, abbrTypes = {'black', 'color', 'black'} },
     },
 }
 d[240] = d.magby
@@ -2897,6 +3046,9 @@ d.miltank = {
     {
         { item = 'Latte Mumu', perc = 100, games = {'SLUSUL'} },
     },
+    {
+        { item = 'Latte Mumu', perc = 100, games = {'SpSc', 'DLPS'} },
+    },
 }
 d[241] = d.miltank
 d.blissey = {
@@ -2919,6 +3071,9 @@ d.blissey = {
     },
     {
         { item = 'Fortunuovo', perc = 100, games = {'USUL'} },
+    },
+    {
+        { item = 'Fortunuovo', perc = 100, games = {'SpSc', 'DLPS'}, abbrTypes = {'black', 'color'} },
     },
 }
 d[242] = d.blissey
@@ -2961,7 +3116,7 @@ d[250] = d["ho-oh"]
 d.celebi = {
     {},
     {
-        { item = 'Bacca Miracolosa', perc = 2, games = {'OAC'}, abbrTypes = {'color'} },
+        { item = 'Bacca Miracolo', perc = 2, games = {'OAC'}, abbrTypes = {'color'} },
     },
     {
         { item = 'Baccaprugna', perc = 100, games = {'RZSRFVF'}, abbrTypes = {'color'} },
@@ -2979,7 +3134,7 @@ d.celebi = {
         { item = 'Baccaprugna', perc = 100, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
     {
-        { item = 'Baccaprugna', perc = 100, games = {'SpSc'}, abbrTypes = {'color'} },
+        { item = 'Baccaprugna', perc = 100, games = {'SpSc', 'DLPS'}, abbrTypes = {'color', 'color'} },
     },
 }
 d[251] = d.celebi
@@ -3047,8 +3202,8 @@ d.zigzagoon = {
         { item = 'Pozione', perc = 50, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
     {
-        { item = 'Revitalizzante', perc = 5, games = {'SpSc'}, abbrTypes = {'color'} },
-        { item = 'Pozione', perc = 50, games = {'SpSc'}, abbrTypes = {'color'} },
+        { item = 'Revitalizzante', perc = 5, games = {'SpSc', 'DLPS'}, abbrTypes = {'color', 'black'} },
+        { item = 'Pozione', perc = 50, games = {'SpSc', 'DLPS'}, abbrTypes = {'color', 'black'} },
     },
 }
 d[263] = d.zigzagoon
@@ -3075,8 +3230,8 @@ d.linoone = {
         { item = 'Pozione', perc = 50, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
     {
-        { item = 'Revitalizzante Max', perc = 5, games = {'SpSc'}, abbrTypes = {'color'} },
-        { item = 'Pozione', perc = 50, games = {'SpSc'}, abbrTypes = {'color'} },
+        { item = 'Revitalizzante Max', perc = 5, games = {'SpSc', 'DLPS'}, abbrTypes = {'color', 'color'} },
+        { item = 'Pozione', perc = 50, games = {'SpSc', 'DLPS'}, abbrTypes = {'color', 'color'} },
     },
 }
 d[264] = d.linoone
@@ -3089,6 +3244,10 @@ d.wurmple = {
     {
         { item = 'Luminpolvere', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
         { item = 'Baccapesca', perc = 50, games = {'SLUSUL'}, abbrTypes = {'color'} },
+    },
+    {
+        { item = 'Luminpolvere', perc = 5, games = {'DLPS'} },
+        { item = 'Baccapesca', perc = 50, games = {'DLPS'} },
     },
 }
 d[265] = d.wurmple
@@ -3111,6 +3270,9 @@ d.beautifly = {
     {
         { item = 'Disfoguscio', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
+    {
+        { item = 'Disfoguscio', perc = 5, games = {'DLPS'} },
+    },
 }
 d[267] = d.beautifly
 d.cascoon = {}
@@ -3132,6 +3294,9 @@ d.dustox = {
     {
         { item = 'Disfoguscio', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
+    {
+        { item = 'Disfoguscio', perc = 5, games = {'DL', 'PS'}, abbrTypes = {'color', 'black'} },
+    },
 }
 d[269] = d.dustox
 d.lotad = {
@@ -3143,7 +3308,7 @@ d.lotad = {
         { item = 'Mentalerba', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
     {
-        { item = 'Mentalerba', perc = 5, games = {'Sp', 'Sc'}, abbrTypes = {'color', 'black'} },
+        { item = 'Mentalerba', perc = 5, games = {'Sp', 'Sc', 'DL', 'PS'}, abbrTypes = {'color', 'black', 'color', 'black'} },
     },
 }
 d[270] = d.lotad
@@ -3156,7 +3321,7 @@ d.lombre = {
         { item = 'Mentalerba', perc = 5, games = {'SL', 'UsUl'}, abbrTypes = {'color', 'black'} },
     },
     {
-        { item = 'Mentalerba', perc = 5, games = {'Sp', 'Sc'}, abbrTypes = {'color', 'black'} },
+        { item = 'Mentalerba', perc = 5, games = {'Sp', 'Sc', 'DL', 'PS'}, abbrTypes = {'color', 'black', 'color', 'black'} },
     },
 }
 d[271] = d.lombre
@@ -3169,7 +3334,7 @@ d.ludicolo = {
         { item = 'Mentalerba', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
     {
-        { item = 'Mentalerba', perc = 5, games = {'Sp', 'Sc'}, abbrTypes = {'color', 'black'} },
+        { item = 'Mentalerba', perc = 5, games = {'Sp', 'Sc', 'DLPS'}, abbrTypes = {'color', 'black', 'color'} },
     },
 }
 d[272] = d.ludicolo
@@ -3182,7 +3347,7 @@ d.seedot = {
         { item = 'Vigorerba', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
     {
-        { item = 'Vigorerba', perc = 5, games = {'Sp', 'Sc'}, abbrTypes = {'black', 'color'} },
+        { item = 'Vigorerba', perc = 5, games = {'Sp', 'Sc', 'DL', 'PS'}, abbrTypes = {'black', 'color', 'black', 'color'} },
     },
 }
 d[273] = d.seedot
@@ -3195,7 +3360,7 @@ d.nuzleaf = {
         { item = 'Vigorerba', perc = 5, games = {'SL', 'UsUl'}, abbrTypes = {'color', 'black'} },
     },
     {
-        { item = 'Vigorerba', perc = 5, games = {'Sp', 'Sc'}, abbrTypes = {'black', 'color'} },
+        { item = 'Vigorerba', perc = 5, games = {'Sp', 'Sc', 'DL', 'PS'}, abbrTypes = {'black', 'color', 'black', 'color'} },
     },
 }
 d[274] = d.nuzleaf
@@ -3208,7 +3373,7 @@ d.shiftry = {
         { item = 'Vigorerba', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
     {
-        { item = 'Vigorerba', perc = 5, games = {'Sp', 'Sc'}, abbrTypes = {'black', 'color'} },
+        { item = 'Vigorerba', perc = 5, games = {'Sp', 'Sc', 'DLPS'}, abbrTypes = {'black', 'color', 'color'} },
     },
 }
 d[275] = d.shiftry
@@ -3241,7 +3406,7 @@ d.wingull = {
         { item = 'Piumabella', perc = 50, games = {'SLUSUL'} },
     },
     {
-        { item = 'Piumabella', perc = 50, games = {'SpSc'} },
+        { item = 'Piumabella', perc = 50, games = {'SpSc', 'DLPS'} },
     },
 }
 d[278] = d.wingull
@@ -3255,7 +3420,7 @@ d.pelipper = {
         { item = 'Piumabella', perc = 50, games = {'SLUSUL'} },
     },
     {
-        { item = 'Piumabella', perc = 50, games = {'SpSc'} },
+        { item = 'Piumabella', perc = 50, games = {'SpSc', 'DLPS'} },
     },
 }
 d[279] = d.pelipper
@@ -3272,6 +3437,9 @@ d.surskit = {
     },
     {
         { item = 'Miele', perc = 50, games = {'SLUSUL'} },
+    },
+    {
+        { item = 'Miele', perc = 50, games = {'DLPS'} },
     },
 }
 d[283] = d.surskit
@@ -3292,6 +3460,9 @@ d.masquerain = {
     {
         { item = 'Argenpolvere', perc = 5, games = {'SLUSUL'} },
     },
+    {
+        { item = 'Argenpolvere', perc = 5, games = {'DLPS'}, abbrTypes = {'color'} },
+    },
 }
 d[284] = d.masquerain
 d.shroomish = {
@@ -3309,6 +3480,10 @@ d.shroomish = {
     {
         { item = 'Grande Fungo', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
         { item = 'Minifungo', perc = 50, games = {'SLUSUL'}, abbrTypes = {'color'} },
+    },
+    {
+        { item = 'Grande Fungo', perc = 5, games = {'DLPS'}, abbrTypes = {'color'} },
+        { item = 'Minifungo', perc = 50, games = {'DLPS'}, abbrTypes = {'color'} },
     },
 }
 d[285] = d.shroomish
@@ -3328,6 +3503,10 @@ d.breloom = {
         { item = 'Grande Fungo', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
         { item = 'Minifungo', perc = 50, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
+    {
+        { item = 'Grande Fungo', perc = 5, games = {'DLPS'}, abbrTypes = {'color'} },
+        { item = 'Minifungo', perc = 50, games = {'DLPS'}, abbrTypes = {'color'} },
+    },
 }
 d[286] = d.breloom
 d.slakoth = {}
@@ -3345,7 +3524,7 @@ d.nincada = {
         { item = 'Sabbia Soffice', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
     {
-        { item = 'Sabbia Soffice', perc = 5, games = {'SpSc'} },
+        { item = 'Sabbia Soffice', perc = 5, games = {'SpSc', 'DLPS'} },
     },
 }
 d[290] = d.nincada
@@ -3400,6 +3579,9 @@ d.makuhita = {
     {
         { item = 'Cinturanera', perc = 5, games = {'SLUSUL'} },
     },
+    {
+        { item = 'Cinturanera', perc = 5, games = {'DLPS'}, abbrTypes = {'color'} },
+    },
 }
 d[296] = d.makuhita
 d.hariyama = {
@@ -3419,6 +3601,9 @@ d.hariyama = {
     {
         { item = 'Roccia di Re', perc = 5, games = {'SLUSUL'} },
     },
+    {
+        { item = 'Roccia di Re', perc = 5, games = {'DLPS'}, abbrTypes = {'color'} },
+    },
 }
 d[297] = d.hariyama
 d.azurill = {}
@@ -3436,6 +3621,9 @@ d.nosepass = {
     },
     {
         { item = 'Calamita', perc = 5, games = {'SLUSUL'} },
+    },
+    {
+        { item = 'Calamita', perc = 5, games = {'DLPS'}, abbrTypes = {'color'} },
     },
 }
 d[299] = d.nosepass
@@ -3476,7 +3664,7 @@ d.sableye = {
         { item = 'Grandelente', perc = 5, games = {'SLUSUL'} },
     },
     {
-        { item = 'Grandelente', perc = 5, games = {'Sp', 'Sc'}, abbrTypes = {'color', 'black'} },
+        { item = 'Grandelente', perc = 5, games = {'Sp', 'Sc', 'DL', 'PS'}, abbrTypes = {'color', 'black', 'color', 'black'} },
     },
 }
 d[302] = d.sableye
@@ -3497,6 +3685,9 @@ d.mawile = {
     {
         { item = 'Ferropalla', perc = 5, games = {'Sp', 'Sc'}, abbrTypes = {'black', 'color'} },
     },
+    {
+        { item = 'Ferropalla', perc = 5, games = {'Sp', 'Sc', 'DL', 'PS'}, abbrTypes = {'black', 'color', 'black', 'color'} },
+    },
 }
 d[303] = d.mawile
 d.aron = {
@@ -3515,6 +3706,9 @@ d.aron = {
     },
     {
         { item = 'Pietradura', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
+    },
+    {
+        { item = 'Pietradura', perc = 5, games = {'SpSc', 'DLPS'} },
     },
 }
 d[304] = d.aron
@@ -3535,6 +3729,9 @@ d.lairon = {
     {
         { item = 'Pietradura', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
+    {
+        { item = 'Pietradura', perc = 5, games = {'SpSc', 'DLPS'} },
+    },
 }
 d[305] = d.lairon
 d.aggron = {
@@ -3553,6 +3750,9 @@ d.aggron = {
     },
     {
         { item = 'Pietradura', perc = 5, games = {'SL', 'UsUl'}, abbrTypes = {'color', 'black'} },
+    },
+    {
+        { item = 'Pietradura', perc = 5, games = {'SpSc', 'DLPS'}, abbrTypes = {'black', 'color'} },
     },
 }
 d[306] = d.aggron
@@ -3592,6 +3792,9 @@ d.volbeat = {
     {
         { item = 'Luminpolvere', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
+    {
+        { item = 'Luminpolvere', perc = 5, games = {'DLPS'} },
+    },
 }
 d[313] = d.volbeat
 d.illumise = {
@@ -3601,6 +3804,9 @@ d.illumise = {
     },
     {
         { item = 'Luminpolvere', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
+    },
+    {
+        { item = 'Luminpolvere', perc = 5, games = {'DLPS'} },
     },
 }
 d[314] = d.illumise
@@ -3623,7 +3829,7 @@ d.roselia = {
         { item = 'Velenaculeo', perc = 5, games = {'SL', 'UsUl'}, abbrTypes = {'black', 'color'} },
     },
     {
-        { item = 'Velenaculeo', perc = 5, games = {'SpSc'} },
+        { item = 'Velenaculeo', perc = 5, games = {'SpSc', 'DLPS'} },
     },
 }
 d[315] = d.roselia
@@ -3647,6 +3853,10 @@ d.gulpin = {
         { item = 'Baccacedro', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
         { item = 'Baccarancia', perc = 50, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
+    {
+        { item = 'Baccacedro', perc = 5, games = {'DLPS'}, abbrTypes = {'color'} },
+        { item = 'Baccarancia', perc = 50, games = {'DLPS'}, abbrTypes = {'color'} },
+    },
 }
 d[316] = d.gulpin
 d.swalot = {
@@ -3669,6 +3879,10 @@ d.swalot = {
         { item = 'Baccacedro', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
         { item = 'Baccarancia', perc = 50, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
+    {
+        { item = 'Baccacedro', perc = 5, games = {'DLPS'}, abbrTypes = {'color'} },
+        { item = 'Baccarancia', perc = 50, games = {'DLPS'}, abbrTypes = {'color'} },
+    },
 }
 d[317] = d.swalot
 d.carvanha = {
@@ -3685,6 +3899,9 @@ d.carvanha = {
     {
         { item = 'Denteabissi', perc = 5, games = {'SL', 'UsUl'}, abbrTypes = {'color', 'black'} },
     },
+    {
+        { item = 'Denteabissi', perc = 5, games = {'DLPS'} },
+    },
 }
 d[318] = d.carvanha
 d.sharpedo = {
@@ -3700,6 +3917,9 @@ d.sharpedo = {
     },
     {
         { item = 'Denteabissi', perc = 5, games = {'SLUSUL'} },
+    },
+    {
+        { item = 'Denteabissi', perc = 5, games = {'DLPS'} },
     },
 }
 d[319] = d.sharpedo
@@ -3742,7 +3962,7 @@ d.torkoal = {
         { item = 'Carbonella', perc = 5, games = {'SLUSUL'} },
     },
     {
-        { item = 'Carbonella', perc = 5, games = {'SpSc'} },
+        { item = 'Carbonella', perc = 5, games = {'SpSc', 'DLPS'} },
     },
 }
 d[324] = d.torkoal
@@ -3799,7 +4019,7 @@ d.trapinch = {
         { item = 'Sabbia Soffice', perc = 5, games = {'SLUSUL'} },
     },
     {
-        { item = 'Sabbia Soffice', perc = 5, games = {'SpSc'} },
+        { item = 'Sabbia Soffice', perc = 5, games = {'SpSc', 'DLPS'} },
     },
 }
 d[328] = d.trapinch
@@ -3824,6 +4044,9 @@ d.cacnea = {
     {
         { item = 'Vischiopunta', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
+    {
+        { item = 'Vischiopunta', perc = 5, games = {'DLPS'} },
+    },
 }
 d[331] = d.cacnea
 d.cacturne = {
@@ -3842,6 +4065,9 @@ d.cacturne = {
     },
     {
         { item = 'Vischiopunta', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
+    },
+    {
+        { item = 'Vischiopunta', perc = 5, games = {'DLPS'} },
     },
 }
 d[332] = d.cacturne
@@ -3863,6 +4089,9 @@ d.zangoose = {
     {
         { item = 'Rapidartigli', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
+    {
+        { item = 'Rapidartigli', perc = 5, games = {'DL', 'PS'}, abbrTypes = {'black', 'color'} },
+    },
 }
 d[335] = d.zangoose
 d.seviper = {
@@ -3873,6 +4102,9 @@ d.seviper = {
     },
     {
         { item = 'Disfoguscio', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
+    },
+    {
+        { item = 'Disfoguscio', perc = 5, games = {'DL', 'PS'}, abbrTypes = {'color', 'black'} },
     },
 }
 d[336] = d.seviper
@@ -3897,8 +4129,8 @@ d.lunatone = {
         { item = 'Polvostella', perc = 50, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
     {
-        { item = 'Pietralunare', perc = 5, games = {'Sp', 'Sc'}, abbrTypes = {'color', 'black'} },
-        { item = 'Polvostella', perc = 50, games = {'Sp', 'Sc'}, abbrTypes = {'color', 'black'} },
+        { item = 'Pietralunare', perc = 5, games = {'Sp', 'Sc', 'DL', 'PS'}, abbrTypes = {'color', 'black', 'color', 'black'} },
+        { item = 'Polvostella', perc = 50, games = {'Sp', 'Sc', 'DL', 'PS'}, abbrTypes = {'color', 'black', 'color', 'black'} },
     },
 }
 d[337] = d.lunatone
@@ -3923,8 +4155,8 @@ d.solrock = {
         { item = 'Polvostella', perc = 50, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
     {
-        { item = 'Pietrasolare', perc = 5, games = {'Sp', 'Sc'}, abbrTypes = {'black', 'color'} },
-        { item = 'Polvostella', perc = 50, games = {'Sp', 'Sc'}, abbrTypes = {'black', 'color'} },
+        { item = 'Pietrasolare', perc = 5, games = {'Sp', 'Sc', 'DL', 'PS'}, abbrTypes = {'black', 'color', 'black', 'color'} },
+        { item = 'Polvostella', perc = 50, games = {'Sp', 'Sc', 'DL', 'PS'}, abbrTypes = {'black', 'color', 'black', 'color'} },
     },
 }
 d[338] = d.solrock
@@ -3945,7 +4177,7 @@ d.baltoy = {
         { item = 'Cretaluce', perc = 5, games = {'SL', 'Us', 'Ul'}, abbrTypes = {'color', 'color', 'black'} },
     },
     {
-        { item = 'Cretaluce', perc = 5, games = {'SpSc'} },
+        { item = 'Cretaluce', perc = 5, games = {'SpSc', 'DLPS'} },
     },
 }
 d[343] = d.baltoy
@@ -3958,7 +4190,7 @@ d.claydol = {
         { item = 'Cretaluce', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
     {
-        { item = 'Cretaluce', perc = 5, games = {'SpSc'} },
+        { item = 'Cretaluce', perc = 5, games = {'SpSc', 'DLPS'}, abbrTypes = {'black', 'color'} },
     },
 }
 d[344] = d.claydol
@@ -3976,6 +4208,9 @@ d.lileep = {
     {
         { item = 'Granradice', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
+    {
+        { item = 'Granradice', perc = 5, games = {'SpSc', 'DLPS'}, abbrTypes = {'black', 'color'} },
+    },
 }
 d[345] = d.lileep
 d.cradily = {
@@ -3991,6 +4226,9 @@ d.cradily = {
     },
     {
         { item = 'Granradice', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
+    },
+    {
+        { item = 'Granradice', perc = 5, games = {'SpSc', 'DLPS'}, abbrTypes = {'color', 'color'} },
     },
 }
 d[346] = d.cradily
@@ -4018,6 +4256,9 @@ d.castform = {
     },
     {
         { item = 'Acqua Magica', perc = 100, games = {'SLUSUL'} },
+    },
+    {
+        { item = 'Acqua Magica', perc = 100, games = {'DLPS'}, abbrTypes = {'color'} },
     },
 }
 d[351] = d.castform
@@ -4051,6 +4292,9 @@ d.shuppet = {
     {
         { item = 'Spettrotarga', perc = 5, games = {'SL', 'UsUl'}, abbrTypes = {'color', 'black'} },
     },
+    {
+        { item = 'Spettrotarga', perc = 5, games = {'DLPS'}, abbrTypes = {'color'} },
+    },
 }
 d[353] = d.shuppet
 d.banette = {
@@ -4069,6 +4313,9 @@ d.banette = {
     },
     {
         { item = 'Spettrotarga', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
+    },
+    {
+        { item = 'Spettrotarga', perc = 5, games = {'DLPS'} },
     },
 }
 d[354] = d.banette
@@ -4090,7 +4337,7 @@ d.duskull = {
         { item = 'Spettrotarga', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
     {
-        { item = 'Spettrotarga', perc = 5, games = {'SpSc'} },
+        { item = 'Spettrotarga', perc = 5, games = {'SpSc', 'DLPS'} },
     },
 }
 d[355] = d.duskull
@@ -4112,7 +4359,7 @@ d.dusclops = {
         { item = 'Spettrotarga', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
     {
-        { item = 'Spettrotarga', perc = 5, games = {'SpSc'} },
+        { item = 'Spettrotarga', perc = 5, games = {'SpSc', 'DLPS'} },
     },
 }
 d[356] = d.dusclops
@@ -4131,6 +4378,9 @@ d.chimecho = {
     },
     {
         { item = 'Velopuro', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
+    },
+    {
+        { item = 'Velopuro', perc = 5, games = {'DLPS'} },
     },
 }
 d[358] = d.chimecho
@@ -4158,7 +4408,7 @@ d.snorunt = {
         { item = 'Palla di Neve', perc = 5, games = {'SLUSUL'} },
     },
     {
-        { item = 'Palla di Neve', perc = 5, games = {'SpSc'} },
+        { item = 'Palla di Neve', perc = 5, games = {'SpSc', 'DLPS'} },
     },
 }
 d[361] = d.snorunt
@@ -4200,6 +4450,10 @@ d.clamperl = {
         { item = 'Grande Perla', perc = 5, games = {'SL', 'UsUl'}, abbrTypes = {'color', 'black'} },
         { item = 'Perla', perc = 50, games = {'SL', 'UsUl'}, abbrTypes = {'color', 'black'} },
     },
+    {
+        { item = 'Grande Perla', perc = 5, games = {'DLPS'} },
+        { item = 'Perla', perc = 50, games = {'DLPS'} },
+    },
 }
 d[366] = d.clamperl
 d.huntail = {
@@ -4216,6 +4470,9 @@ d.huntail = {
     {
         { item = 'Denteabissi', perc = 5, games = {'SL', 'UsUl'}, abbrTypes = {'color', 'black'} },
     },
+    {
+        { item = 'Denteabissi', perc = 5, games = {'DLPS'}, abbrTypes = {'color'} },
+    },
 }
 d[367] = d.huntail
 d.gorebyss = {
@@ -4231,6 +4488,9 @@ d.gorebyss = {
     },
     {
         { item = 'Squamabissi', perc = 5, games = {'SL', 'UsUl'}, abbrTypes = {'color', 'black'} },
+    },
+    {
+        { item = 'Squamabissi', perc = 5, games = {'DLPS'}, abbrTypes = {'color'} },
     },
 }
 d[368] = d.gorebyss
@@ -4251,6 +4511,9 @@ d.relicanth = {
     {
         { item = 'Squamabissi', perc = 5, games = {'SLUSUL'} },
     },
+    {
+        { item = 'Squamabissi', perc = 5, games = {'DLPS'} },
+    },
 }
 d[369] = d.relicanth
 d.luvdisc = {
@@ -4269,6 +4532,9 @@ d.luvdisc = {
     },
     {
         { item = 'Squama Cuore', perc = 50, games = {'SLUSUL'} },
+    },
+    {
+        { item = 'Squama Cuore', perc = 50, games = {'DLPS'} },
     },
 }
 d[370] = d.luvdisc
@@ -4289,6 +4555,9 @@ d.bagon = {
     {
         { item = 'Dentedidrago', perc = 5, games = {'SLUSUL'} },
     },
+    {
+        { item = 'Dentedidrago', perc = 5, games = {'Sp', 'Sc', 'DL', 'PS'}, abbrTypes = {'black', 'color', 'color', 'black'} },
+    },
 }
 d[371] = d.bagon
 d.shelgon = {
@@ -4307,6 +4576,9 @@ d.shelgon = {
     },
     {
         { item = 'Dentedidrago', perc = 5, games = {'SLUSUL'} },
+    },
+    {
+        { item = 'Dentedidrago', perc = 5, games = {'SpSc', 'DL', 'PS'}, abbrTypes = {'color', 'color', 'black'} },
     },
 }
 d[372] = d.shelgon
@@ -4327,6 +4599,9 @@ d.salamence = {
     {
         { item = 'Dentedidrago', perc = 5, games = {'SLUSUL'} },
     },
+    {
+        { item = 'Dentedidrago', perc = 5, games = {'Sp', 'Sc', 'DLPS'}, abbrTypes = {'black', 'color', 'color'} },
+    },
 }
 d[373] = d.salamence
 d.beldum = {
@@ -4345,6 +4620,9 @@ d.beldum = {
     },
     {
         { item = 'Metalcoperta', perc = 5, games = {'SLUSUL'} },
+    },
+    {
+        { item = 'Metalcoperta', perc = 5, games = {'SpSc', 'DLPS'} },
     },
 }
 d[374] = d.beldum
@@ -4365,6 +4643,9 @@ d.metang = {
     {
         { item = 'Metalcoperta', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
+    {
+        { item = 'Metalcoperta', perc = 5, games = {'SpSc', 'DLPS'}, abbrTypes = {'black', 'color'} },
+    },
 }
 d[375] = d.metang
 d.metagross = {
@@ -4383,6 +4664,9 @@ d.metagross = {
     },
     {
         { item = 'Metalcoperta', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
+    },
+    {
+        { item = 'Metalcoperta', perc = 5, games = {'SpSc', 'DLPS'}, abbrTypes = {'black', 'color'} },
     },
 }
 d[376] = d.metagross
@@ -4420,7 +4704,7 @@ d.jirachi = {
         { item = 'Pezzo Stella', perc = 100, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
     {
-        { item = 'Pezzo Stella', perc = 100, games = {'SpSc'}, abbrTypes = {'color'} },
+        { item = 'Pezzo Stella', perc = 100, games = {'SpSc', 'DLPS'}, abbrTypes = {'color', 'color'} },
     },
 }
 d[385] = d.jirachi
@@ -4502,6 +4786,9 @@ d.kricketot = {
     {
         { item = 'Plessimetro', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
+    {
+        { item = 'Plessimetro', perc = 5, games = {'DLPS'} },
+    },
 }
 d[401] = d.kricketot
 d.kricketune = {
@@ -4517,6 +4804,9 @@ d.kricketune = {
     },
     {
         { item = 'Plessimetro', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
+    },
+    {
+        { item = 'Plessimetro', perc = 5, games = {'DLPS'} },
     },
 }
 d[402] = d.kricketune
@@ -4541,7 +4831,7 @@ d.budew = {
         { item = 'Velenaculeo', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
     {
-        { item = 'Velenaculeo', perc = 5, games = {'SpSc'} },
+        { item = 'Velenaculeo', perc = 5, games = {'SpSc', 'DLPS'} },
     },
 }
 d[406] = d.budew
@@ -4561,7 +4851,7 @@ d.roserade = {
         { item = 'Velenaculeo', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
     {
-        { item = 'Velenaculeo', perc = 5, games = {'SpSc'} },
+        { item = 'Velenaculeo', perc = 5, games = {'SpSc', 'DLPS'}, abbrTypes = {'black', 'color'} },
     },
 }
 d[407] = d.roserade
@@ -4589,6 +4879,9 @@ d.wormadam = {
     {
         { item = 'Argenpolvere', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
+    {
+        { item = 'Argenpolvere', perc = 5, games = {'DLPS'}, abbrTypes = {'color'} },
+    },
 }
 d[413] = d.wormadam
 d.mothim = {
@@ -4604,6 +4897,9 @@ d.mothim = {
     },
     {
         { item = 'Argenpolvere', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
+    },
+    {
+        { item = 'Argenpolvere', perc = 5, games = {'DLPS'}, abbrTypes = {'color'} },
     },
 }
 d[414] = d.mothim
@@ -4623,7 +4919,7 @@ d.combee = {
         { item = 'Miele', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
     {
-        { item = 'Miele', perc = 5, games = {'SpSc'} },
+        { item = 'Miele', perc = 5, games = {'SpSc', 'DLPS'} },
     },
 }
 d[415] = d.combee
@@ -4642,7 +4938,7 @@ d.vespiquen = {
         { item = 'Velenaculeo', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
     {
-        { item = 'Velenaculeo', perc = 5, games = {'SpSc'} },
+        { item = 'Velenaculeo', perc = 5, games = {'SpSc', 'DLPS'}, abbrTypes = {'black', 'color'} },
     },
 }
 d[416] = d.vespiquen
@@ -4683,7 +4979,7 @@ d.cherubi = {
         { item = 'Miracolseme', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
     {
-        { item = 'Miracolseme', perc = 5, games = {'SpSc'} },
+        { item = 'Miracolseme', perc = 5, games = {'SpSc', 'DLPS'} },
     },
 }
 d[420] = d.cherubi
@@ -4702,7 +4998,7 @@ d.cherrim = {
         { item = 'Miracolseme', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
     {
-        { item = 'Miracolseme', perc = 5, games = {'SpSc'} },
+        { item = 'Miracolseme', perc = 5, games = {'SpSc', 'DLPS'}, abbrTypes = {'color', 'color'} },
     },
 }
 d[421] = d.cherrim
@@ -4781,6 +5077,9 @@ d.chingling = {
     {
         { item = 'Velopuro', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
+    {
+        { item = 'Velopuro', perc = 5, games = {'DLPS'} },
+    },
 }
 d[433] = d.chingling
 d.stunky = {
@@ -4818,7 +5117,7 @@ d.bronzor = {
         { item = 'Metalcoperta', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
     {
-        { item = 'Metalcoperta', perc = 5, games = {'SpSc'} },
+        { item = 'Metalcoperta', perc = 5, games = {'SpSc', 'DLPS'} },
     },
 }
 d[436] = d.bronzor
@@ -4837,7 +5136,7 @@ d.bronzong = {
         { item = 'Metalcoperta', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
     {
-        { item = 'Metalcoperta', perc = 5, games = {'SpSc'} },
+        { item = 'Metalcoperta', perc = 5, games = {'SpSc', 'DLPS'} },
     },
 }
 d[437] = d.bronzong
@@ -4870,6 +5169,9 @@ d.happiny = {
     {
         { item = 'Pietraovale', perc = 50, games = {'SLUSUL'} },
     },
+    {
+        { item = 'Pietraovale', perc = 50, games = {'SpSc', 'DLPS'}, abbrTypes = {'color', 'black'} },
+    },
 }
 d[440] = d.happiny
 d.chatot = {
@@ -4885,6 +5187,9 @@ d.chatot = {
     },
     {
         { item = 'Plessimetro', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
+    },
+    {
+        { item = 'Plessimetro', perc = 5, games = {'DLPS'} },
     },
 }
 d[441] = d.chatot
@@ -4940,7 +5245,7 @@ d.munchlax = {
         { item = 'Avanzi', perc = 100, games = {'SLUSUL'} },
     },
     {
-        { item = 'Avanzi', perc = 100, games = {'SpSc'} },
+        { item = 'Avanzi', perc = 100, games = {'SpSc', 'DLPS'} },
     },
 }
 d[446] = d.munchlax
@@ -4967,7 +5272,7 @@ d.skorupi = {
         { item = 'Velenaculeo', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
     {
-        { item = 'Velenaculeo', perc = 5, games = {'SpSc'} },
+        { item = 'Velenaculeo', perc = 5, games = {'SpSc', 'DLPS'} },
     },
 }
 d[451] = d.skorupi
@@ -4986,7 +5291,7 @@ d.drapion = {
         { item = 'Velenaculeo', perc = 5, games = {'SL', 'UsUl'}, abbrTypes = {'color', 'black'} },
     },
     {
-        { item = 'Velenaculeo', perc = 5, games = {'SpSc'} },
+        { item = 'Velenaculeo', perc = 5, games = {'SpSc', 'DLPS'}, abbrTypes = {'black', 'color'} },
     },
 }
 d[452] = d.drapion
@@ -5005,7 +5310,7 @@ d.croagunk = {
         { item = 'Fangopece', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
     {
-        { item = 'Fangopece', perc = 5, games = {'Sp', 'Sc'}, abbrTypes = {'color', 'black'} },
+        { item = 'Fangopece', perc = 5, games = {'Sp', 'Sc', 'DLPS'}, abbrTypes = {'color', 'black', 'black'} },
     },
 }
 d[453] = d.croagunk
@@ -5024,7 +5329,7 @@ d.toxicroak = {
         { item = 'Fangopece', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
     {
-        { item = 'Fangopece', perc = 5, games = {'Sp', 'Sc'}, abbrTypes = {'color', 'black'} },
+        { item = 'Fangopece', perc = 5, games = {'Sp', 'Sc', 'DLPS'}, abbrTypes = {'color', 'black', 'color'} },
     },
 }
 d[454] = d.toxicroak
@@ -5067,7 +5372,7 @@ d.snover = {
         { item = 'Gelomai', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
     {
-        { item = 'Gelomai', perc = 5, games = {'SpSc'} },
+        { item = 'Gelomai', perc = 5, games = {'SpSc', 'DLPS'} },
     },
 }
 d[459] = d.snover
@@ -5086,7 +5391,7 @@ d.abomasnow = {
         { item = 'Gelomai', perc = 5, games = {'SL', 'UsUl'}, abbrTypes = {'color', 'black'} },
     },
     {
-        { item = 'Gelomai', perc = 5, games = {'SpSc'} },
+        { item = 'Gelomai', perc = 5, games = {'SpSc', 'DLPS'} },
     },
 }
 d[460] = d.abomasnow
@@ -5108,7 +5413,7 @@ d.weavile = {
         { item = 'Rapidartigli', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
     {
-        { item = 'Rapidartigli', perc = 5, games = {'SpSc'} },
+        { item = 'Rapidartigli', perc = 5, games = {'SpSc', 'DLPS'}, abbrTypes = {'black', 'color'} },
     },
 }
 d[461] = d.weavile
@@ -5126,6 +5431,9 @@ d.magnezone = {
     {
         { item = 'Metalcoperta', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
+    {
+        { item = 'Metalcoperta', perc = 5, games = {'SpSc', 'DLPS'}, abbrTypes = {'black', 'color'} },
+    },
 }
 d[462] = d.magnezone
 d.lickilicky = {
@@ -5141,6 +5449,9 @@ d.lickilicky = {
     },
     {
         { item = 'Rallentocoda', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
+    },
+    {
+        { item = 'Rallentocoda', perc = 5, games = {'SpSc', 'DLPS'}, abbrTypes = {'black', 'color'} },
     },
 }
 d[463] = d.lickilicky
@@ -5161,6 +5472,9 @@ d.electivire = {
     {
         { item = 'Elettritore', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
+    {
+        { item = 'Elettritore', perc = 5, games = {'SpSc', 'DLPS'}, abbrTypes = {'black', 'color'} },
+    },
 }
 d[466] = d.electivire
 d.magmortar = {
@@ -5175,6 +5489,9 @@ d.magmortar = {
     },
     {
         { item = 'Magmatore', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
+    },
+    {
+        { item = 'Magmatore', perc = 5, games = {'SpSc', 'DLPS'}, abbrTypes = {'black', 'color'} },
     },
 }
 d[467] = d.magmortar
@@ -5193,6 +5510,9 @@ d.yanmega = {
     },
     {
         { item = 'Grandelente', perc = 5, games = {'SL', 'UsUl'}, abbrTypes = {'color', 'black'} },
+    },
+    {
+        { item = 'Grandelente', perc = 5, games = {'DLPS'}, abbrTypes = {'color'} },
     },
 }
 d[469] = d.yanmega
@@ -5220,7 +5540,10 @@ d.probopass = {
         { item = 'Pietradura', perc = 5, games = {'XYROZA'}, abbrTypes = {'color'} },
     },
     {
-        { item = 'Pietradura', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
+        { item = 'Calamita', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
+    },
+    {
+        { item = 'Calamita', perc = 5, games = {'DLPS'}, abbrTypes = {'color'} },
     },
 }
 d[476] = d.probopass
@@ -5239,7 +5562,7 @@ d.dusknoir = {
         { item = 'Spettrotarga', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
     {
-        { item = 'Spettrotarga', perc = 5, games = {'SpSc'} },
+        { item = 'Spettrotarga', perc = 5, games = {'SpSc', 'DLPS'}, abbrTypes = {'black', 'color'} },
     },
 }
 d[477] = d.dusknoir
@@ -5292,6 +5615,9 @@ d.shaymin = {
     },
     {
         { item = 'Baccaprugna', perc = 100, games = {'SLUSUL'}, abbrTypes = {'color'} },
+    },
+    {
+        { item = 'Baccaprugna', perc = 100, games = {'DLPS'}, abbrTypes = {'color'} },
     },
 }
 d[492] = d.shaymin
@@ -5485,6 +5811,10 @@ d.audino = {
         { item = 'Baccacedro', perc = 5, games = {'SL', 'UsUl'}, abbrTypes = {'color', 'black'} },
         { item = 'Baccarancia', perc = 50, games = {'SL', 'UsUl'}, abbrTypes = {'color', 'black'} },
     },
+    {
+        { item = 'Baccacedro', perc = 5, games = {'SpSc'} },
+        { item = 'Baccarancia', perc = 50, games = {'SpSc'} },
+    },
 }
 d[531] = d.audino
 d.timburr = {}
@@ -5530,7 +5860,7 @@ d.throh = {
         { item = 'Cinturanera', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
     {
-        { item = 'Cinturanera', perc = 5, games = {'SpSc'} },
+        { item = 'Cinturanera', perc = 5, games = {'Sp', 'Sc'}, abbrTypes = {'color', 'black'} },
     },
 }
 d[538] = d.throh
@@ -5547,7 +5877,7 @@ d.sawk = {
         { item = 'Cinturanera', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
     {
-        { item = 'Cinturanera', perc = 5, games = {'SpSc'} },
+        { item = 'Cinturanera', perc = 5, games = {'Sp', 'Sc'}, abbrTypes = {'black', 'color'} },
     },
 }
 d[539] = d.sawk
@@ -5602,6 +5932,9 @@ d.venipede = {
     {
         { item = 'velenaculeo', perc = 5, games = {'SL', 'UsUl'}, abbrTypes = {'black', 'color'} },
     },
+    {
+        { item = 'velenaculeo', perc = 5, games = {'SpSc'} },
+    },
 }
 d[543] = d.venipede
 d.whirlipede = {
@@ -5616,6 +5949,9 @@ d.whirlipede = {
     {
         { item = 'velenaculeo', perc = 5, games = {'USUL'}, abbrTypes = {'color'} },
     },
+    {
+        { item = 'velenaculeo', perc = 5, games = {'SpSc'}, abbrTypes = {'color'} },
+    },
 }
 d[544] = d.whirlipede
 d.scolipede = {
@@ -5629,6 +5965,9 @@ d.scolipede = {
     },
     {
         { item = 'velenaculeo', perc = 5, games = {'USUL'}, abbrTypes = {'color'} },
+    },
+    {
+        { item = 'velenaculeo', perc = 5, games = {'SpSc'} },
     },
 }
 d[545] = d.scolipede
@@ -5648,7 +5987,7 @@ d.whimsicott = {
         { item = 'Bulbo', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
     {
-        { item = 'Bulbo', perc = 5, games = {'SpSc'} },
+        { item = 'Bulbo', perc = 5, games = {'SpSc'}, abbrTypes = {'color'} },
     },
 }
 d[547] = d.whimsicott
@@ -5657,12 +5996,18 @@ d.petilil = {
     {
         { item = 'Bulbo', perc = 5, games = {'So', 'L', 'Us', 'Ul'}, abbrTypes = {'color', 'black', 'color', 'black'} },
     },
+    {
+        { item = 'Bulbo', perc = 5, games = {'SpSc'} },
+    },
 }
 d[548] = d.petilil
 d.lilligant = {
     {}, {}, {}, {}, {}, {},
     {
         { item = 'Bulbo', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
+    },
+    {
+        { item = 'Bulbo', perc = 5, games = {'SpSc'} },
     },
 }
 d[549] = d.lilligant
@@ -5684,6 +6029,9 @@ d.sandile = {
     {
         { item = 'Occhialineri', perc = 5, games = {'SL', 'UsUl'}, abbrTypes = {'black', 'color'} },
     },
+    {
+        { item = 'Occhialineri', perc = 5, games = {'SpSc'} },
+    },
 }
 d[551] = d.sandile
 d.krokorok = {
@@ -5691,12 +6039,18 @@ d.krokorok = {
     {
         { item = 'Occhialineri', perc = 5, games = {'SL', 'UsUl'}, abbrTypes = {'color', 'black'} },
     },
+    {
+        { item = 'Occhialineri', perc = 5, games = {'SpSc'} },
+    },
 }
 d[552] = d.krokorok
 d.krookodile = {
     {}, {}, {}, {}, {}, {},
     {
         { item = 'Occhialineri', perc = 50, games = {'SLUSUL'}, abbrTypes = {'color'} },
+    },
+    {
+        { item = 'Occhialineri', perc = 50, games = {'SpSc'} },
     },
 }
 d[553] = d.krookodile
@@ -5792,7 +6146,7 @@ d.scrafty = {
         { item = 'Disfoguscio', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
     {
-        { item = 'Disfoguscio', perc = 5, games = {'Sp', 'Sc'}, abbrTypes = {'black', 'color'} },
+        { item = 'Disfoguscio', perc = 5, games = {'SpSc'}, abbrTypes = {'color'} },
     },
 }
 d[560] = d.scrafty
@@ -6000,6 +6354,10 @@ d.foongus = {
         { item = 'Grande Fungo', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
         { item = 'Minifungo', perc = 50, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
+    {
+        { item = 'Grande Fungo', perc = 5, games = {'SpSc'} },
+        { item = 'Minifungo', perc = 50, games = {'SpSc'} },
+    },
 }
 d[590] = d.foongus
 d.amoonguss = {
@@ -6016,6 +6374,10 @@ d.amoonguss = {
     {
         { item = 'Grande Fungo', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
         { item = 'Minifungo', perc = 50, games = {'SLUSUL'}, abbrTypes = {'color'} },
+    },
+    {
+        { item = 'Grande Fungo', perc = 5, games = {'SpSc'} },
+        { item = 'Minifungo', perc = 50, games = {'SpSc'} },
     },
 }
 d[591] = d.amoonguss
@@ -6114,6 +6476,9 @@ d.cryogonal = {
     {
         { item = 'Gelomai', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
     },
+    {
+        { item = 'Gelomai', perc = 5, games = {'SpSc'} },
+    },
 }
 d[615] = d.cryogonal
 d.shelmet = {}
@@ -6150,6 +6515,9 @@ d.druddigon = {
     },
     {
         { item = 'Dentedidrago', perc = 5, games = {'SL', 'UsUl'}, abbrTypes = {'color', 'black'} },
+    },
+    {
+        { item = 'Dentedidrago', perc = 5, games = {'SpSc'}, abbrTypes = {'color'} },
     },
 }
 d[621] = d.druddigon
@@ -6226,6 +6594,9 @@ d.volcarona = {
     },
     {
         { item = 'Argenpolvere', perc = 100, games = {'SL', 'UsUl'}, abbrTypes = {'color', 'black'} },
+    },
+    {
+        { item = 'Argenpolvere', perc = 100, games = {'SpSc'} },
     },
 }
 d[637] = d.volcarona
@@ -6636,12 +7007,18 @@ d.fomantis = {
     {
         { item = 'Miracolseme', perc = 5, games = {'SLUSUL'} },
     },
+    {
+        { item = 'Miracolseme', perc = 5, games = {'SpSc'} },
+    },
 }
 d[753] = d.fomantis
 d.lurantis = {
     {}, {}, {}, {}, {}, {},
     {
         { item = 'Miracolseme', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
+    },
+    {
+        { item = 'Miracolseme', perc = 5, games = {'SpSc'} },
     },
 }
 d[754] = d.lurantis
@@ -6685,7 +7062,7 @@ d.salazzle = {
         { item = 'Palla Fumo', perc = 5, games = {'SL', 'UsUl'}, abbrTypes = {'color', 'black'} },
     },
     {
-        { item = 'Palla Fumo', perc = 5, games = {'SpSc'} },
+        { item = 'Palla Fumo', perc = 5, games = {'SpSc'}, abbrTypes = {'color'} },
     },
 }
 d[758] = d.salazzle
@@ -6728,6 +7105,9 @@ d.comfey = {
     {
         { item = 'Nebbiaseme', perc = 5, games = {'SLUSUL'} },
     },
+    {
+        { item = 'Nebbiaseme', perc = 5, games = {'SpSc'} },
+    },
 }
 d[764] = d.comfey
 d.oranguru = {}
@@ -6743,12 +7123,18 @@ d.sandygast = {
     {
         { item = 'Spettrotarga', perc = 5, games = {'SLUSUL'} },
     },
+    {
+        { item = 'Spettrotarga', perc = 5, games = {'SpSc'} },
+    },
 }
 d[769] = d.sandygast
 d.palossand = {
     {}, {}, {}, {}, {}, {},
     {
         { item = 'Spettrotarga', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
+    },
+    {
+        { item = 'Spettrotarga', perc = 5, games = {'SpSc'} },
     },
 }
 d[770] = d.palossand
@@ -7029,7 +7415,7 @@ d[864] = d.cursola
 d["sirfetch'd"] = {
 	{}, {}, {}, {}, {}, {}, {},
     {
-    	{ item = 'Gambo', perc = 5, games = {'Sp', 'Sc'}, abbrTypes = {'black', 'color'} },
+    	{ item = 'Gambo', perc = 5, games = {'SpSc'}, abbrTypes = {'color'} },
     },
 }
 d[865] = d["sirfetch'd"]
@@ -7121,12 +7507,18 @@ d.sandshrewA = {
     {
         { item = 'Presartigli', perc = 5, games = {'So', 'L', 'Us', 'Ul'}, abbrTypes = {'color', 'black', 'color', 'black'} },
     },
+    {
+        { item = 'Presartigli', perc = 5, games = {'SpSc'}, abbrTypes = {'color'} },
+    },
 }
 d['027A'] = d.sandshrewA
 d.sandslashA = {
     {}, {}, {}, {}, {}, {},
     {
         { item = 'Presartigli', perc = 5, games = {'So', 'L', 'Us', 'Ul'}, abbrTypes = {'color', 'black', 'color', 'black'} },
+    },
+    {
+        { item = 'Presartigli', perc = 5, games = {'SpSc'}, abbrTypes = {'color'} },
     },
 }
 d['028A'] = d.sandslashA
@@ -7238,6 +7630,9 @@ d.marowakA = {
     {}, {}, {}, {}, {}, {},
     {
         { item = 'Ossospesso', perc = 5, games = {'SLUSUL'}, abbrTypes = {'color'} },
+    },
+    {
+        { item = 'Ossospesso', perc = 5, games = {'SpSc'}, abbrTypes = {'color'} },
     },
 }
 d['105A'] = d.marowakA

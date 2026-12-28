@@ -666,7 +666,7 @@ t.mutadanza = {name = 'Mutadanza', type = 'normale', category = 'speciale', powe
 t.nucleocastigo = {name = 'Nucleocastigo', type = 'drago', category = 'speciale', power = 100, accuracy = 100, pp = 10, gen = 7}
 t.tropicalcio = {name = 'Tropicalcio', type = 'erba', category = 'fisico', power = 70, accuracy = 100, pp = 15, gen = 7}
 t.imposizione = {name = 'Imposizione', type = 'psico', category = 'stato', power = '&mdash;', accuracy = '&mdash;', pp = 15, gen = 7}
-t.cannonbecco = {name = 'Cannonbecco', type = 'Volante', category = 'fisico', power = 100, accuracy = 100, pp = 15, gen = 7}
+t.cannonbecco = {name = 'Cannonbecco', type = 'volante', category = 'fisico', power = 100, accuracy = 100, pp = 15, gen = 7}
 t.clamorsquame = {name = 'Clamorsquame', type = 'drago', category = 'speciale', power = 110, accuracy = 100, pp = 5, gen = 7}
 t.marteldrago = {name = 'Marteldrago', type = 'drago', category = 'fisico', power = 90, accuracy = 100, pp = 15, gen = 7}
 t.vorticolpo = {name = 'Vorticolpo', type = 'buio', category = 'fisico', power = 60, accuracy = 100, pp = 20, gen = 7}

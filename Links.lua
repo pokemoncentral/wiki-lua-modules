@@ -67,7 +67,7 @@ local NOSPRITEITEMS = {
     "Messaggio Cielo",
     "Messaggio Azzurro",
     "Bacca Misteriosa",
-    "Bacca Miracolosa",
+    "Bacca Miracolo",
     "Bacca Menta",
     "Bacca Ghiaccio",
     "Bacca Bruciata",

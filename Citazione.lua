@@ -31,6 +31,9 @@
 -- il sito ufficiale. Il codice identificativo dipende dal tipo: "video" per
 -- YouTube, "tweet" per X, "sito" per il sito ufficiale, "press" per il
 -- press site.
+-- La lingua si può scrivere per esteso («Inglese») oppure con il codice
+-- («en», «jpn», «en-US»): nella nota compare sempre lo stesso nome, mentre un
+-- valore che non corrisponde a nessuna lingua conosciuta è un errore.
 -- L'archivio (copia su Internet Archive o archive.is) si può aggiungere a
 -- qualunque fonte, e da solo costituisce la fonte.
 -- Il gruppo (group) vale per qualunque nota, anche per i richiami con il solo
@@ -530,6 +533,83 @@ tipi.web = {
     end,
 }
 
+-- ── lingue ───────────────────────────────────────────────────────────────────
+
+-- Nome canonico di ogni lingua riconosciuta nel parametro "lingua", con gli
+-- alias accettati al suo posto: i codici ISO 639 (en, ja, jpn…) e il nome in
+-- inglese. Il confronto ignora le maiuscole, quindi |lingua=en, |lingua=EN e
+-- |lingua=inglese danno tutti lo stesso risultato, "Inglese". Un valore che
+-- non compare qui è un errore: la nota lo segnala e la pagina finisce in
+-- CAT_ERRORE. Il cinese ha due nomi, gli stessi usati per i siti ufficiali; le
+-- varianti con la regione (en-US, pt-BR) vengono ricondotte alla lingua che le
+-- precede, tranne il cinese, che cambia nome con la regione ed è quindi
+-- elencato a parte.
+local LINGUE = {
+    { "Italiano", "it", "ita", "italian" },
+    { "Inglese", "en", "eng", "english" },
+    { "Giapponese", "ja", "jp", "jpn", "japanese" },
+    { "Francese", "fr", "fra", "fre", "french" },
+    { "Tedesco", "de", "deu", "ger", "german" },
+    { "Spagnolo", "es", "spa", "spanish" },
+    { "Portoghese", "pt", "por", "portuguese" },
+    { "Olandese", "nl", "nld", "dut", "dutch" },
+    { "Cinese tradizionale", "tc", "zh-tw", "zh-hant", "traditional chinese" },
+    {
+        "Cinese semplificato",
+        "sc",
+        "cn",
+        "zh-cn",
+        "zh-hans",
+        "simplified chinese",
+    },
+    { "Coreano", "ko", "kr", "kor", "korean" },
+    { "Thailandese", "th", "tha", "thai" },
+    { "Vietnamita", "vi", "vn", "vie", "vietnamese" },
+    { "Indonesiano", "id", "ind", "indonesian" },
+    { "Russo", "ru", "rus", "russian" },
+    { "Ucraino", "uk", "ukr", "ukrainian" },
+    { "Polacco", "pl", "pol", "polish" },
+    { "Ceco", "cs", "cz", "ces", "cze", "czech" },
+    { "Slovacco", "sk", "slk", "slo", "slovak" },
+    { "Greco", "el", "gr", "ell", "gre", "greek" },
+    { "Ebraico", "he", "il", "heb", "hebrew" },
+    { "Turco", "tr", "tur", "turkish" },
+    { "Arabo", "ar", "ara", "arabic" },
+    { "Svedese", "sv", "swe", "swedish" },
+    { "Norvegese", "no", "nor", "norwegian" },
+    { "Danese", "da", "dan", "danish" },
+    { "Finlandese", "fi", "fin", "finnish" },
+    { "Ungherese", "hu", "hun", "hungarian" },
+    { "Rumeno", "ro", "ron", "rum", "romanian" },
+    { "Bulgaro", "bg", "bul", "bulgarian" },
+    { "Croato", "hr", "hrv", "croatian" },
+    { "Serbo", "sr", "srp", "serbian" },
+    { "Sloveno", "sl", "slv", "slovenian" },
+    { "Catalano", "ca", "cat", "catalan" },
+}
+
+-- Alias (in minuscolo) → nome canonico.
+local nomeDaAlias = {}
+for _, lingua in ipairs(LINGUE) do
+    for i = 1, #lingua do
+        nomeDaAlias[lingua[i]:lower()] = lingua[1]
+    end
+end
+
+-- Nome canonico della lingua indicata nel parametro "lingua": un codice (en,
+-- ja, jpn) o un nome scritto in un'altra forma (inglese, English) diventa il
+-- nome italiano usato dalla wiki, e una variante con la regione (en-US, pt-BR)
+-- è ricondotta alla lingua che la precede. Restituisce nil se il valore non è
+-- riconosciuto.
+local function nomeLingua(v)
+    local nome = nomeDaAlias[v:lower()]
+    if nome then
+        return nome
+    end
+    local base = v:match("^(%a+)[%-_]")
+    return base and nomeDaAlias[base:lower()] or nil
+end
+
 -- ── formattazione di una fonte strutturata ───────────────────────────────────
 
 -- Compone la nota: corpo principale (un link, o il testo già scritto), copia
@@ -537,6 +617,16 @@ tipi.web = {
 -- L'etichetta fra parentesi è quella del tipo, o quella che il tipo ricava
 -- dall'indirizzo (siti ufficiali e press site).
 local function componi(corpo, a, tipo, autore)
+    -- La lingua si riconduce al nome canonico (|lingua=en → Inglese), e
+    -- l'italiano non viene segnalato, è la lingua della wiki; un valore che non
+    -- corrisponde a nessuna lingua conosciuta è un errore.
+    if a.lingua then
+        local nome = nomeLingua(a.lingua)
+        if not nome then
+            return errore("lingua «" .. a.lingua .. "» non riconosciuta")
+        end
+        a.lingua = nome ~= "Italiano" and nome or nil
+    end
     local copia = ""
     if a.archivio then
         local etichetta = "archiviato"
@@ -682,12 +772,11 @@ function p.fonte(frame)
     end
 
     -- lingua: si può indicare, altrimenti alcuni tipi la ricavano dall'indirizzo
-    -- (il sito ufficiale). L'italiano non viene segnalato, è la lingua della wiki
+    -- (il sito ufficiale); il nome canonico, l'italiano non segnalato e il
+    -- controllo dei valori non riconosciuti sono in "componi", che vale anche
+    -- per le note scritte a mano
     if not a.lingua and tipo.lingua then
         a.lingua = tipo.lingua(a)
-    end
-    if a.lingua == "Italiano" then
-        a.lingua = nil
     end
 
     -- il testo posizionale, se c'è, si aggiunge dopo il link principale

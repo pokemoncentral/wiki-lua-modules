@@ -59,7 +59,7 @@ Parameters:
 --]]
 local function basePokePrecSucc(poke, linksuffix, list)
     linksuffix = linksuffix or ""
-    list = list or "Elenco Pokémon secondo il Pokédex Nazionale"
+    list = list or "Elenco dei Pokémon secondo il Pokédex Nazionale"
 
     local pokeData = multigen.getGen(pokes[poke] or pokes[mw.text.decode(poke)])
 
@@ -98,7 +98,7 @@ Usage:
     should be the name of the subpage to link without the leading /. It
     defaults to the same suffix as the page it's invoked in.
 - list: (optional) the page to link from the middle text (the name of the
-    current Pokémon). Defaults to "Elenco Pokémon secondo il Pokédex Nazionale"
+    current Pokémon). Defaults to "Elenco dei Pokémon secondo il Pokédex Nazionale"
 
 --]]
 m.subpage = function(frame)

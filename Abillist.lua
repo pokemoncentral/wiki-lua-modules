@@ -135,7 +135,7 @@ k.headers.makeHeader = function(color)
     return txt.interp(
         [=[{| class="sortable roundy text-center pull-center white-rows bg-gradient" style="border-spacing: 0; padding: 0.3ex; ${bg}"
 |- class="hidden-sm"
-! style="padding-top: 0.5ex; padding-bottom: 0.5ex;" | [[Elenco Pokémon secondo il Pokédex Nazionale|#]]
+! style="padding-top: 0.5ex; padding-bottom: 0.5ex;" | [[Elenco dei Pokémon secondo il Pokédex Nazionale|#]]
 ! Pok&eacute;mon
 ! [[Tipo|Tipi]]
 ! Prima abilit&agrave;
