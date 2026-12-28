@@ -9,6 +9,7 @@ local h = {}
 -- stylua: ignore start
 local txt = require('Wikilib-strings')
 local tab = require('Wikilib-tables')
+local css = require('Css')
 local oop = require('Wikilib-oop')
 local list = require('Wikilib-lists')
 local multigen = require('Wikilib-multigen')
@@ -23,7 +24,7 @@ h.Entry = oop.makeClass(list.PokeLabelledEntry)
 
 -- Utility strings
 h.Entry.strings = {
-    ENTRY_HEAD = [=[<div class="roundy text-center width-xl-100 flex flex-row flex-wrap flex-main-center flex-items-center horiz-grad-${type1}-${type2}" style="padding: 0.5ex; margin: 1ex 0">
+    ENTRY_HEAD = [=[<div class="roundy text-center width-xl-100 flex flex-row flex-wrap flex-main-center flex-items-center bg-gradient" style="${bg} padding: 0.5ex; margin: 1ex 0">
 <div class="roundy bg-white flex flex-row flex-nowrap flex-main-center flex-items-center" style="padding: 0 1ex; margin: 0.5ex;">
 <div>'''${ndex}'''</div>
 <div>${ms}</div>
@@ -141,8 +142,7 @@ h.Entry.__tostring = function(this)
 
     local result = {
         txt.interp(this.strings.ENTRY_HEAD, {
-            type1 = pokedata.type1,
-            type2 = pokedata.type2,
+            bg = css.gradient(pokedata.type1, pokedata.type2),
             ndex = txt.ff(this.ndex),
             ms = ms.staticLua({
                 txt.ff(this.ndex)
@@ -168,7 +168,7 @@ Main wikicode interface.
 --]]
 h.helditem = function(_)
     return list.makeGroupedList({
-        source = require("PokéItems-data"),
+        source = require('PokéItems-data'),
         makeEntry = h.Entry.new,
         iterator = list.pokeNames,
         header = "",
