@@ -223,18 +223,18 @@ s.headers = {}
 
 -- List header
 s.headers.header = txt.interp(
-    [=[{| class="bg-gradient roundy-corners text-center pull-center white-rows sortable" style="border-spacing: 0; padding: 0.6ex; ${bg}"
+    [=[{| class="bg-gradient text-auto roundy-corners text-center pull-center white-rows sortable" style="border-spacing: 0; padding: 0.6ex; ${bg}"
 |-
 ! style="padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex;" | [[Elenco dei Pokémon secondo il Pokédex Nazionale|#]]
 ! colspan="2" style="padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex;" | Pokémon
-! class="bg roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: ${hp};" | [[Statistiche#PS|PS]]
-! class="bg roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: ${atk};" | [[Statistiche#Attacco|Attacco]]
-! class="bg roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: ${def};" | [[Statistiche#Difesa|Difesa]]
-! class="bg roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: ${spatk};" | [[Statistiche#Attacco Speciale|Attacco Sp.]]
-! class="bg roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: ${spdef};" | [[Statistiche#Difesa Speciale|Difesa Sp.]]
-! class="bg roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: ${spe};" | [[Statistiche#Velocità|Velocità]]
-! class="bg roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: ${pcw};" | Totale
-! class="bg roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: ${pcw};" | Media]=],
+! class="bg text-auto roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: ${hp};" | [[Statistiche#PS|PS]]
+! class="bg text-auto roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: ${atk};" | [[Statistiche#Attacco|Attacco]]
+! class="bg text-auto roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: ${def};" | [[Statistiche#Difesa|Difesa]]
+! class="bg text-auto roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: ${spatk};" | [[Statistiche#Attacco Speciale|Attacco Sp.]]
+! class="bg text-auto roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: ${spdef};" | [[Statistiche#Difesa Speciale|Difesa Sp.]]
+! class="bg text-auto roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: ${spe};" | [[Statistiche#Velocità|Velocità]]
+! class="bg text-auto roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: ${pcw};" | Totale
+! class="bg text-auto roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: ${pcw};" | Media]=],
     {
         bg = css.gradient("pcwiki"),
         hp = css.color("ps"),
@@ -249,17 +249,17 @@ s.headers.header = txt.interp(
 
 -- List header
 s.headers.firstGenHeader = txt.interp(
-    [=[{| class="bg-gradient roundy-corners text-center pull-center white-rows sortable" style="border-spacing: 0; padding: 0.6ex; ${bg}"
+    [=[{| class="bg-gradient text-auto roundy-corners text-center pull-center white-rows sortable" style="border-spacing: 0; padding: 0.6ex; ${bg}"
 |-
 ! style="padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex;" | [[Elenco dei Pokémon secondo il Pokédex Nazionale|#]]
 ! colspan="2" style="padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex;" | Pokémon
-! class="bg roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: ${hp};" | [[Statistiche#PS|PS]]
-! class="bg roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: ${atk};" | [[Statistiche#Attacco|Attacco]]
-! class="bg roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: ${def};" | [[Statistiche#Difesa|Difesa]]
-! class="bg roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: ${spec};" | [[Statistiche#Speciali|Speciali]]
-! class="bg roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: ${spe};" | [[Statistiche#Velocità|Velocità]]
-! class="bg roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: ${pcw};" | Totale
-! class="bg roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: ${pcw};" | Media]=],
+! class="bg text-auto roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: ${hp};" | [[Statistiche#PS|PS]]
+! class="bg text-auto roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: ${atk};" | [[Statistiche#Attacco|Attacco]]
+! class="bg text-auto roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: ${def};" | [[Statistiche#Difesa|Difesa]]
+! class="bg text-auto roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: ${spec};" | [[Statistiche#Speciali|Speciali]]
+! class="bg text-auto roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: ${spe};" | [[Statistiche#Velocità|Velocità]]
+! class="bg text-auto roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: ${pcw};" | Totale
+! class="bg text-auto roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: ${pcw};" | Media]=],
     {
         bg = css.gradient("pcwiki"),
         hp = css.color("ps"),

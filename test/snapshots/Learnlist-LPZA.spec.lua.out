@@ -2,7 +2,7 @@
 ~~~~~~~~~~~~~~ Level - No form - change type with evolution ~~~~~~~~~~~~~~
 
 <div class="text-center">
-<div class="roundy inline-block max-width-xl-100 bg-gradient" style="--gradient: var(--c-psico, var(--c-sconosciuto)), var(--c-folletto, var(--c-sconosciuto)); padding: 0.2em;">
+<div class="roundy inline-block max-width-xl-100 bg-gradient text-auto" style="--gradient: var(--c-psico, var(--c-sconosciuto)), var(--c-folletto, var(--c-sconosciuto)); padding: 0.2em;">
 <div class="flex-row-center-around flex-wrap big-font" style="padding: 0.5ex;">
 <div><span class="big-font">'''Nona&nbsp;generazione: [[Leggende Pokémon: Z-A|LPZA]]'''</span></div>
 <div class="text-center" style="font-weight: bold; padding: 0.5ex;">
@@ -27,8 +27,8 @@
 | class="text-black" style="padding: 0.1em 0.3em;" | 2
 | class="text-black" style="padding: 0.1em 0.3em;" | Evo
 | class="text-black" style="padding: 0.1em 0.3em;" | '''[[Psichico]]'''
-| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient" style="--gradient: var(--c-psico-dark, var(--c-sconosciuto-dark)), var(--c-psico, var(--c-sconosciuto)); padding: 0.5ex;">[[Psico|Psico]]</div>
-| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient" style="--gradient: var(--c-speciale-dark, var(--c-sconosciuto-dark)), var(--c-speciale, var(--c-sconosciuto)); padding: 0.5ex;">[[Categoria danno#Speciale|Speciale]]</div>
+| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-psico-dark, var(--c-sconosciuto-dark)), var(--c-psico, var(--c-sconosciuto)); padding: 0.5ex;">[[Psico|Psico]]</div>
+| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-speciale-dark, var(--c-sconosciuto-dark)), var(--c-speciale, var(--c-sconosciuto)); padding: 0.5ex;">[[Categoria danno#Speciale|Speciale]]</div>
 | style="padding: 0.1em 0.3em;" | 90
 | style="padding: 0.1em 0.3em;" | 8
 | style="padding: 0.1em 0.3em;" | 99
@@ -36,8 +36,8 @@
 | class="text-black" style="padding: 0.1em 0.3em;" | 58
 | class="text-black" style="padding: 0.1em 0.3em;" | Inizio
 | class="text-black" style="padding: 0.1em 0.3em;" | [[Doppioteam]]
-| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient" style="--gradient: var(--c-normale-dark, var(--c-sconosciuto-dark)), var(--c-normale, var(--c-sconosciuto)); padding: 0.5ex;">[[Normale|Normale]]</div>
-| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient" style="--gradient: var(--c-stato-dark, var(--c-sconosciuto-dark)), var(--c-stato, var(--c-sconosciuto)); padding: 0.5ex;">[[Categoria danno#Stato|Stato]]</div>
+| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-normale-dark, var(--c-sconosciuto-dark)), var(--c-normale, var(--c-sconosciuto)); padding: 0.5ex;">[[Normale|Normale]]</div>
+| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-stato-dark, var(--c-sconosciuto-dark)), var(--c-stato, var(--c-sconosciuto)); padding: 0.5ex;">[[Categoria danno#Stato|Stato]]</div>
 | style="padding: 0.1em 0.3em;" | &mdash;
 | style="padding: 0.1em 0.3em;" | 15
 | style="padding: 0.1em 0.3em;" | 99
@@ -45,8 +45,8 @@
 | class="text-black" style="padding: 0.1em 0.3em;" | 92
 | class="text-black" style="padding: 0.1em 0.3em;" | Inizio
 | class="text-black" style="padding: 0.1em 0.3em;" | [[Teletrasporto]]
-| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient" style="--gradient: var(--c-psico-dark, var(--c-sconosciuto-dark)), var(--c-psico, var(--c-sconosciuto)); padding: 0.5ex;">[[Psico|Psico]]</div>
-| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient" style="--gradient: var(--c-stato-dark, var(--c-sconosciuto-dark)), var(--c-stato, var(--c-sconosciuto)); padding: 0.5ex;">[[Categoria danno#Stato|Stato]]</div>
+| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-psico-dark, var(--c-sconosciuto-dark)), var(--c-psico, var(--c-sconosciuto)); padding: 0.5ex;">[[Psico|Psico]]</div>
+| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-stato-dark, var(--c-sconosciuto-dark)), var(--c-stato, var(--c-sconosciuto)); padding: 0.5ex;">[[Categoria danno#Stato|Stato]]</div>
 | style="padding: 0.1em 0.3em;" | &mdash;
 | style="padding: 0.1em 0.3em;" | 7
 | style="padding: 0.1em 0.3em;" | 99
@@ -54,8 +54,8 @@
 | class="text-black" style="padding: 0.1em 0.3em;" | 37
 | class="text-black" style="padding: 0.1em 0.3em;" | 100
 | class="text-black" style="padding: 0.1em 0.3em;" | ''[[Zuffa]]''
-| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient" style="--gradient: var(--c-lotta-dark, var(--c-sconosciuto-dark)), var(--c-lotta, var(--c-sconosciuto)); padding: 0.5ex;">[[Lotta|Lotta]]</div>
-| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient" style="--gradient: var(--c-fisico-dark, var(--c-sconosciuto-dark)), var(--c-fisico, var(--c-sconosciuto)); padding: 0.5ex;">[[Categoria danno#Fisico|Fisico]]</div>
+| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-lotta-dark, var(--c-sconosciuto-dark)), var(--c-lotta, var(--c-sconosciuto)); padding: 0.5ex;">[[Lotta|Lotta]]</div>
+| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-fisico-dark, var(--c-sconosciuto-dark)), var(--c-fisico, var(--c-sconosciuto)); padding: 0.5ex;">[[Categoria danno#Fisico|Fisico]]</div>
 | style="padding: 0.1em 0.3em;" | 120
 | style="padding: 0.1em 0.3em;" | 12
 | style="padding: 0.1em 0.3em;" | 1
@@ -74,7 +74,7 @@
 ~~~~~~~~~~~~~~ Level - Alternate form ~~~~~~~~~~~~~~
 
 <div class="text-center">
-<div class="roundy inline-block max-width-xl-100 bg-gradient" style="--gradient: var(--c-fuoco, var(--c-sconosciuto)), var(--c-drago, var(--c-sconosciuto)); padding: 0.2em;">
+<div class="roundy inline-block max-width-xl-100 bg-gradient text-auto" style="--gradient: var(--c-fuoco, var(--c-sconosciuto)), var(--c-drago, var(--c-sconosciuto)); padding: 0.2em;">
 <div class="flex-row-center-around flex-wrap big-font" style="padding: 0.5ex;">
 <div><span class="big-font">'''Nona&nbsp;generazione: [[Leggende Pokémon: Z-A|LPZA]]'''</span></div>
 <div class="text-center" style="font-weight: bold; padding: 0.5ex;">
@@ -99,8 +99,8 @@
 | class="text-black" style="padding: 0.1em 0.3em;" | 92
 | class="text-black" style="padding: 0.1em 0.3em;" | 64
 | class="text-black" style="padding: 0.1em 0.3em;" | '''[[Oltraggio]]'''
-| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient" style="--gradient: var(--c-drago-dark, var(--c-sconosciuto-dark)), var(--c-drago, var(--c-sconosciuto)); padding: 0.5ex;">[[Drago|Drago]]</div>
-| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient" style="--gradient: var(--c-fisico-dark, var(--c-sconosciuto-dark)), var(--c-fisico, var(--c-sconosciuto)); padding: 0.5ex;">[[Categoria danno#Fisico|Fisico]]</div>
+| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-drago-dark, var(--c-sconosciuto-dark)), var(--c-drago, var(--c-sconosciuto)); padding: 0.5ex;">[[Drago|Drago]]</div>
+| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-fisico-dark, var(--c-sconosciuto-dark)), var(--c-fisico, var(--c-sconosciuto)); padding: 0.5ex;">[[Categoria danno#Fisico|Fisico]]</div>
 | style="padding: 0.1em 0.3em;" | 120
 | style="padding: 0.1em 0.3em;" | 15
 | style="padding: 0.1em 0.3em;" | 99
@@ -108,8 +108,8 @@
 | class="text-black" style="padding: 0.1em 0.3em;" | Evo
 | class="text-black" style="padding: 0.1em 0.3em;" | 53
 | class="text-black" style="padding: 0.1em 0.3em;" | ''[[Tifone]]''
-| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient" style="--gradient: var(--c-volante-dark, var(--c-sconosciuto-dark)), var(--c-volante, var(--c-sconosciuto)); padding: 0.5ex;">[[Volante|Volante]]</div>
-| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient" style="--gradient: var(--c-speciale-dark, var(--c-sconosciuto-dark)), var(--c-speciale, var(--c-sconosciuto)); padding: 0.5ex;">[[Categoria danno#Speciale|Speciale]]</div>
+| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-volante-dark, var(--c-sconosciuto-dark)), var(--c-volante, var(--c-sconosciuto)); padding: 0.5ex;">[[Volante|Volante]]</div>
+| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-speciale-dark, var(--c-sconosciuto-dark)), var(--c-speciale, var(--c-sconosciuto)); padding: 0.5ex;">[[Categoria danno#Speciale|Speciale]]</div>
 | style="padding: 0.1em 0.3em;" | 110
 | style="padding: 0.1em 0.3em;" | 10
 | style="padding: 0.1em 0.3em;" | 99
@@ -117,8 +117,8 @@
 | class="text-black" style="padding: 0.1em 0.3em;" | Inizio
 | class="text-black" style="padding: 0.1em 0.3em;" | 46
 | class="text-black" style="padding: 0.1em 0.3em;" | [[Ferrartigli]]
-| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient" style="--gradient: var(--c-acciaio-dark, var(--c-sconosciuto-dark)), var(--c-acciaio, var(--c-sconosciuto)); padding: 0.5ex;">[[Acciaio|Acciaio]]</div>
-| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient" style="--gradient: var(--c-fisico-dark, var(--c-sconosciuto-dark)), var(--c-fisico, var(--c-sconosciuto)); padding: 0.5ex;">[[Categoria danno#Fisico|Fisico]]</div>
+| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-acciaio-dark, var(--c-sconosciuto-dark)), var(--c-acciaio, var(--c-sconosciuto)); padding: 0.5ex;">[[Acciaio|Acciaio]]</div>
+| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-fisico-dark, var(--c-sconosciuto-dark)), var(--c-fisico, var(--c-sconosciuto)); padding: 0.5ex;">[[Categoria danno#Fisico|Fisico]]</div>
 | style="padding: 0.1em 0.3em;" | 50
 | style="padding: 0.1em 0.3em;" | 6
 | style="padding: 0.1em 0.3em;" | 99
@@ -137,7 +137,7 @@
 ~~~~~~~~~~~~~~ TM - No form - change type with evolution ~~~~~~~~~~~~~~
 
 <div class="text-center">
-<div class="roundy inline-block max-width-xl-100 bg-gradient" style="--gradient: var(--c-psico, var(--c-sconosciuto)), var(--c-folletto, var(--c-sconosciuto)); padding: 0.2em;">
+<div class="roundy inline-block max-width-xl-100 bg-gradient text-auto" style="--gradient: var(--c-psico, var(--c-sconosciuto)), var(--c-folletto, var(--c-sconosciuto)); padding: 0.2em;">
 <div class="flex-row-center-around flex-wrap big-font" style="padding: 0.5ex;">
 <div><span class="big-font">'''Nona&nbsp;generazione: [[Leggende Pokémon: Z-A|LPZA]]'''</span></div>
 <div class="text-center" style="font-weight: bold; padding: 0.5ex;">
@@ -158,40 +158,40 @@
 |-
 | class="text-black" style="padding: 0.1em 0.3em;" | [[File:MT_Erba_VI_Sprite_Zaino.png]] [[MT028]]
 | class="text-black" style="padding: 0.1em 0.3em;" | [[Fogliamagica]]
-| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient" style="--gradient: var(--c-erba-dark, var(--c-sconosciuto-dark)), var(--c-erba, var(--c-sconosciuto)); padding: 0.5ex;">[[Erba|Erba]]</div>
-| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient" style="--gradient: var(--c-speciale-dark, var(--c-sconosciuto-dark)), var(--c-speciale, var(--c-sconosciuto)); padding: 0.5ex;">[[Categoria danno#Speciale|Speciale]]</div>
+| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-erba-dark, var(--c-sconosciuto-dark)), var(--c-erba, var(--c-sconosciuto)); padding: 0.5ex;">[[Erba|Erba]]</div>
+| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-speciale-dark, var(--c-sconosciuto-dark)), var(--c-speciale, var(--c-sconosciuto)); padding: 0.5ex;">[[Categoria danno#Speciale|Speciale]]</div>
 | style="padding: 0.1em 0.3em;" | 60
 | style="padding: 0.1em 0.3em;" | 6
 | style="padding: 0.1em 0.3em;" | 14
 |-
 | class="text-black" style="padding: 0.1em 0.3em;" | [[File:MT_Folletto_VI_Sprite_Zaino.png]] [[MT089]]
 | class="text-black" style="padding: 0.1em 0.3em;" | '''[[Magibrillio]]'''
-| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient" style="--gradient: var(--c-folletto-dark, var(--c-sconosciuto-dark)), var(--c-folletto, var(--c-sconosciuto)); padding: 0.5ex;">[[Folletto|Folletto]]</div>
-| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient" style="--gradient: var(--c-speciale-dark, var(--c-sconosciuto-dark)), var(--c-speciale, var(--c-sconosciuto)); padding: 0.5ex;">[[Categoria danno#Speciale|Speciale]]</div>
+| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-folletto-dark, var(--c-sconosciuto-dark)), var(--c-folletto, var(--c-sconosciuto)); padding: 0.5ex;">[[Folletto|Folletto]]</div>
+| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-speciale-dark, var(--c-sconosciuto-dark)), var(--c-speciale, var(--c-sconosciuto)); padding: 0.5ex;">[[Categoria danno#Speciale|Speciale]]</div>
 | style="padding: 0.1em 0.3em;" | 80
 | style="padding: 0.1em 0.3em;" | 8
 | style="padding: 0.1em 0.3em;" | 99
 |-
 | class="text-black" style="padding: 0.1em 0.3em;" | [[File:MT_Psico_VI_Sprite_Zaino.png]] [[MT094]]
 | class="text-black" style="padding: 0.1em 0.3em;" | [[Calmamente]]
-| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient" style="--gradient: var(--c-psico-dark, var(--c-sconosciuto-dark)), var(--c-psico, var(--c-sconosciuto)); padding: 0.5ex;">[[Psico|Psico]]</div>
-| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient" style="--gradient: var(--c-stato-dark, var(--c-sconosciuto-dark)), var(--c-stato, var(--c-sconosciuto)); padding: 0.5ex;">[[Categoria danno#Stato|Stato]]</div>
+| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-psico-dark, var(--c-sconosciuto-dark)), var(--c-psico, var(--c-sconosciuto)); padding: 0.5ex;">[[Psico|Psico]]</div>
+| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-stato-dark, var(--c-sconosciuto-dark)), var(--c-stato, var(--c-sconosciuto)); padding: 0.5ex;">[[Categoria danno#Stato|Stato]]</div>
 | style="padding: 0.1em 0.3em;" | &mdash;
 | style="padding: 0.1em 0.3em;" | 18
 | style="padding: 0.1em 0.3em;" | 99
 |-
 | class="text-black" style="padding: 0.1em 0.3em;" | [[File:MT_Lotta_VI_Sprite_Zaino.png]] [[MT102]]
 | class="text-black" style="padding: 0.1em 0.3em;" | ''[[Focalcolpo]]''
-| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient" style="--gradient: var(--c-lotta-dark, var(--c-sconosciuto-dark)), var(--c-lotta, var(--c-sconosciuto)); padding: 0.5ex;">[[Lotta|Lotta]]</div>
-| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient" style="--gradient: var(--c-speciale-dark, var(--c-sconosciuto-dark)), var(--c-speciale, var(--c-sconosciuto)); padding: 0.5ex;">[[Categoria danno#Speciale|Speciale]]</div>
+| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-lotta-dark, var(--c-sconosciuto-dark)), var(--c-lotta, var(--c-sconosciuto)); padding: 0.5ex;">[[Lotta|Lotta]]</div>
+| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-speciale-dark, var(--c-sconosciuto-dark)), var(--c-speciale, var(--c-sconosciuto)); padding: 0.5ex;">[[Categoria danno#Speciale|Speciale]]</div>
 | style="padding: 0.1em 0.3em;" | 120
 | style="padding: 0.1em 0.3em;" | 12
 | style="padding: 0.1em 0.3em;" | 12
 |-
 | class="text-black" style="padding: 0.1em 0.3em;" | [[File:MT_Fuoco_VI_Sprite_Zaino.png]] [[MT017]]
 | class="text-black" style="padding: 0.1em 0.3em;" | [[Lanciafiamme]] [[File:Icona_Alfa_LPA.png|Pokémon alfa|25px]]
-| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient" style="--gradient: var(--c-fuoco-dark, var(--c-sconosciuto-dark)), var(--c-fuoco, var(--c-sconosciuto)); padding: 0.5ex;">[[Fuoco|Fuoco]]</div>
-| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient" style="--gradient: var(--c-speciale-dark, var(--c-sconosciuto-dark)), var(--c-speciale, var(--c-sconosciuto)); padding: 0.5ex;">[[Categoria danno#Speciale|Speciale]]</div>
+| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-fuoco-dark, var(--c-sconosciuto-dark)), var(--c-fuoco, var(--c-sconosciuto)); padding: 0.5ex;">[[Fuoco|Fuoco]]</div>
+| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-speciale-dark, var(--c-sconosciuto-dark)), var(--c-speciale, var(--c-sconosciuto)); padding: 0.5ex;">[[Categoria danno#Speciale|Speciale]]</div>
 | style="padding: 0.1em 0.3em;" | 90
 | style="padding: 0.1em 0.3em;" | 8
 | style="padding: 0.1em 0.3em;" | 4
@@ -210,7 +210,7 @@
 ~~~~~~~~~~~~~~ TM - Alternate form ~~~~~~~~~~~~~~
 
 <div class="text-center">
-<div class="roundy inline-block max-width-xl-100 bg-gradient" style="--gradient: var(--c-fuoco, var(--c-sconosciuto)), var(--c-drago, var(--c-sconosciuto)); padding: 0.2em;">
+<div class="roundy inline-block max-width-xl-100 bg-gradient text-auto" style="--gradient: var(--c-fuoco, var(--c-sconosciuto)), var(--c-drago, var(--c-sconosciuto)); padding: 0.2em;">
 <div class="flex-row-center-around flex-wrap big-font" style="padding: 0.5ex;">
 <div><span class="big-font">'''Nona&nbsp;generazione: [[Leggende Pokémon: Z-A|LPZA]]'''</span></div>
 <div class="text-center" style="font-weight: bold; padding: 0.5ex;">
@@ -231,24 +231,24 @@
 |-
 | class="text-black" style="padding: 0.1em 0.3em;" | [[File:MT_Drago_VI_Sprite_Zaino.png]] [[MT045]]
 | class="text-black" style="padding: 0.1em 0.3em;" | '''[[Dragobolide]]'''
-| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient" style="--gradient: var(--c-drago-dark, var(--c-sconosciuto-dark)), var(--c-drago, var(--c-sconosciuto)); padding: 0.5ex;">[[Drago|Drago]]</div>
-| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient" style="--gradient: var(--c-speciale-dark, var(--c-sconosciuto-dark)), var(--c-speciale, var(--c-sconosciuto)); padding: 0.5ex;">[[Categoria danno#Speciale|Speciale]]</div>
+| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-drago-dark, var(--c-sconosciuto-dark)), var(--c-drago, var(--c-sconosciuto)); padding: 0.5ex;">[[Drago|Drago]]</div>
+| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-speciale-dark, var(--c-sconosciuto-dark)), var(--c-speciale, var(--c-sconosciuto)); padding: 0.5ex;">[[Categoria danno#Speciale|Speciale]]</div>
 | style="padding: 0.1em 0.3em;" | 130
 | style="padding: 0.1em 0.3em;" | 10
 | style="padding: 0.1em 0.3em;" | 99
 |-
 | class="text-black" style="padding: 0.1em 0.3em;" | [[File:MT_Volante_VI_Sprite_Zaino.png]] [[MT012]]
 | class="text-black" style="padding: 0.1em 0.3em;" | ''[[Attacco d'Ala]]''
-| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient" style="--gradient: var(--c-volante-dark, var(--c-sconosciuto-dark)), var(--c-volante, var(--c-sconosciuto)); padding: 0.5ex;">[[Volante|Volante]]</div>
-| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient" style="--gradient: var(--c-fisico-dark, var(--c-sconosciuto-dark)), var(--c-fisico, var(--c-sconosciuto)); padding: 0.5ex;">[[Categoria danno#Fisico|Fisico]]</div>
+| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-volante-dark, var(--c-sconosciuto-dark)), var(--c-volante, var(--c-sconosciuto)); padding: 0.5ex;">[[Volante|Volante]]</div>
+| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-fisico-dark, var(--c-sconosciuto-dark)), var(--c-fisico, var(--c-sconosciuto)); padding: 0.5ex;">[[Categoria danno#Fisico|Fisico]]</div>
 | style="padding: 0.1em 0.3em;" | 60
 | style="padding: 0.1em 0.3em;" | 6
 | style="padding: 0.1em 0.3em;" | 99
 |-
 | class="text-black" style="padding: 0.1em 0.3em;" | [[File:MT_Acciaio_VI_Sprite_Zaino.png]] [[MT082]]
 | class="text-black" style="padding: 0.1em 0.3em;" | [[Alacciaio]]
-| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient" style="--gradient: var(--c-acciaio-dark, var(--c-sconosciuto-dark)), var(--c-acciaio, var(--c-sconosciuto)); padding: 0.5ex;">[[Acciaio|Acciaio]]</div>
-| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient" style="--gradient: var(--c-fisico-dark, var(--c-sconosciuto-dark)), var(--c-fisico, var(--c-sconosciuto)); padding: 0.5ex;">[[Categoria danno#Fisico|Fisico]]</div>
+| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-acciaio-dark, var(--c-sconosciuto-dark)), var(--c-acciaio, var(--c-sconosciuto)); padding: 0.5ex;">[[Acciaio|Acciaio]]</div>
+| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-fisico-dark, var(--c-sconosciuto-dark)), var(--c-fisico, var(--c-sconosciuto)); padding: 0.5ex;">[[Categoria danno#Fisico|Fisico]]</div>
 | style="padding: 0.1em 0.3em;" | 70
 | style="padding: 0.1em 0.3em;" | 7
 | style="padding: 0.1em 0.3em;" | 99
@@ -267,7 +267,7 @@
 ~~~~~~~~~~~~~~ Event - No form - change type with evolution ~~~~~~~~~~~~~~
 
 <div class="text-center">
-<div class="roundy inline-block max-width-xl-100 bg-gradient" style="--gradient: var(--c-psico, var(--c-sconosciuto)), var(--c-folletto, var(--c-sconosciuto)); padding: 0.2em;">
+<div class="roundy inline-block max-width-xl-100 bg-gradient text-auto" style="--gradient: var(--c-psico, var(--c-sconosciuto)), var(--c-folletto, var(--c-sconosciuto)); padding: 0.2em;">
 <div class="flex-row-center-around flex-wrap big-font" style="padding: 0.5ex;">
 <div><span class="big-font">'''Nona&nbsp;generazione: [[Leggende Pokémon: Z-A|LPZA]]'''</span></div>
 <div class="text-center" style="font-weight: bold; padding: 0.5ex;">
@@ -288,24 +288,24 @@
 |-
 | style="padding: 0.1em 0.3em;" | Dopo mangiato
 | class="text-black" style="padding: 0.1em 0.3em;" | [[Virata]]
-| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient" style="--gradient: var(--c-acqua-dark, var(--c-sconosciuto-dark)), var(--c-acqua, var(--c-sconosciuto)); padding: 0.5ex;">[[Acqua|Acqua]]</div>
-| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient" style="--gradient: var(--c-fisico-dark, var(--c-sconosciuto-dark)), var(--c-fisico, var(--c-sconosciuto)); padding: 0.5ex;">[[Categoria danno#Fisico|Fisico]]</div>
+| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-acqua-dark, var(--c-sconosciuto-dark)), var(--c-acqua, var(--c-sconosciuto)); padding: 0.5ex;">[[Acqua|Acqua]]</div>
+| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-fisico-dark, var(--c-sconosciuto-dark)), var(--c-fisico, var(--c-sconosciuto)); padding: 0.5ex;">[[Categoria danno#Fisico|Fisico]]</div>
 | style="padding: 0.1em 0.3em;" | 60
 | style="padding: 0.1em 0.3em;" | 12
 | style="padding: 0.1em 0.3em;" | 99
 |-
 | style="padding: 0.1em 0.3em;" | Quando compri le pentole da Giorgio Mastrota
 | class="text-black" style="padding: 0.1em 0.3em;" | '''[[Assorbibacio]]'''
-| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient" style="--gradient: var(--c-folletto-dark, var(--c-sconosciuto-dark)), var(--c-folletto, var(--c-sconosciuto)); padding: 0.5ex;">[[Folletto|Folletto]]</div>
-| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient" style="--gradient: var(--c-speciale-dark, var(--c-sconosciuto-dark)), var(--c-speciale, var(--c-sconosciuto)); padding: 0.5ex;">[[Categoria danno#Speciale|Speciale]]</div>
+| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-folletto-dark, var(--c-sconosciuto-dark)), var(--c-folletto, var(--c-sconosciuto)); padding: 0.5ex;">[[Folletto|Folletto]]</div>
+| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-speciale-dark, var(--c-sconosciuto-dark)), var(--c-speciale, var(--c-sconosciuto)); padding: 0.5ex;">[[Categoria danno#Speciale|Speciale]]</div>
 | style="padding: 0.1em 0.3em;" | 50
 | style="padding: 0.1em 0.3em;" | 7
 | style="padding: 0.1em 0.3em;" | 99
 |-
 | style="padding: 0.1em 0.3em;" | Una volta unto il cestello della bicicletta con l'antigelo
 | class="text-black" style="padding: 0.1em 0.3em;" | ''[[Breccia]]''
-| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient" style="--gradient: var(--c-lotta-dark, var(--c-sconosciuto-dark)), var(--c-lotta, var(--c-sconosciuto)); padding: 0.5ex;">[[Lotta|Lotta]]</div>
-| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient" style="--gradient: var(--c-fisico-dark, var(--c-sconosciuto-dark)), var(--c-fisico, var(--c-sconosciuto)); padding: 0.5ex;">[[Categoria danno#Fisico|Fisico]]</div>
+| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-lotta-dark, var(--c-sconosciuto-dark)), var(--c-lotta, var(--c-sconosciuto)); padding: 0.5ex;">[[Lotta|Lotta]]</div>
+| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-fisico-dark, var(--c-sconosciuto-dark)), var(--c-fisico, var(--c-sconosciuto)); padding: 0.5ex;">[[Categoria danno#Fisico|Fisico]]</div>
 | style="padding: 0.1em 0.3em;" | 75
 | style="padding: 0.1em 0.3em;" | 7
 | style="padding: 0.1em 0.3em;" | 99
@@ -322,7 +322,7 @@
 ~~~~~~~~~~~~~~ Event - Alternate form ~~~~~~~~~~~~~~
 
 <div class="text-center">
-<div class="roundy inline-block max-width-xl-100 bg-gradient" style="--gradient: var(--c-fuoco, var(--c-sconosciuto)), var(--c-drago, var(--c-sconosciuto)); padding: 0.2em;">
+<div class="roundy inline-block max-width-xl-100 bg-gradient text-auto" style="--gradient: var(--c-fuoco, var(--c-sconosciuto)), var(--c-drago, var(--c-sconosciuto)); padding: 0.2em;">
 <div class="flex-row-center-around flex-wrap big-font" style="padding: 0.5ex;">
 <div><span class="big-font">'''Nona&nbsp;generazione: [[Leggende Pokémon: Z-A|LPZA]]'''</span></div>
 <div class="text-center" style="font-weight: bold; padding: 0.5ex;">
@@ -343,24 +343,24 @@
 |-
 | style="padding: 0.1em 0.3em;" | Al compiersi dell'ultimo giro intorno al divano
 | class="text-black" style="padding: 0.1em 0.3em;" | '''[[Dragospiro]]'''
-| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient" style="--gradient: var(--c-drago-dark, var(--c-sconosciuto-dark)), var(--c-drago, var(--c-sconosciuto)); padding: 0.5ex;">[[Drago|Drago]]</div>
-| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient" style="--gradient: var(--c-speciale-dark, var(--c-sconosciuto-dark)), var(--c-speciale, var(--c-sconosciuto)); padding: 0.5ex;">[[Categoria danno#Speciale|Speciale]]</div>
+| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-drago-dark, var(--c-sconosciuto-dark)), var(--c-drago, var(--c-sconosciuto)); padding: 0.5ex;">[[Drago|Drago]]</div>
+| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-speciale-dark, var(--c-sconosciuto-dark)), var(--c-speciale, var(--c-sconosciuto)); padding: 0.5ex;">[[Categoria danno#Speciale|Speciale]]</div>
 | style="padding: 0.1em 0.3em;" | 60
 | style="padding: 0.1em 0.3em;" | 6
 | style="padding: 0.1em 0.3em;" | 4
 |-
 | style="padding: 0.1em 0.3em;" | Non appena hai pestato il mattoncino Lego®
 | class="text-black" style="padding: 0.1em 0.3em;" | ''[[Ali del Fato]]''
-| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient" style="--gradient: var(--c-volante-dark, var(--c-sconosciuto-dark)), var(--c-volante, var(--c-sconosciuto)); padding: 0.5ex;">[[Volante|Volante]]</div>
-| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient" style="--gradient: var(--c-speciale-dark, var(--c-sconosciuto-dark)), var(--c-speciale, var(--c-sconosciuto)); padding: 0.5ex;">[[Categoria danno#Speciale|Speciale]]</div>
+| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-volante-dark, var(--c-sconosciuto-dark)), var(--c-volante, var(--c-sconosciuto)); padding: 0.5ex;">[[Volante|Volante]]</div>
+| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-speciale-dark, var(--c-sconosciuto-dark)), var(--c-speciale, var(--c-sconosciuto)); padding: 0.5ex;">[[Categoria danno#Speciale|Speciale]]</div>
 | style="padding: 0.1em 0.3em;" | 80
 | style="padding: 0.1em 0.3em;" | 12
 | style="padding: 0.1em 0.3em;" | 19
 |-
 | style="padding: 0.1em 0.3em;" | Prima di rotolare giù da colli scoscesi
 | class="text-black" style="padding: 0.1em 0.3em;" | [[Frana]]
-| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient" style="--gradient: var(--c-roccia-dark, var(--c-sconosciuto-dark)), var(--c-roccia, var(--c-sconosciuto)); padding: 0.5ex;">[[Roccia|Roccia]]</div>
-| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient" style="--gradient: var(--c-fisico-dark, var(--c-sconosciuto-dark)), var(--c-fisico, var(--c-sconosciuto)); padding: 0.5ex;">[[Categoria danno#Fisico|Fisico]]</div>
+| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-roccia-dark, var(--c-sconosciuto-dark)), var(--c-roccia, var(--c-sconosciuto)); padding: 0.5ex;">[[Roccia|Roccia]]</div>
+| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-fisico-dark, var(--c-sconosciuto-dark)), var(--c-fisico, var(--c-sconosciuto)); padding: 0.5ex;">[[Categoria danno#Fisico|Fisico]]</div>
 | style="padding: 0.1em 0.3em;" | 75
 | style="padding: 0.1em 0.3em;" | 7
 | style="padding: 0.1em 0.3em;" | 99

@@ -61,7 +61,7 @@ local strings = {
 ${box}
 </div>]],
 
-    boxStats = [=[{| class="bg-gradient roundy text-center${align}${width}" style="border-spacing: 0 0.3ex; padding: 0.3ex 0.5ex; font-weight: bolder; ${bg}"
+    boxStats = [=[{| class="bg-gradient text-auto roundy text-center${align}${width}" style="border-spacing: 0 0.3ex; padding: 0.3ex 0.5ex; font-weight: bolder; ${bg}"
 ! colspan="2" ${rs}style="padding: 0.3ex 0.8ex;" | Statistiche base${values}
 ${stats}
 |-
@@ -114,8 +114,8 @@ ${stats}
     statBounds = [=[
 
 | class="hidden-xs" | &nbsp;
-| class="${rleft}text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: ${bg};" | ${min50}—${max50}
-| class="${rright}text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: ${bg};" | ${min100}—${max100}]=],
+| class="${rleft}text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: ${bg};" | ${min50}—${max50}
+| class="${rright}text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: ${bg};" | ${min100}—${max100}]=],
 
     statRow = [=[|-
 | class="${rleft}bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: ${light};" | [[Statistiche#${link}|<span style="color: ${normale};">${stat}</span>]]

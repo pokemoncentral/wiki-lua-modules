@@ -48,7 +48,7 @@ q.backgroundAbbrs = function(data, makeText)
 
     return q.mapDisplay(data, function(text, color)
         return table.concat({
-            '<span class="bg" style="--bg: ',
+            '<span class="bg text-auto" style="--bg: ',
             css.color(color or "background", nil, true),
             '; padding: 0 0.3em;">',
             makeText(text),

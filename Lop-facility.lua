@@ -243,7 +243,7 @@ local function statCell(value, stat)
     if not truthy(value) then
         return "—<br>" .. stat.fallback
     end
-    return '<div class="roundy-5 bg" style="--bg: '
+    return '<div class="roundy-5 bg text-auto" style="--bg: '
         .. css.color(stat.color, "light")
         .. "; padding: 0.1em; color: "
         .. css.color(stat.color, "dark")

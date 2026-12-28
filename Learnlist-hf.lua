@@ -287,7 +287,7 @@ local function header(pars, kind)
     return txt.interp(
         [=[
 <div class="text-center max-width-xl-100">
-<div class="roundy text-center inline-block max-width-xl-100 bg-gradient" style="${bg} padding: 0.2em;">
+<div class="roundy text-center inline-block max-width-xl-100 bg-gradient text-auto" style="${bg} padding: 0.2em;">
 <div class="flex-row-center-around flex-wrap" style="padding: 0.5ex;">
 <div><span class="big-font"><span class="big-font">'''${gentitle}&nbsp;generazione'''</span></span></div>
 <div class="text-center" style="font-weight: bold; padding: 0.5ex;">
@@ -347,7 +347,7 @@ d.levelhLGPE = function(frame)
     return txt.interp(
         [=[
 <div class="text-center max-width-xl-100">
-<div class="roundy text-center inline-block max-width-xl-100 bg-gradient" style="${bg} padding: 0.2em;">
+<div class="roundy text-center inline-block max-width-xl-100 bg-gradient text-auto" style="${bg} padding: 0.2em;">
 <div class="flex-row-center-around flex-wrap" style="padding: 0.5ex;"><div class="big-font"><span class="big-font">'''Settima&nbsp;generazione: [[Pokémon: Let's Go, Pikachu! e Let's Go, Eevee!|LGPE]]'''</span></div>
 </div>
 <div style="overflow-x: auto; margin: 0 0.3ex;">
@@ -376,7 +376,7 @@ d.levelhLPA = function(frame)
     return txt.interp(
         [=[
 <div class="text-center max-width-xl-100">
-<div class="roundy text-center inline-block max-width-xl-100 bg-gradient" style="${bg} padding: 0.2em;">
+<div class="roundy text-center inline-block max-width-xl-100 bg-gradient text-auto" style="${bg} padding: 0.2em;">
 <div class="flex-row-center-around flex-wrap" style="padding: 0.5ex;">
 <div class="big-font"><span class="big-font">'''Ottava&nbsp;generazione: [[Leggende Pokémon: Arceus|LPA]]'''</span></div>
 <div class="text-center" style="font-weight: bold; padding: 0.5ex;">
@@ -423,7 +423,7 @@ d.tmhLGPE = function(frame)
     return txt.interp(
         [=[
 <div class="text-center max-width-xl-100">
-<div class="roundy text-center inline-block max-width-xl-100 bg-gradient" style="${bg} padding: 0.2em;">
+<div class="roundy text-center inline-block max-width-xl-100 bg-gradient text-auto" style="${bg} padding: 0.2em;">
 <div class="flex-row-center-around flex-wrap" style="padding: 0.5ex;"><div class="big-font"><span class="big-font">'''Settima&nbsp;generazione: [[Pokémon: Let's Go, Pikachu! e Let's Go, Eevee!|LGPE]]'''</span></div>
 </div>
 <div style="overflow-x: auto; margin: 0 0.3ex;">
@@ -467,7 +467,7 @@ d.tutorhLPA = function(frame)
     return txt.interp(
         [=[
 <div class="text-center max-width-xl-100">
-<div class="roundy text-center inline-block max-width-xl-100 bg-gradient" style="${bg} padding: 0.2em;">
+<div class="roundy text-center inline-block max-width-xl-100 bg-gradient text-auto" style="${bg} padding: 0.2em;">
 <div class="flex-row-center-around flex-wrap" style="padding: 0.5ex;">
 <div class="big-font"><span class="big-font">'''Ottava&nbsp;generazione: [[Leggende Pokémon: Arceus|LPA]]'''</span></div>
 <div class="text-center" style="font-weight: bold; padding: 0.5ex;">

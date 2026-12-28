@@ -295,7 +295,7 @@ b.boxLua = function(text, link, color, pdfs, classes, styles, textcolor, nolink)
     return table.concat({
         '<div class="',
         css.printClasses(classes),
-        hasColor and " bg-gradient" or " text-white",
+        hasColor and " bg-gradient text-auto" or " text-white",
         '" style="',
         hasColor and table.concat({
             "--gradient: ",

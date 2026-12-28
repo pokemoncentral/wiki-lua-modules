@@ -112,7 +112,7 @@ l.level = function(frame)
     return string.interp(
         [=[
 <div class="text-center">
-<div class="roundy inline-block max-width-xl-100 bg-gradient" style="${bg} padding: 0.2em;">
+<div class="roundy inline-block max-width-xl-100 bg-gradient text-auto" style="${bg} padding: 0.2em;">
 <div class="flex-row-center-around flex-wrap big-font" style="padding: 0.5ex;">
 <div><span class="big-font">'''Nona&nbsp;generazione: [[Leggende Pokémon: Z-A|LPZA]]'''</span></div>
 <div class="text-center" style="font-weight: bold; padding: 0.5ex;">
@@ -195,7 +195,7 @@ l.tm = function(frame)
     return string.interp(
         [=[
 <div class="text-center">
-<div class="roundy inline-block max-width-xl-100 bg-gradient" style="${bg} padding: 0.2em;">
+<div class="roundy inline-block max-width-xl-100 bg-gradient text-auto" style="${bg} padding: 0.2em;">
 <div class="flex-row-center-around flex-wrap big-font" style="padding: 0.5ex;">
 <div><span class="big-font">'''Nona&nbsp;generazione: [[Leggende Pokémon: Z-A|LPZA]]'''</span></div>
 <div class="text-center" style="font-weight: bold; padding: 0.5ex;">
@@ -268,7 +268,7 @@ l.event = function(frame)
     return string.interp(
         [=[
 <div class="text-center">
-<div class="roundy inline-block max-width-xl-100 bg-gradient" style="${bg} padding: 0.2em;">
+<div class="roundy inline-block max-width-xl-100 bg-gradient text-auto" style="${bg} padding: 0.2em;">
 <div class="flex-row-center-around flex-wrap big-font" style="padding: 0.5ex;">
 <div><span class="big-font">'''Nona&nbsp;generazione: [[Leggende Pokémon: Z-A|LPZA]]'''</span></div>
 <div class="text-center" style="font-weight: bold; padding: 0.5ex;">

@@ -1,7 +1,7 @@
 
 ~~~~~~~~~~~~~~ StatsBox - #1 ~~~~~~~~~~~~~~
 
-{| class="bg-gradient roundy text-center pull-center" style="border-spacing: 0 0.3ex; padding: 0.3ex 0.5ex; font-weight: bolder; --gradient: var(--c-elettro, var(--c-sconosciuto)), var(--c-fuoco, var(--c-sconosciuto));"
+{| class="bg-gradient text-auto roundy text-center pull-center" style="border-spacing: 0 0.3ex; padding: 0.3ex 0.5ex; font-weight: bolder; --gradient: var(--c-elettro, var(--c-sconosciuto)), var(--c-fuoco, var(--c-sconosciuto));"
 ! colspan="2" rowspan="2" style="padding: 0.3ex 0.8ex;" | Statistiche base
 ! colspan="3" class="min-width-xl-30 hidden-xs" style="padding: 0.3ex 0.8ex;" | Valori
 |-
@@ -12,38 +12,38 @@
 | class="roundytl bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | [[Statistiche#PS|<span style="color: var(--c-ps, var(--c-sconosciuto));">PS</span>]]
 | class="roundytr bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 94.444444444444%); color: var(--c-ps-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-ps-light, var(--c-sconosciuto-light)), var(--c-ps, var(--c-sconosciuto));">'''255'''</div>
 | class="hidden-xs" | &nbsp;
-| class="roundytl text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | 315—362
-| class="roundytr text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | 620—714
+| class="roundytl text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | 315—362
+| class="roundytr text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | 620—714
 |-
 | class="bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | [[Statistiche#Attacco|<span style="color: var(--c-attacco, var(--c-sconosciuto));">Attacco</span>]]
 | class="bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 1.8518518518519%); color: var(--c-attacco-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-attacco-light, var(--c-sconosciuto-light)), var(--c-attacco, var(--c-sconosciuto));">'''5'''</div>
 | class="hidden-xs" | &nbsp;
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | 10—57
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | 15—109
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | 10—57
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | 15—109
 |-
 | class="bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | [[Statistiche#Difesa|<span style="color: var(--c-difesa, var(--c-sconosciuto));">Difesa</span>]]
 | class="bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 3.7037037037037%); color: var(--c-difesa-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-difesa-light, var(--c-sconosciuto-light)), var(--c-difesa, var(--c-sconosciuto));">'''10'''</div>
 | class="hidden-xs" | &nbsp;
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | 15—62
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | 25—119
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | 15—62
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | 25—119
 |-
 | class="bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | [[Statistiche#Attacco_Speciale|<span style="color: var(--c-attacco-speciale, var(--c-sconosciuto));">Att. Sp.</span>]]
 | class="bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 34.444444444444%); color: var(--c-attacco-speciale-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-attacco-speciale-light, var(--c-sconosciuto-light)), var(--c-attacco-speciale, var(--c-sconosciuto));">'''93'''</div>
 | class="hidden-xs" | &nbsp;
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | 98—145
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | 191—285
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | 98—145
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | 191—285
 |-
 | class="bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | [[Statistiche#Difesa_Speciale|<span style="color: var(--c-difesa-speciale, var(--c-sconosciuto));">Dif. Sp.</span>]]
 | class="bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 50%); color: var(--c-difesa-speciale-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-difesa-speciale-light, var(--c-sconosciuto-light)), var(--c-difesa-speciale, var(--c-sconosciuto));">'''135'''</div>
 | class="hidden-xs" | &nbsp;
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | 140—187
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | 275—369
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | 140—187
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | 275—369
 |-
 | class="roundybl bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | [[Statistiche#Velocità|<span style="color: var(--c-velocita, var(--c-sconosciuto));">Velocità</span>]]
 | class="roundybr bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 23.333333333333%); color: var(--c-velocita-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-velocita-light, var(--c-sconosciuto-light)), var(--c-velocita, var(--c-sconosciuto));">'''63'''</div>
 | class="hidden-xs" | &nbsp;
-| class="roundybl text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | 68—115
-| class="roundybr text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | 131—225
+| class="roundybl text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | 68—115
+| class="roundybr text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | 131—225
 |-
 | style="padding: 0.3ex 0.8ex;" | Totale
 | class="text-left" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex;" | 561
@@ -57,7 +57,7 @@
 
 ~~~~~~~~~~~~~~ StatsBox - #2 ~~~~~~~~~~~~~~
 
-{| class="bg-gradient roundy text-center" style="border-spacing: 0 0.3ex; padding: 0.3ex 0.5ex; font-weight: bolder; --gradient: var(--c-acciaio-light, var(--c-sconosciuto-light)), var(--c-acciaio, var(--c-sconosciuto));"
+{| class="bg-gradient text-auto roundy text-center" style="border-spacing: 0 0.3ex; padding: 0.3ex 0.5ex; font-weight: bolder; --gradient: var(--c-acciaio-light, var(--c-sconosciuto-light)), var(--c-acciaio, var(--c-sconosciuto));"
 ! colspan="2" style="padding: 0.3ex 0.8ex;" | Statistiche base
 |-
 | class="roundytl bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | [[Statistiche#PS|<span style="color: var(--c-ps, var(--c-sconosciuto));">PS</span>]]
@@ -84,7 +84,7 @@
 
 ~~~~~~~~~~~~~~ StatsBox - First gen, with spec ~~~~~~~~~~~~~~
 
-{| class="bg-gradient roundy text-center pull-center" style="border-spacing: 0 0.3ex; padding: 0.3ex 0.5ex; font-weight: bolder; --gradient: var(--c-sconosciuto, var(--c-sconosciuto)), var(--c-normale, var(--c-sconosciuto));"
+{| class="bg-gradient text-auto roundy text-center pull-center" style="border-spacing: 0 0.3ex; padding: 0.3ex 0.5ex; font-weight: bolder; --gradient: var(--c-sconosciuto, var(--c-sconosciuto)), var(--c-normale, var(--c-sconosciuto));"
 ! colspan="2" rowspan="2" style="padding: 0.3ex 0.8ex;" | Statistiche base
 ! colspan="3" class="min-width-xl-30 hidden-xs" style="padding: 0.3ex 0.8ex;" | Valori
 |-
@@ -95,32 +95,32 @@
 | class="roundytl bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | [[Statistiche#PS|<span style="color: var(--c-ps, var(--c-sconosciuto));">PS</span>]]
 | class="roundytr bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 12.222222222222%); color: var(--c-ps-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-ps-light, var(--c-sconosciuto-light)), var(--c-ps, var(--c-sconosciuto));">'''33'''</div>
 | class="hidden-xs" | &nbsp;
-| class="roundytl text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | 93—140
-| class="roundytr text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | 176—270
+| class="roundytl text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | 93—140
+| class="roundytr text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | 176—270
 |-
 | class="bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | [[Statistiche#Attacco|<span style="color: var(--c-attacco, var(--c-sconosciuto));">Attacco</span>]]
 | class="bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 50.37037037037%); color: var(--c-attacco-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-attacco-light, var(--c-sconosciuto-light)), var(--c-attacco, var(--c-sconosciuto));">'''136'''</div>
 | class="hidden-xs" | &nbsp;
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | 141—188
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | 277—371
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | 141—188
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | 277—371
 |-
 | class="bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | [[Statistiche#Difesa|<span style="color: var(--c-difesa, var(--c-sconosciuto));">Difesa</span>]]
 | class="bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 0%); color: var(--c-difesa-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-difesa-light, var(--c-sconosciuto-light)), var(--c-difesa, var(--c-sconosciuto));">'''0'''</div>
 | class="hidden-xs" | &nbsp;
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | 5—52
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | 5—99
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | 5—52
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | 5—99
 |-
 | class="bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-speciali-light, var(--c-sconosciuto-light));" | [[Statistiche#Speciali|<span style="color: var(--c-speciali, var(--c-sconosciuto));">Speciali</span>]]
 | class="bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-speciali-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 2.2222222222222%); color: var(--c-speciali-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-speciali-light, var(--c-sconosciuto-light)), var(--c-speciali, var(--c-sconosciuto));">'''6'''</div>
 | class="hidden-xs" | &nbsp;
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-speciali-light, var(--c-sconosciuto-light));" | 11—58
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-speciali-light, var(--c-sconosciuto-light));" | 17—111
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-speciali-light, var(--c-sconosciuto-light));" | 11—58
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-speciali-light, var(--c-sconosciuto-light));" | 17—111
 |-
 | class="roundybl bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | [[Statistiche#Velocità|<span style="color: var(--c-velocita, var(--c-sconosciuto));">Velocità</span>]]
 | class="roundybr bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 10.740740740741%); color: var(--c-velocita-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-velocita-light, var(--c-sconosciuto-light)), var(--c-velocita, var(--c-sconosciuto));">'''29'''</div>
 | class="hidden-xs" | &nbsp;
-| class="roundybl text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | 34—81
-| class="roundybr text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | 63—157
+| class="roundybl text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | 34—81
+| class="roundybr text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | 63—157
 |-
 | style="padding: 0.3ex 0.8ex;" | Totale
 | class="text-left" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex;" | 204
@@ -133,7 +133,7 @@
 
 ~~~~~~~~~~~~~~ TypeAvg - [ Elettro ] ~~~~~~~~~~~~~~
 
-{| class="bg-gradient roundy text-center width-xl-30 width-md-50 width-sm-60 width-xs-100" style="border-spacing: 0 0.3ex; padding: 0.3ex 0.5ex; font-weight: bolder; --gradient: var(--c-elettro-light, var(--c-sconosciuto-light)), var(--c-elettro, var(--c-sconosciuto));"
+{| class="bg-gradient text-auto roundy text-center width-xl-30 width-md-50 width-sm-60 width-xs-100" style="border-spacing: 0 0.3ex; padding: 0.3ex 0.5ex; font-weight: bolder; --gradient: var(--c-elettro-light, var(--c-sconosciuto-light)), var(--c-elettro, var(--c-sconosciuto));"
 ! colspan="2" style="padding: 0.3ex 0.8ex;" | Statistiche base
 |-
 | class="roundytl bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | [[Statistiche#PS|<span style="color: var(--c-ps, var(--c-sconosciuto));">PS</span>]]
@@ -160,7 +160,7 @@
 
 ~~~~~~~~~~~~~~ TypeAvg - [ Fuoco, 4 ] ~~~~~~~~~~~~~~
 
-{| class="bg-gradient roundy text-center width-xl-30 width-md-50 width-sm-60 width-xs-100" style="border-spacing: 0 0.3ex; padding: 0.3ex 0.5ex; font-weight: bolder; --gradient: var(--c-fuoco-light, var(--c-sconosciuto-light)), var(--c-fuoco, var(--c-sconosciuto));"
+{| class="bg-gradient text-auto roundy text-center width-xl-30 width-md-50 width-sm-60 width-xs-100" style="border-spacing: 0 0.3ex; padding: 0.3ex 0.5ex; font-weight: bolder; --gradient: var(--c-fuoco-light, var(--c-sconosciuto-light)), var(--c-fuoco, var(--c-sconosciuto));"
 ! colspan="2" style="padding: 0.3ex 0.8ex;" | Statistiche base
 |-
 | class="roundytl bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | [[Statistiche#PS|<span style="color: var(--c-ps, var(--c-sconosciuto));">PS</span>]]
@@ -187,7 +187,7 @@
 
 ~~~~~~~~~~~~~~ PokeStats - Plain ~~~~~~~~~~~~~~
 
-{| class="bg-gradient roundy text-center pull-center" style="border-spacing: 0 0.3ex; padding: 0.3ex 0.5ex; font-weight: bolder; --gradient: var(--c-normale, var(--c-sconosciuto)), var(--c-volante, var(--c-sconosciuto));"
+{| class="bg-gradient text-auto roundy text-center pull-center" style="border-spacing: 0 0.3ex; padding: 0.3ex 0.5ex; font-weight: bolder; --gradient: var(--c-normale, var(--c-sconosciuto)), var(--c-volante, var(--c-sconosciuto));"
 ! colspan="2" rowspan="2" style="padding: 0.3ex 0.8ex;" | Statistiche base
 ! colspan="3" class="min-width-xl-30 hidden-xs" style="padding: 0.3ex 0.8ex;" | Valori
 |-
@@ -198,38 +198,38 @@
 | class="roundytl bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | [[Statistiche#PS|<span style="color: var(--c-ps, var(--c-sconosciuto));">PS</span>]]
 | class="roundytr bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 14.814814814815%); color: var(--c-ps-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-ps-light, var(--c-sconosciuto-light)), var(--c-ps, var(--c-sconosciuto));">'''40'''</div>
 | class="hidden-xs" | &nbsp;
-| class="roundytl text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | 100—147
-| class="roundytr text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | 190—284
+| class="roundytl text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | 100—147
+| class="roundytr text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | 190—284
 |-
 | class="bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | [[Statistiche#Attacco|<span style="color: var(--c-attacco, var(--c-sconosciuto));">Attacco</span>]]
 | class="bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 20.37037037037%); color: var(--c-attacco-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-attacco-light, var(--c-sconosciuto-light)), var(--c-attacco, var(--c-sconosciuto));">'''55'''</div>
 | class="hidden-xs" | &nbsp;
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | 54—117
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | 103—229
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | 54—117
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | 103—229
 |-
 | class="bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | [[Statistiche#Difesa|<span style="color: var(--c-difesa, var(--c-sconosciuto));">Difesa</span>]]
 | class="bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 11.111111111111%); color: var(--c-difesa-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-difesa-light, var(--c-sconosciuto-light)), var(--c-difesa, var(--c-sconosciuto));">'''30'''</div>
 | class="hidden-xs" | &nbsp;
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | 31—90
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | 58—174
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | 31—90
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | 58—174
 |-
 | class="bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | [[Statistiche#Attacco_Speciale|<span style="color: var(--c-attacco-speciale, var(--c-sconosciuto));">Att. Sp.</span>]]
 | class="bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 11.111111111111%); color: var(--c-attacco-speciale-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-attacco-speciale-light, var(--c-sconosciuto-light)), var(--c-attacco-speciale, var(--c-sconosciuto));">'''30'''</div>
 | class="hidden-xs" | &nbsp;
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | 31—90
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | 58—174
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | 31—90
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | 58—174
 |-
 | class="bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | [[Statistiche#Difesa_Speciale|<span style="color: var(--c-difesa-speciale, var(--c-sconosciuto));">Dif. Sp.</span>]]
 | class="bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 11.111111111111%); color: var(--c-difesa-speciale-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-difesa-speciale-light, var(--c-sconosciuto-light)), var(--c-difesa-speciale, var(--c-sconosciuto));">'''30'''</div>
 | class="hidden-xs" | &nbsp;
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | 31—90
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | 58—174
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | 31—90
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | 58—174
 |-
 | class="roundybl bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | [[Statistiche#Velocità|<span style="color: var(--c-velocita, var(--c-sconosciuto));">Velocità</span>]]
 | class="roundybr bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 22.222222222222%); color: var(--c-velocita-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-velocita-light, var(--c-sconosciuto-light)), var(--c-velocita, var(--c-sconosciuto));">'''60'''</div>
 | class="hidden-xs" | &nbsp;
-| class="roundybl text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | 58—123
-| class="roundybr text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | 112—240
+| class="roundybl text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | 58—123
+| class="roundybr text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | 112—240
 |-
 | style="padding: 0.3ex 0.8ex;" | Totale
 | class="text-left" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex;" | <div class="flex flex-nowrap flex-row flex-main-start flex-items-center">245<span class="text-small text-center" style="margin-left: 2ex;">[[:Categoria:Pokémon con statistiche base totali di 245|Altri Pokémon con questo totale]]</span></div>
@@ -242,7 +242,7 @@
 
 ~~~~~~~~~~~~~~ PokeStats - Strange name ~~~~~~~~~~~~~~
 
-{| class="bg-gradient roundy text-center pull-center" style="border-spacing: 0 0.3ex; padding: 0.3ex 0.5ex; font-weight: bolder; --gradient: var(--c-fuoco, var(--c-sconosciuto)), var(--c-volante, var(--c-sconosciuto));"
+{| class="bg-gradient text-auto roundy text-center pull-center" style="border-spacing: 0 0.3ex; padding: 0.3ex 0.5ex; font-weight: bolder; --gradient: var(--c-fuoco, var(--c-sconosciuto)), var(--c-volante, var(--c-sconosciuto));"
 ! colspan="2" rowspan="2" style="padding: 0.3ex 0.8ex;" | Statistiche base
 ! colspan="3" class="min-width-xl-30 hidden-xs" style="padding: 0.3ex 0.8ex;" | Valori
 |-
@@ -253,38 +253,38 @@
 | class="roundytl bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | [[Statistiche#PS|<span style="color: var(--c-ps, var(--c-sconosciuto));">PS</span>]]
 | class="roundytr bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 39.259259259259%); color: var(--c-ps-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-ps-light, var(--c-sconosciuto-light)), var(--c-ps, var(--c-sconosciuto));">'''106'''</div>
 | class="hidden-xs" | &nbsp;
-| class="roundytl text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | 166—213
-| class="roundytr text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | 322—416
+| class="roundytl text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | 166—213
+| class="roundytr text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | 322—416
 |-
 | class="bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | [[Statistiche#Attacco|<span style="color: var(--c-attacco, var(--c-sconosciuto));">Attacco</span>]]
 | class="bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 48.148148148148%); color: var(--c-attacco-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-attacco-light, var(--c-sconosciuto-light)), var(--c-attacco, var(--c-sconosciuto));">'''130'''</div>
 | class="hidden-xs" | &nbsp;
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | 121—200
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | 238—394
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | 121—200
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | 238—394
 |-
 | class="bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | [[Statistiche#Difesa|<span style="color: var(--c-difesa, var(--c-sconosciuto));">Difesa</span>]]
 | class="bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 33.333333333333%); color: var(--c-difesa-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-difesa-light, var(--c-sconosciuto-light)), var(--c-difesa, var(--c-sconosciuto));">'''90'''</div>
 | class="hidden-xs" | &nbsp;
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | 85—156
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | 166—306
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | 85—156
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | 166—306
 |-
 | class="bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | [[Statistiche#Attacco_Speciale|<span style="color: var(--c-attacco-speciale, var(--c-sconosciuto));">Att. Sp.</span>]]
 | class="bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 40.740740740741%); color: var(--c-attacco-speciale-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-attacco-speciale-light, var(--c-sconosciuto-light)), var(--c-attacco-speciale, var(--c-sconosciuto));">'''110'''</div>
 | class="hidden-xs" | &nbsp;
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | 103—178
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | 202—350
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | 103—178
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | 202—350
 |-
 | class="bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | [[Statistiche#Difesa_Speciale|<span style="color: var(--c-difesa-speciale, var(--c-sconosciuto));">Dif. Sp.</span>]]
 | class="bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 57.037037037037%); color: var(--c-difesa-speciale-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-difesa-speciale-light, var(--c-sconosciuto-light)), var(--c-difesa-speciale, var(--c-sconosciuto));">'''154'''</div>
 | class="hidden-xs" | &nbsp;
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | 143—226
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | 281—447
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | 143—226
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | 281—447
 |-
 | class="roundybl bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | [[Statistiche#Velocità|<span style="color: var(--c-velocita, var(--c-sconosciuto));">Velocità</span>]]
 | class="roundybr bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 33.333333333333%); color: var(--c-velocita-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-velocita-light, var(--c-sconosciuto-light)), var(--c-velocita, var(--c-sconosciuto));">'''90'''</div>
 | class="hidden-xs" | &nbsp;
-| class="roundybl text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | 85—156
-| class="roundybr text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | 166—306
+| class="roundybl text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | 85—156
+| class="roundybr text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | 166—306
 |-
 | style="padding: 0.3ex 0.8ex;" | Totale
 | class="text-left" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex;" | <div class="flex flex-nowrap flex-row flex-main-start flex-items-center">680<span class="text-small text-center" style="margin-left: 2ex;">[[:Categoria:Pokémon con statistiche base totali di 680|Altri Pokémon con questo totale]]</span></div>
@@ -297,7 +297,7 @@
 
 ~~~~~~~~~~~~~~ PokeStats - Huge values ~~~~~~~~~~~~~~
 
-{| class="bg-gradient roundy text-center pull-center" style="border-spacing: 0 0.3ex; padding: 0.3ex 0.5ex; font-weight: bolder; --gradient: var(--c-normale-light, var(--c-sconosciuto-light)), var(--c-normale, var(--c-sconosciuto));"
+{| class="bg-gradient text-auto roundy text-center pull-center" style="border-spacing: 0 0.3ex; padding: 0.3ex 0.5ex; font-weight: bolder; --gradient: var(--c-normale-light, var(--c-sconosciuto-light)), var(--c-normale, var(--c-sconosciuto));"
 ! colspan="2" rowspan="2" style="padding: 0.3ex 0.8ex;" | Statistiche base
 ! colspan="3" class="min-width-xl-30 hidden-xs" style="padding: 0.3ex 0.8ex;" | Valori
 |-
@@ -308,38 +308,38 @@
 | class="roundytl bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | [[Statistiche#PS|<span style="color: var(--c-ps, var(--c-sconosciuto));">PS</span>]]
 | class="roundytr bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 94.444444444444%); color: var(--c-ps-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-ps-light, var(--c-sconosciuto-light)), var(--c-ps, var(--c-sconosciuto));">'''255'''</div>
 | class="hidden-xs" | &nbsp;
-| class="roundytl text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | 315—362
-| class="roundytr text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | 620—714
+| class="roundytl text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | 315—362
+| class="roundytr text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | 620—714
 |-
 | class="bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | [[Statistiche#Attacco|<span style="color: var(--c-attacco, var(--c-sconosciuto));">Attacco</span>]]
 | class="bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 3.7037037037037%); color: var(--c-attacco-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-attacco-light, var(--c-sconosciuto-light)), var(--c-attacco, var(--c-sconosciuto));">'''10'''</div>
 | class="hidden-xs" | &nbsp;
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | 13—68
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | 22—130
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | 13—68
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | 22—130
 |-
 | class="bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | [[Statistiche#Difesa|<span style="color: var(--c-difesa, var(--c-sconosciuto));">Difesa</span>]]
 | class="bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 3.7037037037037%); color: var(--c-difesa-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-difesa-light, var(--c-sconosciuto-light)), var(--c-difesa, var(--c-sconosciuto));">'''10'''</div>
 | class="hidden-xs" | &nbsp;
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | 13—68
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | 22—130
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | 13—68
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | 22—130
 |-
 | class="bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | [[Statistiche#Attacco_Speciale|<span style="color: var(--c-attacco-speciale, var(--c-sconosciuto));">Att. Sp.</span>]]
 | class="bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 27.777777777778%); color: var(--c-attacco-speciale-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-attacco-speciale-light, var(--c-sconosciuto-light)), var(--c-attacco-speciale, var(--c-sconosciuto));">'''75'''</div>
 | class="hidden-xs" | &nbsp;
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | 72—139
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | 139—273
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | 72—139
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | 139—273
 |-
 | class="bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | [[Statistiche#Difesa_Speciale|<span style="color: var(--c-difesa-speciale, var(--c-sconosciuto));">Dif. Sp.</span>]]
 | class="bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 50%); color: var(--c-difesa-speciale-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-difesa-speciale-light, var(--c-sconosciuto-light)), var(--c-difesa-speciale, var(--c-sconosciuto));">'''135'''</div>
 | class="hidden-xs" | &nbsp;
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | 126—205
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | 247—405
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | 126—205
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | 247—405
 |-
 | class="roundybl bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | [[Statistiche#Velocità|<span style="color: var(--c-velocita, var(--c-sconosciuto));">Velocità</span>]]
 | class="roundybr bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 20.37037037037%); color: var(--c-velocita-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-velocita-light, var(--c-sconosciuto-light)), var(--c-velocita, var(--c-sconosciuto));">'''55'''</div>
 | class="hidden-xs" | &nbsp;
-| class="roundybl text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | 54—117
-| class="roundybr text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | 103—229
+| class="roundybl text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | 54—117
+| class="roundybr text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | 103—229
 |-
 | style="padding: 0.3ex 0.8ex;" | Totale
 | class="text-left" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex;" | <div class="flex flex-nowrap flex-row flex-main-start flex-items-center">540<span class="text-small text-center" style="margin-left: 2ex;">[[:Categoria:Pokémon con statistiche base totali di 540|Altri Pokémon con questo totale]]</span></div>
@@ -352,7 +352,7 @@
 
 ~~~~~~~~~~~~~~ PokeStats - Non-standard stat calculation ~~~~~~~~~~~~~~
 
-{| class="bg-gradient roundy text-center pull-center" style="border-spacing: 0 0.3ex; padding: 0.3ex 0.5ex; font-weight: bolder; --gradient: var(--c-coleot, var(--c-sconosciuto)), var(--c-spettro, var(--c-sconosciuto));"
+{| class="bg-gradient text-auto roundy text-center pull-center" style="border-spacing: 0 0.3ex; padding: 0.3ex 0.5ex; font-weight: bolder; --gradient: var(--c-coleot, var(--c-sconosciuto)), var(--c-spettro, var(--c-sconosciuto));"
 ! colspan="2" rowspan="2" style="padding: 0.3ex 0.8ex;" | Statistiche base
 ! colspan="3" class="min-width-xl-30 hidden-xs" style="padding: 0.3ex 0.8ex;" | Valori
 |-
@@ -363,38 +363,38 @@
 | class="roundytl bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | [[Statistiche#PS|<span style="color: var(--c-ps, var(--c-sconosciuto));">PS</span>]]
 | class="roundytr bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 0.37037037037037%); color: var(--c-ps-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-ps-light, var(--c-sconosciuto-light)), var(--c-ps, var(--c-sconosciuto));">'''1'''</div>
 | class="hidden-xs" | &nbsp;
-| class="roundytl text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | 1—1
-| class="roundytr text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | 1—1
+| class="roundytl text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | 1—1
+| class="roundytr text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | 1—1
 |-
 | class="bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | [[Statistiche#Attacco|<span style="color: var(--c-attacco, var(--c-sconosciuto));">Attacco</span>]]
 | class="bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 33.333333333333%); color: var(--c-attacco-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-attacco-light, var(--c-sconosciuto-light)), var(--c-attacco, var(--c-sconosciuto));">'''90'''</div>
 | class="hidden-xs" | &nbsp;
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | 85—156
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | 166—306
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | 85—156
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | 166—306
 |-
 | class="bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | [[Statistiche#Difesa|<span style="color: var(--c-difesa, var(--c-sconosciuto));">Difesa</span>]]
 | class="bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 16.666666666667%); color: var(--c-difesa-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-difesa-light, var(--c-sconosciuto-light)), var(--c-difesa, var(--c-sconosciuto));">'''45'''</div>
 | class="hidden-xs" | &nbsp;
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | 45—106
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | 85—207
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | 45—106
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | 85—207
 |-
 | class="bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | [[Statistiche#Attacco_Speciale|<span style="color: var(--c-attacco-speciale, var(--c-sconosciuto));">Att. Sp.</span>]]
 | class="bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 11.111111111111%); color: var(--c-attacco-speciale-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-attacco-speciale-light, var(--c-sconosciuto-light)), var(--c-attacco-speciale, var(--c-sconosciuto));">'''30'''</div>
 | class="hidden-xs" | &nbsp;
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | 31—90
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | 58—174
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | 31—90
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | 58—174
 |-
 | class="bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | [[Statistiche#Difesa_Speciale|<span style="color: var(--c-difesa-speciale, var(--c-sconosciuto));">Dif. Sp.</span>]]
 | class="bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 11.111111111111%); color: var(--c-difesa-speciale-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-difesa-speciale-light, var(--c-sconosciuto-light)), var(--c-difesa-speciale, var(--c-sconosciuto));">'''30'''</div>
 | class="hidden-xs" | &nbsp;
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | 31—90
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | 58—174
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | 31—90
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | 58—174
 |-
 | class="roundybl bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | [[Statistiche#Velocità|<span style="color: var(--c-velocita, var(--c-sconosciuto));">Velocità</span>]]
 | class="roundybr bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 14.814814814815%); color: var(--c-velocita-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-velocita-light, var(--c-sconosciuto-light)), var(--c-velocita, var(--c-sconosciuto));">'''40'''</div>
 | class="hidden-xs" | &nbsp;
-| class="roundybl text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | 40—101
-| class="roundybr text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | 76—196
+| class="roundybl text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | 40—101
+| class="roundybr text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | 76—196
 |-
 | style="padding: 0.3ex 0.8ex;" | Totale
 | class="text-left" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex;" | <div class="flex flex-nowrap flex-row flex-main-start flex-items-center">236<span class="text-small text-center" style="margin-left: 2ex;">[[:Categoria:Pokémon con statistiche base totali di 236|Altri Pokémon con questo totale]]</span></div>
@@ -409,7 +409,7 @@
 
 ==== Tutte le forme ====
 <div class="">
-{| class="bg-gradient roundy text-center pull-center" style="border-spacing: 0 0.3ex; padding: 0.3ex 0.5ex; font-weight: bolder; --gradient: var(--c-normale-light, var(--c-sconosciuto-light)), var(--c-normale, var(--c-sconosciuto));"
+{| class="bg-gradient text-auto roundy text-center pull-center" style="border-spacing: 0 0.3ex; padding: 0.3ex 0.5ex; font-weight: bolder; --gradient: var(--c-normale-light, var(--c-sconosciuto-light)), var(--c-normale, var(--c-sconosciuto));"
 ! colspan="2" rowspan="2" style="padding: 0.3ex 0.8ex;" | Statistiche base
 ! colspan="3" class="min-width-xl-30 hidden-xs" style="padding: 0.3ex 0.8ex;" | Valori
 |-
@@ -420,38 +420,38 @@
 | class="roundytl bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | [[Statistiche#PS|<span style="color: var(--c-ps, var(--c-sconosciuto));">PS</span>]]
 | class="roundytr bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 44.444444444444%); color: var(--c-ps-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-ps-light, var(--c-sconosciuto-light)), var(--c-ps, var(--c-sconosciuto));">'''120'''</div>
 | class="hidden-xs" | &nbsp;
-| class="roundytl text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | 180—227
-| class="roundytr text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | 350—444
+| class="roundytl text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | 180—227
+| class="roundytr text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | 350—444
 |-
 | class="bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | [[Statistiche#Attacco|<span style="color: var(--c-attacco, var(--c-sconosciuto));">Attacco</span>]]
 | class="bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 44.444444444444%); color: var(--c-attacco-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-attacco-light, var(--c-sconosciuto-light)), var(--c-attacco, var(--c-sconosciuto));">'''120'''</div>
 | class="hidden-xs" | &nbsp;
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | 112—189
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | 220—372
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | 112—189
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | 220—372
 |-
 | class="bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | [[Statistiche#Difesa|<span style="color: var(--c-difesa, var(--c-sconosciuto));">Difesa</span>]]
 | class="bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 44.444444444444%); color: var(--c-difesa-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-difesa-light, var(--c-sconosciuto-light)), var(--c-difesa, var(--c-sconosciuto));">'''120'''</div>
 | class="hidden-xs" | &nbsp;
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | 112—189
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | 220—372
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | 112—189
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | 220—372
 |-
 | class="bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | [[Statistiche#Attacco_Speciale|<span style="color: var(--c-attacco-speciale, var(--c-sconosciuto));">Att. Sp.</span>]]
 | class="bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 44.444444444444%); color: var(--c-attacco-speciale-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-attacco-speciale-light, var(--c-sconosciuto-light)), var(--c-attacco-speciale, var(--c-sconosciuto));">'''120'''</div>
 | class="hidden-xs" | &nbsp;
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | 112—189
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | 220—372
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | 112—189
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | 220—372
 |-
 | class="bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | [[Statistiche#Difesa_Speciale|<span style="color: var(--c-difesa-speciale, var(--c-sconosciuto));">Dif. Sp.</span>]]
 | class="bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 44.444444444444%); color: var(--c-difesa-speciale-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-difesa-speciale-light, var(--c-sconosciuto-light)), var(--c-difesa-speciale, var(--c-sconosciuto));">'''120'''</div>
 | class="hidden-xs" | &nbsp;
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | 112—189
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | 220—372
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | 112—189
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | 220—372
 |-
 | class="roundybl bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | [[Statistiche#Velocità|<span style="color: var(--c-velocita, var(--c-sconosciuto));">Velocità</span>]]
 | class="roundybr bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 44.444444444444%); color: var(--c-velocita-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-velocita-light, var(--c-sconosciuto-light)), var(--c-velocita, var(--c-sconosciuto));">'''120'''</div>
 | class="hidden-xs" | &nbsp;
-| class="roundybl text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | 112—189
-| class="roundybr text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | 220—372
+| class="roundybl text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | 112—189
+| class="roundybr text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | 220—372
 |-
 | style="padding: 0.3ex 0.8ex;" | Totale
 | class="text-left" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex;" | <div class="flex flex-nowrap flex-row flex-main-start flex-items-center">720<span class="text-small text-center" style="margin-left: 2ex;">[[:Categoria:Pokémon con statistiche base totali di 720|Altri Pokémon con questo totale]]</span></div>
@@ -467,7 +467,7 @@
 
 ==== Forma Alterata ====
 <div class="mw-collapsible">
-{| class="bg-gradient roundy text-center pull-center" style="border-spacing: 0 0.3ex; padding: 0.3ex 0.5ex; font-weight: bolder; --gradient: var(--c-spettro, var(--c-sconosciuto)), var(--c-drago, var(--c-sconosciuto));"
+{| class="bg-gradient text-auto roundy text-center pull-center" style="border-spacing: 0 0.3ex; padding: 0.3ex 0.5ex; font-weight: bolder; --gradient: var(--c-spettro, var(--c-sconosciuto)), var(--c-drago, var(--c-sconosciuto));"
 ! colspan="2" rowspan="2" style="padding: 0.3ex 0.8ex;" | Statistiche base
 ! colspan="3" class="min-width-xl-30 hidden-xs" style="padding: 0.3ex 0.8ex;" | Valori
 |-
@@ -478,38 +478,38 @@
 | class="roundytl bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | [[Statistiche#PS|<span style="color: var(--c-ps, var(--c-sconosciuto));">PS</span>]]
 | class="roundytr bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 55.555555555556%); color: var(--c-ps-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-ps-light, var(--c-sconosciuto-light)), var(--c-ps, var(--c-sconosciuto));">'''150'''</div>
 | class="hidden-xs" | &nbsp;
-| class="roundytl text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | 210—257
-| class="roundytr text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | 410—504
+| class="roundytl text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | 210—257
+| class="roundytr text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | 410—504
 |-
 | class="bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | [[Statistiche#Attacco|<span style="color: var(--c-attacco, var(--c-sconosciuto));">Attacco</span>]]
 | class="bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 37.037037037037%); color: var(--c-attacco-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-attacco-light, var(--c-sconosciuto-light)), var(--c-attacco, var(--c-sconosciuto));">'''100'''</div>
 | class="hidden-xs" | &nbsp;
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | 94—167
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | 184—328
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | 94—167
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | 184—328
 |-
 | class="bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | [[Statistiche#Difesa|<span style="color: var(--c-difesa, var(--c-sconosciuto));">Difesa</span>]]
 | class="bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 44.444444444444%); color: var(--c-difesa-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-difesa-light, var(--c-sconosciuto-light)), var(--c-difesa, var(--c-sconosciuto));">'''120'''</div>
 | class="hidden-xs" | &nbsp;
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | 112—189
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | 220—372
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | 112—189
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | 220—372
 |-
 | class="bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | [[Statistiche#Attacco_Speciale|<span style="color: var(--c-attacco-speciale, var(--c-sconosciuto));">Att. Sp.</span>]]
 | class="bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 37.037037037037%); color: var(--c-attacco-speciale-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-attacco-speciale-light, var(--c-sconosciuto-light)), var(--c-attacco-speciale, var(--c-sconosciuto));">'''100'''</div>
 | class="hidden-xs" | &nbsp;
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | 94—167
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | 184—328
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | 94—167
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | 184—328
 |-
 | class="bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | [[Statistiche#Difesa_Speciale|<span style="color: var(--c-difesa-speciale, var(--c-sconosciuto));">Dif. Sp.</span>]]
 | class="bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 44.444444444444%); color: var(--c-difesa-speciale-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-difesa-speciale-light, var(--c-sconosciuto-light)), var(--c-difesa-speciale, var(--c-sconosciuto));">'''120'''</div>
 | class="hidden-xs" | &nbsp;
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | 112—189
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | 220—372
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | 112—189
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | 220—372
 |-
 | class="roundybl bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | [[Statistiche#Velocità|<span style="color: var(--c-velocita, var(--c-sconosciuto));">Velocità</span>]]
 | class="roundybr bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 33.333333333333%); color: var(--c-velocita-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-velocita-light, var(--c-sconosciuto-light)), var(--c-velocita, var(--c-sconosciuto));">'''90'''</div>
 | class="hidden-xs" | &nbsp;
-| class="roundybl text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | 85—156
-| class="roundybr text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | 166—306
+| class="roundybl text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | 85—156
+| class="roundybr text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | 166—306
 |-
 | style="padding: 0.3ex 0.8ex;" | Totale
 | class="text-left" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex;" | <div class="flex flex-nowrap flex-row flex-main-start flex-items-center">680<span class="text-small text-center" style="margin-left: 2ex;">[[:Categoria:Pokémon con statistiche base totali di 680|Altri Pokémon con questo totale]]</span></div>
@@ -522,7 +522,7 @@
 </div>
 ==== Forma Originale ====
 <div class="mw-collapsible mw-collapsed">
-{| class="bg-gradient roundy text-center pull-center" style="border-spacing: 0 0.3ex; padding: 0.3ex 0.5ex; font-weight: bolder; --gradient: var(--c-spettro, var(--c-sconosciuto)), var(--c-drago, var(--c-sconosciuto));"
+{| class="bg-gradient text-auto roundy text-center pull-center" style="border-spacing: 0 0.3ex; padding: 0.3ex 0.5ex; font-weight: bolder; --gradient: var(--c-spettro, var(--c-sconosciuto)), var(--c-drago, var(--c-sconosciuto));"
 ! colspan="2" rowspan="2" style="padding: 0.3ex 0.8ex;" | Statistiche base
 ! colspan="3" class="min-width-xl-30 hidden-xs" style="padding: 0.3ex 0.8ex;" | Valori
 |-
@@ -533,38 +533,38 @@
 | class="roundytl bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | [[Statistiche#PS|<span style="color: var(--c-ps, var(--c-sconosciuto));">PS</span>]]
 | class="roundytr bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 55.555555555556%); color: var(--c-ps-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-ps-light, var(--c-sconosciuto-light)), var(--c-ps, var(--c-sconosciuto));">'''150'''</div>
 | class="hidden-xs" | &nbsp;
-| class="roundytl text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | 210—257
-| class="roundytr text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | 410—504
+| class="roundytl text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | 210—257
+| class="roundytr text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | 410—504
 |-
 | class="bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | [[Statistiche#Attacco|<span style="color: var(--c-attacco, var(--c-sconosciuto));">Attacco</span>]]
 | class="bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 44.444444444444%); color: var(--c-attacco-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-attacco-light, var(--c-sconosciuto-light)), var(--c-attacco, var(--c-sconosciuto));">'''120'''</div>
 | class="hidden-xs" | &nbsp;
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | 112—189
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | 220—372
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | 112—189
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | 220—372
 |-
 | class="bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | [[Statistiche#Difesa|<span style="color: var(--c-difesa, var(--c-sconosciuto));">Difesa</span>]]
 | class="bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 37.037037037037%); color: var(--c-difesa-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-difesa-light, var(--c-sconosciuto-light)), var(--c-difesa, var(--c-sconosciuto));">'''100'''</div>
 | class="hidden-xs" | &nbsp;
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | 94—167
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | 184—328
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | 94—167
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | 184—328
 |-
 | class="bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | [[Statistiche#Attacco_Speciale|<span style="color: var(--c-attacco-speciale, var(--c-sconosciuto));">Att. Sp.</span>]]
 | class="bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 44.444444444444%); color: var(--c-attacco-speciale-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-attacco-speciale-light, var(--c-sconosciuto-light)), var(--c-attacco-speciale, var(--c-sconosciuto));">'''120'''</div>
 | class="hidden-xs" | &nbsp;
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | 112—189
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | 220—372
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | 112—189
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | 220—372
 |-
 | class="bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | [[Statistiche#Difesa_Speciale|<span style="color: var(--c-difesa-speciale, var(--c-sconosciuto));">Dif. Sp.</span>]]
 | class="bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 37.037037037037%); color: var(--c-difesa-speciale-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-difesa-speciale-light, var(--c-sconosciuto-light)), var(--c-difesa-speciale, var(--c-sconosciuto));">'''100'''</div>
 | class="hidden-xs" | &nbsp;
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | 94—167
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | 184—328
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | 94—167
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | 184—328
 |-
 | class="roundybl bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | [[Statistiche#Velocità|<span style="color: var(--c-velocita, var(--c-sconosciuto));">Velocità</span>]]
 | class="roundybr bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 33.333333333333%); color: var(--c-velocita-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-velocita-light, var(--c-sconosciuto-light)), var(--c-velocita, var(--c-sconosciuto));">'''90'''</div>
 | class="hidden-xs" | &nbsp;
-| class="roundybl text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | 85—156
-| class="roundybr text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | 166—306
+| class="roundybl text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | 85—156
+| class="roundybr text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | 166—306
 |-
 | style="padding: 0.3ex 0.8ex;" | Totale
 | class="text-left" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex;" | <div class="flex flex-nowrap flex-row flex-main-start flex-items-center">680<span class="text-small text-center" style="margin-left: 2ex;">[[:Categoria:Pokémon con statistiche base totali di 680|Altri Pokémon con questo totale]]</span></div>
@@ -578,7 +578,7 @@
 
 ~~~~~~~~~~~~~~ PokeStats - Speciali ~~~~~~~~~~~~~~
 
-{| class="bg-gradient roundy text-center pull-center" style="border-spacing: 0 0.3ex; padding: 0.3ex 0.5ex; font-weight: bolder; --gradient: var(--c-acqua-light, var(--c-sconosciuto-light)), var(--c-acqua, var(--c-sconosciuto));"
+{| class="bg-gradient text-auto roundy text-center pull-center" style="border-spacing: 0 0.3ex; padding: 0.3ex 0.5ex; font-weight: bolder; --gradient: var(--c-acqua-light, var(--c-sconosciuto-light)), var(--c-acqua, var(--c-sconosciuto));"
 ! colspan="2" rowspan="2" style="padding: 0.3ex 0.8ex;" | Statistiche base
 ! colspan="3" class="min-width-xl-30 hidden-xs" style="padding: 0.3ex 0.8ex;" | Valori
 |-
@@ -589,38 +589,38 @@
 | class="roundytl bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | [[Statistiche#PS|<span style="color: var(--c-ps, var(--c-sconosciuto));">PS</span>]]
 | class="roundytr bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 7.4074074074074%); color: var(--c-ps-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-ps-light, var(--c-sconosciuto-light)), var(--c-ps, var(--c-sconosciuto));">'''20'''</div>
 | class="hidden-xs" | &nbsp;
-| class="roundytl text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | 80—127
-| class="roundytr text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | 150—244
+| class="roundytl text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | 80—127
+| class="roundytr text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | 150—244
 |-
 | class="bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | [[Statistiche#Attacco|<span style="color: var(--c-attacco, var(--c-sconosciuto));">Attacco</span>]]
 | class="bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 3.7037037037037%); color: var(--c-attacco-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-attacco-light, var(--c-sconosciuto-light)), var(--c-attacco, var(--c-sconosciuto));">'''10'''</div>
 | class="hidden-xs" | &nbsp;
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | 13—68
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | 22—130
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | 13—68
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | 22—130
 |-
 | class="bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | [[Statistiche#Difesa|<span style="color: var(--c-difesa, var(--c-sconosciuto));">Difesa</span>]]
 | class="bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 20.37037037037%); color: var(--c-difesa-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-difesa-light, var(--c-sconosciuto-light)), var(--c-difesa, var(--c-sconosciuto));">'''55'''</div>
 | class="hidden-xs" | &nbsp;
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | 54—117
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | 103—229
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | 54—117
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | 103—229
 |-
 | class="bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | [[Statistiche#Attacco_Speciale|<span style="color: var(--c-attacco-speciale, var(--c-sconosciuto));">Att. Sp.</span>]]
 | class="bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 5.5555555555556%); color: var(--c-attacco-speciale-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-attacco-speciale-light, var(--c-sconosciuto-light)), var(--c-attacco-speciale, var(--c-sconosciuto));">'''15'''</div>
 | class="hidden-xs" | &nbsp;
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | 18—73
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | 31—141
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | 18—73
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | 31—141
 |-
 | class="bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | [[Statistiche#Difesa_Speciale|<span style="color: var(--c-difesa-speciale, var(--c-sconosciuto));">Dif. Sp.</span>]]
 | class="bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 7.4074074074074%); color: var(--c-difesa-speciale-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-difesa-speciale-light, var(--c-sconosciuto-light)), var(--c-difesa-speciale, var(--c-sconosciuto));">'''20'''</div>
 | class="hidden-xs" | &nbsp;
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | 22—79
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | 40—152
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | 22—79
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | 40—152
 |-
 | class="roundybl bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | [[Statistiche#Velocità|<span style="color: var(--c-velocita, var(--c-sconosciuto));">Velocità</span>]]
 | class="roundybr bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 29.62962962963%); color: var(--c-velocita-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-velocita-light, var(--c-sconosciuto-light)), var(--c-velocita, var(--c-sconosciuto));">'''80'''</div>
 | class="hidden-xs" | &nbsp;
-| class="roundybl text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | 76—145
-| class="roundybr text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | 148—284
+| class="roundybl text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | 76—145
+| class="roundybr text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | 148—284
 |-
 | style="padding: 0.3ex 0.8ex;" | Totale
 | class="text-left" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex;" | <div class="flex flex-nowrap flex-row flex-main-start flex-items-center">200<span class="text-small text-center" style="margin-left: 2ex;">[[:Categoria:Pokémon con statistiche base totali di 200|Altri Pokémon con questo totale]]</span></div>
@@ -636,7 +636,7 @@
 
 ==== Forma Scudo ====
 <div class="mw-collapsible">
-{| class="bg-gradient roundy text-center pull-center" style="border-spacing: 0 0.3ex; padding: 0.3ex 0.5ex; font-weight: bolder; --gradient: var(--c-acciaio, var(--c-sconosciuto)), var(--c-spettro, var(--c-sconosciuto));"
+{| class="bg-gradient text-auto roundy text-center pull-center" style="border-spacing: 0 0.3ex; padding: 0.3ex 0.5ex; font-weight: bolder; --gradient: var(--c-acciaio, var(--c-sconosciuto)), var(--c-spettro, var(--c-sconosciuto));"
 ! colspan="2" rowspan="2" style="padding: 0.3ex 0.8ex;" | Statistiche base
 ! colspan="3" class="min-width-xl-30 hidden-xs" style="padding: 0.3ex 0.8ex;" | Valori
 |-
@@ -647,38 +647,38 @@
 | class="roundytl bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | [[Statistiche#PS|<span style="color: var(--c-ps, var(--c-sconosciuto));">PS</span>]]
 | class="roundytr bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 22.222222222222%); color: var(--c-ps-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-ps-light, var(--c-sconosciuto-light)), var(--c-ps, var(--c-sconosciuto));">'''60'''</div>
 | class="hidden-xs" | &nbsp;
-| class="roundytl text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | 120—167
-| class="roundytr text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | 230—324
+| class="roundytl text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | 120—167
+| class="roundytr text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | 230—324
 |-
 | class="bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | [[Statistiche#Attacco|<span style="color: var(--c-attacco, var(--c-sconosciuto));">Attacco</span>]]
 | class="bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 18.518518518519%); color: var(--c-attacco-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-attacco-light, var(--c-sconosciuto-light)), var(--c-attacco, var(--c-sconosciuto));">'''50'''</div>
 | class="hidden-xs" | &nbsp;
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | 49—112
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | 94—218
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | 49—112
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | 94—218
 |-
 | class="bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | [[Statistiche#Difesa|<span style="color: var(--c-difesa, var(--c-sconosciuto));">Difesa</span>]]
 | class="bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 51.851851851852%); color: var(--c-difesa-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-difesa-light, var(--c-sconosciuto-light)), var(--c-difesa, var(--c-sconosciuto));">'''140'''</div>
 | class="hidden-xs" | &nbsp;
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | 130—211
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | 256—416
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | 130—211
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | 256—416
 |-
 | class="bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | [[Statistiche#Attacco_Speciale|<span style="color: var(--c-attacco-speciale, var(--c-sconosciuto));">Att. Sp.</span>]]
 | class="bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 18.518518518519%); color: var(--c-attacco-speciale-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-attacco-speciale-light, var(--c-sconosciuto-light)), var(--c-attacco-speciale, var(--c-sconosciuto));">'''50'''</div>
 | class="hidden-xs" | &nbsp;
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | 49—112
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | 94—218
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | 49—112
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | 94—218
 |-
 | class="bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | [[Statistiche#Difesa_Speciale|<span style="color: var(--c-difesa-speciale, var(--c-sconosciuto));">Dif. Sp.</span>]]
 | class="bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 51.851851851852%); color: var(--c-difesa-speciale-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-difesa-speciale-light, var(--c-sconosciuto-light)), var(--c-difesa-speciale, var(--c-sconosciuto));">'''140'''</div>
 | class="hidden-xs" | &nbsp;
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | 130—211
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | 256—416
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | 130—211
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | 256—416
 |-
 | class="roundybl bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | [[Statistiche#Velocità|<span style="color: var(--c-velocita, var(--c-sconosciuto));">Velocità</span>]]
 | class="roundybr bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 22.222222222222%); color: var(--c-velocita-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-velocita-light, var(--c-sconosciuto-light)), var(--c-velocita, var(--c-sconosciuto));">'''60'''</div>
 | class="hidden-xs" | &nbsp;
-| class="roundybl text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | 58—123
-| class="roundybr text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | 112—240
+| class="roundybl text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | 58—123
+| class="roundybr text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | 112—240
 |-
 | style="padding: 0.3ex 0.8ex;" | Totale
 | class="text-left" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex;" | <div class="flex flex-nowrap flex-row flex-main-start flex-items-center">500<span class="text-small text-center" style="margin-left: 2ex;">[[:Categoria:Pokémon con statistiche base totali di 500|Altri Pokémon con questo totale]]</span></div>
@@ -693,7 +693,7 @@
 </div>
 ==== Forma Spada ====
 <div class="mw-collapsible mw-collapsed">
-{| class="bg-gradient roundy text-center pull-center" style="border-spacing: 0 0.3ex; padding: 0.3ex 0.5ex; font-weight: bolder; --gradient: var(--c-acciaio, var(--c-sconosciuto)), var(--c-spettro, var(--c-sconosciuto));"
+{| class="bg-gradient text-auto roundy text-center pull-center" style="border-spacing: 0 0.3ex; padding: 0.3ex 0.5ex; font-weight: bolder; --gradient: var(--c-acciaio, var(--c-sconosciuto)), var(--c-spettro, var(--c-sconosciuto));"
 ! colspan="2" rowspan="2" style="padding: 0.3ex 0.8ex;" | Statistiche base
 ! colspan="3" class="min-width-xl-30 hidden-xs" style="padding: 0.3ex 0.8ex;" | Valori
 |-
@@ -704,38 +704,38 @@
 | class="roundytl bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | [[Statistiche#PS|<span style="color: var(--c-ps, var(--c-sconosciuto));">PS</span>]]
 | class="roundytr bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 22.222222222222%); color: var(--c-ps-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-ps-light, var(--c-sconosciuto-light)), var(--c-ps, var(--c-sconosciuto));">'''60'''</div>
 | class="hidden-xs" | &nbsp;
-| class="roundytl text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | 120—167
-| class="roundytr text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | 230—324
+| class="roundytl text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | 120—167
+| class="roundytr text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | 230—324
 |-
 | class="bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | [[Statistiche#Attacco|<span style="color: var(--c-attacco, var(--c-sconosciuto));">Attacco</span>]]
 | class="bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 51.851851851852%); color: var(--c-attacco-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-attacco-light, var(--c-sconosciuto-light)), var(--c-attacco, var(--c-sconosciuto));">'''140'''</div>
 | class="hidden-xs" | &nbsp;
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | 130—211
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | 256—416
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | 130—211
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | 256—416
 |-
 | class="bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | [[Statistiche#Difesa|<span style="color: var(--c-difesa, var(--c-sconosciuto));">Difesa</span>]]
 | class="bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 18.518518518519%); color: var(--c-difesa-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-difesa-light, var(--c-sconosciuto-light)), var(--c-difesa, var(--c-sconosciuto));">'''50'''</div>
 | class="hidden-xs" | &nbsp;
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | 49—112
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | 94—218
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | 49—112
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | 94—218
 |-
 | class="bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | [[Statistiche#Attacco_Speciale|<span style="color: var(--c-attacco-speciale, var(--c-sconosciuto));">Att. Sp.</span>]]
 | class="bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 51.851851851852%); color: var(--c-attacco-speciale-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-attacco-speciale-light, var(--c-sconosciuto-light)), var(--c-attacco-speciale, var(--c-sconosciuto));">'''140'''</div>
 | class="hidden-xs" | &nbsp;
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | 130—211
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | 256—416
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | 130—211
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | 256—416
 |-
 | class="bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | [[Statistiche#Difesa_Speciale|<span style="color: var(--c-difesa-speciale, var(--c-sconosciuto));">Dif. Sp.</span>]]
 | class="bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 18.518518518519%); color: var(--c-difesa-speciale-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-difesa-speciale-light, var(--c-sconosciuto-light)), var(--c-difesa-speciale, var(--c-sconosciuto));">'''50'''</div>
 | class="hidden-xs" | &nbsp;
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | 49—112
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | 94—218
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | 49—112
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | 94—218
 |-
 | class="roundybl bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | [[Statistiche#Velocità|<span style="color: var(--c-velocita, var(--c-sconosciuto));">Velocità</span>]]
 | class="roundybr bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 22.222222222222%); color: var(--c-velocita-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-velocita-light, var(--c-sconosciuto-light)), var(--c-velocita, var(--c-sconosciuto));">'''60'''</div>
 | class="hidden-xs" | &nbsp;
-| class="roundybl text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | 58—123
-| class="roundybr text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | 112—240
+| class="roundybl text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | 58—123
+| class="roundybr text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | 112—240
 |-
 | style="padding: 0.3ex 0.8ex;" | Totale
 | class="text-left" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex;" | <div class="flex flex-nowrap flex-row flex-main-start flex-items-center">500<span class="text-small text-center" style="margin-left: 2ex;">[[:Categoria:Pokémon con statistiche base totali di 500|Altri Pokémon con questo totale]]</span></div>
@@ -753,7 +753,7 @@
 
 ==== Alakazam ====
 <div class="mw-collapsible">
-{| class="bg-gradient roundy text-center pull-center" style="border-spacing: 0 0.3ex; padding: 0.3ex 0.5ex; font-weight: bolder; --gradient: var(--c-psico-light, var(--c-sconosciuto-light)), var(--c-psico, var(--c-sconosciuto));"
+{| class="bg-gradient text-auto roundy text-center pull-center" style="border-spacing: 0 0.3ex; padding: 0.3ex 0.5ex; font-weight: bolder; --gradient: var(--c-psico-light, var(--c-sconosciuto-light)), var(--c-psico, var(--c-sconosciuto));"
 ! colspan="2" rowspan="2" style="padding: 0.3ex 0.8ex;" | Statistiche base
 ! colspan="3" class="min-width-xl-30 hidden-xs" style="padding: 0.3ex 0.8ex;" | Valori
 |-
@@ -764,38 +764,38 @@
 | class="roundytl bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | [[Statistiche#PS|<span style="color: var(--c-ps, var(--c-sconosciuto));">PS</span>]]
 | class="roundytr bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 20.37037037037%); color: var(--c-ps-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-ps-light, var(--c-sconosciuto-light)), var(--c-ps, var(--c-sconosciuto));">'''55'''</div>
 | class="hidden-xs" | &nbsp;
-| class="roundytl text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | 115—162
-| class="roundytr text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | 220—314
+| class="roundytl text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | 115—162
+| class="roundytr text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | 220—314
 |-
 | class="bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | [[Statistiche#Attacco|<span style="color: var(--c-attacco, var(--c-sconosciuto));">Attacco</span>]]
 | class="bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 18.518518518519%); color: var(--c-attacco-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-attacco-light, var(--c-sconosciuto-light)), var(--c-attacco, var(--c-sconosciuto));">'''50'''</div>
 | class="hidden-xs" | &nbsp;
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | 49—112
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | 94—218
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | 49—112
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | 94—218
 |-
 | class="bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | [[Statistiche#Difesa|<span style="color: var(--c-difesa, var(--c-sconosciuto));">Difesa</span>]]
 | class="bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 16.666666666667%); color: var(--c-difesa-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-difesa-light, var(--c-sconosciuto-light)), var(--c-difesa, var(--c-sconosciuto));">'''45'''</div>
 | class="hidden-xs" | &nbsp;
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | 45—106
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | 85—207
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | 45—106
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | 85—207
 |-
 | class="bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | [[Statistiche#Attacco_Speciale|<span style="color: var(--c-attacco-speciale, var(--c-sconosciuto));">Att. Sp.</span>]]
 | class="bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 50%); color: var(--c-attacco-speciale-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-attacco-speciale-light, var(--c-sconosciuto-light)), var(--c-attacco-speciale, var(--c-sconosciuto));">'''135'''</div>
 | class="hidden-xs" | &nbsp;
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | 126—205
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | 247—405
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | 126—205
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | 247—405
 |-
 | class="bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | [[Statistiche#Difesa_Speciale|<span style="color: var(--c-difesa-speciale, var(--c-sconosciuto));">Dif. Sp.</span>]]
 | class="bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 35.185185185185%); color: var(--c-difesa-speciale-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-difesa-speciale-light, var(--c-sconosciuto-light)), var(--c-difesa-speciale, var(--c-sconosciuto));">'''95'''</div>
 | class="hidden-xs" | &nbsp;
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | 90—161
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | 175—317
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | 90—161
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | 175—317
 |-
 | class="roundybl bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | [[Statistiche#Velocità|<span style="color: var(--c-velocita, var(--c-sconosciuto));">Velocità</span>]]
 | class="roundybr bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 44.444444444444%); color: var(--c-velocita-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-velocita-light, var(--c-sconosciuto-light)), var(--c-velocita, var(--c-sconosciuto));">'''120'''</div>
 | class="hidden-xs" | &nbsp;
-| class="roundybl text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | 112—189
-| class="roundybr text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | 220—372
+| class="roundybl text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | 112—189
+| class="roundybr text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | 220—372
 |-
 | style="padding: 0.3ex 0.8ex;" | Totale
 | class="text-left" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex;" | <div class="flex flex-nowrap flex-row flex-main-start flex-items-center">500<span class="text-small text-center" style="margin-left: 2ex;">[[:Categoria:Pokémon con statistiche base totali di 500|Altri Pokémon con questo totale]]</span></div>
@@ -810,7 +810,7 @@
 </div>
 ==== MegaAlakazam ====
 <div class="mw-collapsible mw-collapsed">
-{| class="bg-gradient roundy text-center pull-center" style="border-spacing: 0 0.3ex; padding: 0.3ex 0.5ex; font-weight: bolder; --gradient: var(--c-psico-light, var(--c-sconosciuto-light)), var(--c-psico, var(--c-sconosciuto));"
+{| class="bg-gradient text-auto roundy text-center pull-center" style="border-spacing: 0 0.3ex; padding: 0.3ex 0.5ex; font-weight: bolder; --gradient: var(--c-psico-light, var(--c-sconosciuto-light)), var(--c-psico, var(--c-sconosciuto));"
 ! colspan="2" rowspan="2" style="padding: 0.3ex 0.8ex;" | Statistiche base
 ! colspan="3" class="min-width-xl-30 hidden-xs" style="padding: 0.3ex 0.8ex;" | Valori
 |-
@@ -821,38 +821,38 @@
 | class="roundytl bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | [[Statistiche#PS|<span style="color: var(--c-ps, var(--c-sconosciuto));">PS</span>]]
 | class="roundytr bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 20.37037037037%); color: var(--c-ps-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-ps-light, var(--c-sconosciuto-light)), var(--c-ps, var(--c-sconosciuto));">'''55'''</div>
 | class="hidden-xs" | &nbsp;
-| class="roundytl text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | 115—162
-| class="roundytr text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | 220—314
+| class="roundytl text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | 115—162
+| class="roundytr text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-ps-light, var(--c-sconosciuto-light));" | 220—314
 |-
 | class="bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | [[Statistiche#Attacco|<span style="color: var(--c-attacco, var(--c-sconosciuto));">Attacco</span>]]
 | class="bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 18.518518518519%); color: var(--c-attacco-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-attacco-light, var(--c-sconosciuto-light)), var(--c-attacco, var(--c-sconosciuto));">'''50'''</div>
 | class="hidden-xs" | &nbsp;
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | 49—112
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | 94—218
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | 49—112
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-light, var(--c-sconosciuto-light));" | 94—218
 |-
 | class="bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | [[Statistiche#Difesa|<span style="color: var(--c-difesa, var(--c-sconosciuto));">Difesa</span>]]
 | class="bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 24.074074074074%); color: var(--c-difesa-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-difesa-light, var(--c-sconosciuto-light)), var(--c-difesa, var(--c-sconosciuto));">'''65'''</div>
 | class="hidden-xs" | &nbsp;
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | 63—128
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | 121—251
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | 63—128
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-light, var(--c-sconosciuto-light));" | 121—251
 |-
 | class="bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | [[Statistiche#Attacco_Speciale|<span style="color: var(--c-attacco-speciale, var(--c-sconosciuto));">Att. Sp.</span>]]
 | class="bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 64.814814814815%); color: var(--c-attacco-speciale-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-attacco-speciale-light, var(--c-sconosciuto-light)), var(--c-attacco-speciale, var(--c-sconosciuto));">'''175'''</div>
 | class="hidden-xs" | &nbsp;
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | 162—249
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | 319—493
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | 162—249
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-attacco-speciale-light, var(--c-sconosciuto-light));" | 319—493
 |-
 | class="bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | [[Statistiche#Difesa_Speciale|<span style="color: var(--c-difesa-speciale, var(--c-sconosciuto));">Dif. Sp.</span>]]
 | class="bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 38.888888888889%); color: var(--c-difesa-speciale-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-difesa-speciale-light, var(--c-sconosciuto-light)), var(--c-difesa-speciale, var(--c-sconosciuto));">'''105'''</div>
 | class="hidden-xs" | &nbsp;
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | 99—172
-| class="text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | 193—339
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | 99—172
+| class="text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-difesa-speciale-light, var(--c-sconosciuto-light));" | 193—339
 |-
 | class="roundybl bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | [[Statistiche#Velocità|<span style="color: var(--c-velocita, var(--c-sconosciuto));">Velocità</span>]]
 | class="roundybr bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | <div class="bg-gradient roundyright text-left" style="width: calc(1em + 55.555555555556%); color: var(--c-velocita-dark, var(--c-sconosciuto-dark)); --gradient: var(--c-velocita-light, var(--c-sconosciuto-light)), var(--c-velocita, var(--c-sconosciuto));">'''150'''</div>
 | class="hidden-xs" | &nbsp;
-| class="roundybl text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | 139—222
-| class="roundybr text-small hidden-xs bg" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | 274—438
+| class="roundybl text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | 139—222
+| class="roundybr text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: var(--c-velocita-light, var(--c-sconosciuto-light));" | 274—438
 |-
 | style="padding: 0.3ex 0.8ex;" | Totale
 | class="text-left" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex;" | <div class="flex flex-nowrap flex-row flex-main-start flex-items-center">600<span class="text-small text-center" style="margin-left: 2ex;">[[:Categoria:Pokémon con statistiche base totali di 600|Altri Pokémon con questo totale]]</span></div>

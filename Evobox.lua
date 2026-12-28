@@ -46,8 +46,8 @@ Utility strings
 --]]
 
 eb.strings = {
-    BOX_CONTAINER = [=[<div class="text-center"><div class="roundy inline-flex flex-row flex-nowrap flex-items-stretch inline-block-md width-sm-100 bg-gradient" style="padding: 0.5em; ${background}">${content}</div></div><br style="clear: both;">]=],
-    BOX_CONTAINER_UNRESPONSIVE = [=[<div class="text-center"><div class="roundy inline-flex flex-row flex-nowrap flex-items-center width-sm-100 bg-gradient" style="padding: 0.5em; ${background}">${content}</div></div><br style="clear: both;">]=],
+    BOX_CONTAINER = [=[<div class="text-center"><div class="roundy inline-flex flex-row flex-nowrap flex-items-stretch inline-block-md width-sm-100 bg-gradient text-auto" style="padding: 0.5em; ${background}">${content}</div></div><br style="clear: both;">]=],
+    BOX_CONTAINER_UNRESPONSIVE = [=[<div class="text-center"><div class="roundy inline-flex flex-row flex-nowrap flex-items-center width-sm-100 bg-gradient text-auto" style="padding: 0.5em; ${background}">${content}</div></div><br style="clear: both;">]=],
 
     ROW_ONE = [=[<div class="vert-middle">${box1}</div>]=],
     ROW_TWO = [=[<div class="flex-md flex-row flex-nowrap flex-items-center"><div class="width-md-50 vert-middle" style="margin: 0 0.5ex; height: 50%;">${box1}</div><div class="width-md-50 vert-middle" style="margin: 0 0.5ex; height: 50%;">${box2}</div></div>]=],

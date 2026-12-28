@@ -21,7 +21,7 @@ local mtdata = require("Machines-data")
 
 j.strings = {
     HEADERBASE = [=[
-{| class="roundy text-center white-rows roundy-footer no-border-spacing bg-gradient" style="${bg} padding: 0.3em;"
+{| class="roundy text-center white-rows roundy-footer no-border-spacing bg-gradient text-auto" style="${bg} padding: 0.3em;"
 |-
 ! class="roundytl hidden-xs" rowspan="${rs}" | #
 ! rowspan="${rs}" colspan="2" | Pokémon
@@ -29,7 +29,7 @@ j.strings = {
 ! class="hidden-sm" style="padding: 0 0.7ex;" rowspan="${rs}" | Gruppo Uova
 ! class="roundytr" colspan="${cs}" | ]=],
     HEADERTM = [=[
-! class="roundytop bg" style="--bg: ${bg}; min-width: 4ex; line-height: 1em; position: sticky; top: 0; z-index: 10;" colspan="${cs}" | [[${genl} generazione|${genr}]]<div class="text-small">${tm}</div>
+! class="roundytop bg text-auto" style="--bg: ${bg}; min-width: 4ex; line-height: 1em; position: sticky; top: 0; z-index: 10;" colspan="${cs}" | [[${genl} generazione|${genr}]]<div class="text-small">${tm}</div>
 ]=],
 }
 
@@ -81,7 +81,7 @@ local cells = {}
 
 cells.level = function(gen)
     local str =
-        '! class="roundytop bg" style="--bg: ${bg}; min-width: 4ex; position: sticky; top: 0; z-index: 10;" colspan="${cs}" | [[${genl} generazione|${genr}]]\n'
+        '! class="roundytop bg text-auto" style="--bg: ${bg}; min-width: 4ex; position: sticky; top: 0; z-index: 10;" colspan="${cs}" | [[${genl} generazione|${genr}]]\n'
     local row = {}
     for a = gen, gendata.latest do
         table.insert(
@@ -101,7 +101,7 @@ end
 
 cells.tm = function(gen, tms)
     local str =
-        '! class="roundytop bg" style="--bg: ${bg}; min-width: 4ex; line-height: 1em; position: sticky; top: 0; z-index: 10;" colspan="${cs}" | [[${genl} generazione|${genr}]]<div class="text-small">${tm}</div>\n'
+        '! class="roundytop bg text-auto" style="--bg: ${bg}; min-width: 4ex; line-height: 1em; position: sticky; top: 0; z-index: 10;" colspan="${cs}" | [[${genl} generazione|${genr}]]<div class="text-small">${tm}</div>\n'
     local row = {}
     local l
     for a = gen, gendata.latest do
@@ -125,7 +125,7 @@ end
 
 cells.breed = function(gen)
     local str =
-        '! class="roundytop bg" style="--bg: ${bg}; min-width: 4ex; position: sticky; top: 0; z-index: 10;" colspan="${cs}" | [[${genl} generazione|${genr}]]\n'
+        '! class="roundytop bg text-auto" style="--bg: ${bg}; min-width: 4ex; position: sticky; top: 0; z-index: 10;" colspan="${cs}" | [[${genl} generazione|${genr}]]\n'
     local row = {}
     for a = gen, gendata.latest do
         table.insert(
@@ -145,7 +145,7 @@ end
 
 cells.tutor = function(gen, gms)
     local str =
-        '! class="roundytop bg" style="--bg: ${bg}; min-width: 6ex; position: sticky; top: 0; z-index: 10;" | ${game}\n'
+        '! class="roundytop bg text-auto" style="--bg: ${bg}; min-width: 6ex; position: sticky; top: 0; z-index: 10;" | ${game}\n'
     local row = {}
     for a in ipairs(gms) do
         if gms[a] == "yes" then
@@ -269,13 +269,13 @@ j.shadowh = function(frame)
     local game = p[1] or "xd"
 
     local colo = txt.interp(
-        '\n! class="roundytop bg" style="--bg: ${bg}; width: 100px; position: sticky; top: 0; z-index: 10;" | [[Pokémon Colosseum|C]]\n',
+        '\n! class="roundytop bg text-auto" style="--bg: ${bg}; width: 100px; position: sticky; top: 0; z-index: 10;" | [[Pokémon Colosseum|C]]\n',
         { bg = css.color("colo") }
     )
     return txt.interp(
         [=[${str}Livello
 |-${colo}
-! class="roundytop bg" style="--bg: ${bg}; width: 100px; position: sticky; top: 0; z-index: 10;" | [[Pokémon XD: Tempesta Oscura|XD]]]=],
+! class="roundytop bg text-auto" style="--bg: ${bg}; width: 100px; position: sticky; top: 0; z-index: 10;" | [[Pokémon XD: Tempesta Oscura|XD]]]=],
         {
             str = j.headers(
                 "xd",
@@ -343,7 +343,7 @@ j.div = function(frame)
         [=[
 
 |-
-! class="bg-gradient" colspan="6" style="${bg}" | [[${genl} generazione|<span style="color: ${tc}">${genl} generazione</span>]]]=],
+! class="bg-gradient text-auto" colspan="6" style="${bg}" | [[${genl} generazione|<span style="color: ${tc}">${genl} generazione</span>]]]=],
         {
             bg = css.gradient(genColor),
             genl = txt.fu(gendata[gen].ext),

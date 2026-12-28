@@ -571,7 +571,7 @@ lib.tutorgames = function(games)
                     cell,
                     txt.interp(
                         [=[
-<div class="text-center roundy-5 bg-gradient" style="--gradient: ${color1}, ${color2}; padding: 0 0.5ex; margin-bottom: 0.2ex;">[[${gamesLink}|<span style="padding: 0.3em 0;">'''${game1sig}'''</span><span style="padding: 0.3em 0;">'''${game2sig}'''</span>]]</div>]=],
+<div class="text-center roundy-5 bg-gradient text-auto" style="--gradient: ${color1}, ${color2}; padding: 0 0.5ex; margin-bottom: 0.2ex;">[[${gamesLink}|<span style="padding: 0.3em 0;">'''${game1sig}'''</span><span style="padding: 0.3em 0;">'''${game2sig}'''</span>]]</div>]=],
                         {
                             color1 = css.color(gameData.display[1][2], "dark"),
                             color2 = css.color(gameData.display[2][2], "dark"),
@@ -586,7 +586,7 @@ lib.tutorgames = function(games)
                     cell,
                     txt.interp(
                         [=[
-<div class="text-center roundy-5 bg-gradient" style="--gradient: ${color1}, ${color2}; padding: 0 0.5ex; margin-bottom: 0.2ex;">[[${gamesLink}|<span style="padding: 0.3em 0;">'''${gamesig}'''</span>]]</div>]=],
+<div class="text-center roundy-5 bg-gradient text-auto" style="--gradient: ${color1}, ${color2}; padding: 0 0.5ex; margin-bottom: 0.2ex;">[[${gamesLink}|<span style="padding: 0.3em 0;">'''${gamesig}'''</span>]]</div>]=],
                         {
                             color1 = css.color(gameData.display[1][2], "dark"),
                             color2 = css.color(gameData.display[1][2]),

@@ -18,7 +18,7 @@ se manca è quello del tipo. Il testo nero o bianco lo sceglie il CSS.
 --]]
 l.colorType = function(type, color, shade)
     return txt.interp(
-        '<span class="bg" style="--bg: ${bg}; padding: 0.1ex 0.3em 0.2ex 0.3em;">[[${type}]]</span>',
+        '<span class="bg text-auto" style="--bg: ${bg}; padding: 0.1ex 0.3em 0.2ex 0.3em;">[[${type}]]</span>',
         { type = txt.fu(type), bg = css.color(color or type, shade) }
     )
 end

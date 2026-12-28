@@ -2,18 +2,18 @@
 ~~~~~~~~~~~~~~ Statlist-fullevo ~~~~~~~~~~~~~~
 
 ===Dalla seconda generazione in poi===
-{| class="bg-gradient roundy-corners text-center pull-center white-rows sortable" style="border-spacing: 0; padding: 0.6ex; --gradient: var(--c-pcwiki-light, var(--c-sconosciuto-light)), var(--c-pcwiki, var(--c-sconosciuto));"
+{| class="bg-gradient text-auto roundy-corners text-center pull-center white-rows sortable" style="border-spacing: 0; padding: 0.6ex; --gradient: var(--c-pcwiki-light, var(--c-sconosciuto-light)), var(--c-pcwiki, var(--c-sconosciuto));"
 |-
 ! style="padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex;" | [[Elenco dei Pokémon secondo il Pokédex Nazionale|#]]
 ! colspan="2" style="padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex;" | Pokémon
-! class="bg roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: var(--c-ps, var(--c-sconosciuto));" | [[Statistiche#PS|PS]]
-! class="bg roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: var(--c-attacco, var(--c-sconosciuto));" | [[Statistiche#Attacco|Attacco]]
-! class="bg roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: var(--c-difesa, var(--c-sconosciuto));" | [[Statistiche#Difesa|Difesa]]
-! class="bg roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: var(--c-attacco-speciale, var(--c-sconosciuto));" | [[Statistiche#Attacco Speciale|Attacco Sp.]]
-! class="bg roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: var(--c-difesa-speciale, var(--c-sconosciuto));" | [[Statistiche#Difesa Speciale|Difesa Sp.]]
-! class="bg roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: var(--c-velocita, var(--c-sconosciuto));" | [[Statistiche#Velocità|Velocità]]
-! class="bg roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: var(--c-pcwiki-dark, var(--c-sconosciuto-dark));" | Totale
-! class="bg roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: var(--c-pcwiki-dark, var(--c-sconosciuto-dark));" | Media
+! class="bg text-auto roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: var(--c-ps, var(--c-sconosciuto));" | [[Statistiche#PS|PS]]
+! class="bg text-auto roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: var(--c-attacco, var(--c-sconosciuto));" | [[Statistiche#Attacco|Attacco]]
+! class="bg text-auto roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: var(--c-difesa, var(--c-sconosciuto));" | [[Statistiche#Difesa|Difesa]]
+! class="bg text-auto roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: var(--c-attacco-speciale, var(--c-sconosciuto));" | [[Statistiche#Attacco Speciale|Attacco Sp.]]
+! class="bg text-auto roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: var(--c-difesa-speciale, var(--c-sconosciuto));" | [[Statistiche#Difesa Speciale|Difesa Sp.]]
+! class="bg text-auto roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: var(--c-velocita, var(--c-sconosciuto));" | [[Statistiche#Velocità|Velocità]]
+! class="bg text-auto roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: var(--c-pcwiki-dark, var(--c-sconosciuto-dark));" | Totale
+! class="bg text-auto roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: var(--c-pcwiki-dark, var(--c-sconosciuto-dark));" | Media
 |- style="height: 100%;"
 | style="padding: 0.3ex 0.8ex;" data-sort-value="3" | 0003
 | style="padding: 0.3ex 0.8ex;" data-sort-value="Venusaur" | [[File:Minim0003.png|Venusaur|40px|link=Venusaur]]
@@ -9232,17 +9232,17 @@
 | class="bg" style="--bg: var(--c-pcwiki-light); padding: 0.3ex 0.8ex; font-weight: bolder;" data-sort-value="100" | 100
 |}
 ===Nella prima generazione===
-{| class="bg-gradient roundy-corners text-center pull-center white-rows sortable" style="border-spacing: 0; padding: 0.6ex; --gradient: var(--c-pcwiki-light, var(--c-sconosciuto-light)), var(--c-pcwiki, var(--c-sconosciuto));"
+{| class="bg-gradient text-auto roundy-corners text-center pull-center white-rows sortable" style="border-spacing: 0; padding: 0.6ex; --gradient: var(--c-pcwiki-light, var(--c-sconosciuto-light)), var(--c-pcwiki, var(--c-sconosciuto));"
 |-
 ! style="padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex;" | [[Elenco dei Pokémon secondo il Pokédex Nazionale|#]]
 ! colspan="2" style="padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex;" | Pokémon
-! class="bg roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: var(--c-ps, var(--c-sconosciuto));" | [[Statistiche#PS|PS]]
-! class="bg roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: var(--c-attacco, var(--c-sconosciuto));" | [[Statistiche#Attacco|Attacco]]
-! class="bg roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: var(--c-difesa, var(--c-sconosciuto));" | [[Statistiche#Difesa|Difesa]]
-! class="bg roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: var(--c-speciale, var(--c-sconosciuto));" | [[Statistiche#Speciali|Speciali]]
-! class="bg roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: var(--c-velocita, var(--c-sconosciuto));" | [[Statistiche#Velocità|Velocità]]
-! class="bg roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: var(--c-pcwiki-dark, var(--c-sconosciuto-dark));" | Totale
-! class="bg roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: var(--c-pcwiki-dark, var(--c-sconosciuto-dark));" | Media
+! class="bg text-auto roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: var(--c-ps, var(--c-sconosciuto));" | [[Statistiche#PS|PS]]
+! class="bg text-auto roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: var(--c-attacco, var(--c-sconosciuto));" | [[Statistiche#Attacco|Attacco]]
+! class="bg text-auto roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: var(--c-difesa, var(--c-sconosciuto));" | [[Statistiche#Difesa|Difesa]]
+! class="bg text-auto roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: var(--c-speciale, var(--c-sconosciuto));" | [[Statistiche#Speciali|Speciali]]
+! class="bg text-auto roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: var(--c-velocita, var(--c-sconosciuto));" | [[Statistiche#Velocità|Velocità]]
+! class="bg text-auto roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: var(--c-pcwiki-dark, var(--c-sconosciuto-dark));" | Totale
+! class="bg text-auto roundytop text-small" style="position: sticky; top: 0; z-index: 10; padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 1ex; --bg: var(--c-pcwiki-dark, var(--c-sconosciuto-dark));" | Media
 |- style="height: 100%;"
 | style="padding: 0.3ex 0.8ex;" data-sort-value="3" | 0003
 | style="padding: 0.3ex 0.8ex;" data-sort-value="Venusaur" | [[File:Minim0003.png|Venusaur|40px|link=Venusaur]]
