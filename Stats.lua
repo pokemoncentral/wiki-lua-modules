@@ -109,7 +109,7 @@ ${stats}
 
 * Le statistiche di questo Pokémon sono cambiate nel corso delle generazioni. Tutti i valori sono disponibili [[Elenco Pokémon per statistiche base|qui]].]=],
 
-    statBar = [=[<div class="bg-gradient roundyright text-left" style="width: calc(1em + ${width}%); color: ${dark}; ${bg}">'''${val}'''</div>]=],
+    statBar = [=[<div class="bg-gradient text-color roundyright text-left" style="width: calc(1em + ${width}%); --text: ${normale}; --bg: ${light}; ${bg}">'''${val}'''</div>]=],
 
     statBounds = [=[
 
@@ -650,7 +650,8 @@ s.statBarLua = function(stat, value)
     return txt.interp(strings.statBar, {
         width = value / 270 * 100,
         bg = css.gradient(color),
-        dark = css.color(color, "dark"),
+        light = css.color(color, "light"),
+        normale = css.color(color),
         val = txt.printNumber(value),
     })
 end
