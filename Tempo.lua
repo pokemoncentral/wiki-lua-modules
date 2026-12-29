@@ -2,7 +2,7 @@
 
 Funzioni legate all'orario che restano corrette anche quando la pagina
 è in cache. Il server calcola un valore di riserva, valido al momento
-del parsing, e MediaWiki:Tempo.js lo aggiorna nel browser con l'orario
+del parsing, e MediaWiki:Scripts.js lo aggiorna nel browser con l'orario
 attuale del visitatore.
 
 Fusi orari (parametro tz):
@@ -140,7 +140,7 @@ end
 Una chiave di caso è un elenco separato da virgole di valori (confronto
 esatto, senza distinzione di maiuscole) o di intervalli numerici a-b;
 se a > b l'intervallo scavalca lo zero (20-3 = 20, 21, 22, 23, 0, 1, 2, 3).
-Stessa logica di MediaWiki:Tempo.js.
+Stessa logica di MediaWiki:Scripts.js.
 --]]
 local function corrisponde(chiave, valore)
     local num = valore:match("^%-?%d+$") and tonumber(valore)
@@ -373,7 +373,7 @@ Testo del conto alla rovescia per r secondi rimanenti (se r è negativo,
 la data è passata e si usa il tempo trascorso). Con formato:
 %g giorni, %h ore, %m minuti, %s secondi (%H %M %S con due cifre),
 %% per il simbolo %. Senza formato: testo automatico in italiano,
-es. "3 giorni, 1 ora e 5 minuti". Stessa logica di MediaWiki:Tempo.js.
+es. "3 giorni, 1 ora e 5 minuti". Stessa logica di MediaWiki:Scripts.js.
 --]]
 t.testoCountdown = function(r, formato)
     r = math.floor(math.abs(r))

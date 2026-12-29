@@ -11,9 +11,9 @@
 -- Per ciascuna, setN e cardnoN (N = 0 per image) danno sia l'etichetta della tab
 -- (simbolo dell'espansione più numero della carta) sia la sua ancora, nella forma
 -- <codice espansione>-<numero>, es. A2-049: i redirect delle ristampe puntano lì
--- (#RINVIA [[Carta#A2-049]]) e MediaWiki:Tabs.js apre la tab corrispondente.
+-- (#RINVIA [[Carta#A2-049]]) e MediaWiki:Scripts.js apre la tab corrispondente.
 -- Ogni tab porta anche data-tab-card, es. "Busta Deluxe ex 363", che combacia con
--- la parte fra parentesi del titolo del redirect: così MediaWiki:Tabs.js apre la
+-- la parte fra parentesi del titolo del redirect: così MediaWiki:Scripts.js apre la
 -- tab giusta anche quando il redirect NON ha l'ancora.
 -- In alternativa tabN impone un'etichetta libera, senza ancora.
 
