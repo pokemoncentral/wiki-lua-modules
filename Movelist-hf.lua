@@ -343,7 +343,7 @@ j.div = function(frame)
         [=[
 
 |-
-! class="bg-gradient text-auto" colspan="6" style="${bg}" | [[${genl} generazione|<span style="color: ${tc}">${genl} generazione</span>]]]=],
+! class="bg-gradient text-auto" colspan="6" style="${bg}" | [[${genl} generazione|<span class="text-color" style="--text: ${tc}">${genl} generazione</span>]]]=],
         {
             bg = css.gradient(genColor),
             genl = txt.fu(gendata[gen].ext),

@@ -118,7 +118,7 @@ ${stats}
 | class="${rright}text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: ${bg};" | ${min100}—${max100}]=],
 
     statRow = [=[|-
-| class="${rleft}bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: ${light};" | [[Statistiche#${link}|<span style="color: ${normale};">${stat}</span>]]
+| class="${rleft}bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: ${light};" | [[Statistiche#${link}|<span class="text-color" style="--text: ${normale};">${stat}</span>]]
 | class="${rright}bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: ${light};" | ${statBar}${bounds}]=],
 
     totalLink = [=[<div class="flex flex-nowrap flex-row flex-main-start flex-items-center">${tot}<span class="text-small text-center" style="margin-left: 2ex;">[[:Categoria:Pokémon con statistiche base totali di ${tot}|Altri Pokémon con questo totale]]</span></div>]=],

@@ -113,7 +113,7 @@ q.coloredAbbrs = function(data, makeText, textColor, shade)
     return q.mapDisplay(data, function(text, gameColor)
         -- A game with no color gets black text
         local color = textColor or gameColor
-        return string.interp('<span style="color: ${color};">${text}</span>', {
+        return string.interp('<span class="text-color" style="--text: ${color};">${text}</span>', {
             color = color and css.color(color, shade, not textColor) or "#000",
             text = makeText(text)
         })
@@ -178,7 +178,7 @@ q.coloredSpaceAbbrs = function(data, makeText, textColor, shade)
     return q.mapDisplay(data, function(text, gameColor)
         -- A game with no color gets black text
         local color = textColor or gameColor
-        return string.interp('<span style="padding: 0 0.3em; color: ${color};">${text}</span>', {
+        return string.interp('<span class="text-color" style="padding: 0 0.3em; --text: ${color};">${text}</span>', {
             color = color and css.color(color, shade, not textColor) or "#000",
             text = makeText(text)
         })

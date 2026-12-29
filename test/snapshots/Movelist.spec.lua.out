@@ -537,7 +537,7 @@
 
 
 |-
-! class="bg-gradient text-auto" colspan="6" style="--gradient: var(--c-sinnoh-light, var(--c-sconosciuto-light)), var(--c-sinnoh, var(--c-sconosciuto));" | [[Quarta generazione|<span style="color: var(--c-sinnoh-dark, var(--c-sconosciuto-dark))">Quarta generazione</span>]]
+! class="bg-gradient text-auto" colspan="6" style="--gradient: var(--c-sinnoh-light, var(--c-sconosciuto-light)), var(--c-sinnoh, var(--c-sconosciuto));" | [[Quarta generazione|<span class="text-color" style="--text: var(--c-sinnoh-dark, var(--c-sconosciuto-dark))">Quarta generazione</span>]]
 |- class="height-100"
 | class="hidden-xs" | 0491
 | [[File:Minim0491.png|Darkrai|40px|link=Darkrai]]
@@ -594,7 +594,7 @@
 
 
 |-
-! class="bg-gradient text-auto" colspan="6" style="--gradient: var(--c-sinnoh-light, var(--c-sconosciuto-light)), var(--c-sinnoh, var(--c-sconosciuto));" | [[Quarta generazione|<span style="color: var(--c-sinnoh-dark, var(--c-sconosciuto-dark))">Quarta generazione</span>]]
+! class="bg-gradient text-auto" colspan="6" style="--gradient: var(--c-sinnoh-light, var(--c-sconosciuto-light)), var(--c-sinnoh, var(--c-sconosciuto));" | [[Quarta generazione|<span class="text-color" style="--text: var(--c-sinnoh-dark, var(--c-sconosciuto-dark))">Quarta generazione</span>]]
 |- class="height-100"
 | class="hidden-xs" | 0422
 | [[File:Minim0422E.png|Shellos|40px|link=Shellos]]

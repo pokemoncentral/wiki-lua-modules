@@ -98,7 +98,7 @@ end
 
 local STRINGS = {
     base = [=[<span><div class="small-font">'''[[Elenco dei Pokémon secondo il Pokédex ${pref}${reg}|<span class="text-black">${reg}</span>]]'''</div>#${rdex}</span>]=],
-    kalos = [=[<span><div class="small-font">'''[[Elenco dei Pokémon secondo i Pokédex di Kalos#Elenco dei Pokémon secondo il Pokédex di Kalos ${reg}|<span style="color: ${color}">Kalos</span>]]'''</div>#${ttdex}</span>]=],
+    kalos = [=[<span><div class="small-font">'''[[Elenco dei Pokémon secondo i Pokédex di Kalos#Elenco dei Pokémon secondo il Pokédex di Kalos ${reg}|<span class="text-color" style="--text: ${color}">Kalos</span>]]'''</div>#${ttdex}</span>]=],
 }
 
 --[[

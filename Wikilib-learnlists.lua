@@ -340,9 +340,8 @@ lib.concathearts = function(n, black)
     end
     return table.concat({
         n,
-        ' <span style="color:#',
-        black and "000" or "FFAAAA",
-        ';">',
+        black and ' <span class="text-black">'
+            or ' <span style="color:#FFAAAA;">',
         string.rep("♥", N),
         "</span>",
     })
@@ -602,7 +601,7 @@ lib.tutorgames = function(games)
                     cell,
                     txt.interp(
                         [=[
-[[${gamesLink}|<span style="padding: 0.3em 0; color: ${game1color};">'''${game1sig}'''</span><span style="padding: 0.3em 0; color: ${game2color};">'''${game2sig}'''</span>]]]=],
+[[${gamesLink}|<span class="text-color" style="padding: 0.3em 0; --text: ${game1color};">'''${game1sig}'''</span><span class="text-color" style="padding: 0.3em 0; --text: ${game2color};">'''${game2sig}'''</span>]]]=],
                         {
                             gamesLink = gameData.link,
                             game1sig = gameData.display[1][1],
@@ -623,7 +622,7 @@ lib.tutorgames = function(games)
                     cell,
                     txt.interp(
                         [=[
-[[${gamesLink}|<span style="padding: 0.3em 0; color: ${gamecolor};">'''${gamesig}'''</span>]]]=],
+[[${gamesLink}|<span class="text-color" style="padding: 0.3em 0; --text: ${gamecolor};">'''${gamesig}'''</span>]]]=],
                         {
                             gamesLink = gameData.link,
                             gamesig = gameData.display[1][1],

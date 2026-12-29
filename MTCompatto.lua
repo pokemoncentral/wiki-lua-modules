@@ -47,7 +47,7 @@ ${listmt}${listmn}${listdt}
 </div>]=],
     LIST_BOX = [=[
 <div class="text-black" style="margin-top: 2px; font-weight: bold;">[[${kind}]] di [[${gen} generazione]]</div>
-<div class="${roundy} bg" style="--bg: #eaeaea; margin-bottom: 2px; padding: 0px 2px;">${list}</div>
+<div class="${roundy} bg-neutral" style="margin-bottom: 2px; padding: 0px 2px;">${list}</div>
 ]=],
 }
 

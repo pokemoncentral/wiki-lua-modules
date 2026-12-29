@@ -71,7 +71,7 @@ local makeColoredLink = function(color, sep)
         local target, text = table.unpack(link)
 
         return txt.interp(
-            '[[${link}|<span style="color: ${color};">${text}</span>]]',
+            '[[${link}|<span class="text-color" style="--text: ${color};">${text}</span>]]',
             {
                 color = color,
                 link = target,

@@ -49,7 +49,7 @@ z.tm = function(frame)
     return txt.interp(
         table.concat({
             [=[|-
-| style="padding: 0.1em 0.3em;" | <span class="hidden-xs">[[File:${img} ${tipo} Sprite Zaino.png]]</span>[[${p1}|<span style="color:#000;">${p1}</span>]]${games}]=],
+| style="padding: 0.1em 0.3em;" | <span class="hidden-xs">[[File:${img} ${tipo} Sprite Zaino.png]]</span>[[${p1}|<span class="text-black">${p1}</span>]]${games}]=],
             entry(
                 p[11] or "",
                 p[2] or "Fuocobomba",
