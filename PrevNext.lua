@@ -52,14 +52,11 @@ local sup = require("Sup-data")
 
 p.strings = {
     MAIN_BOX = [=[
-<div style="padding: 0.3em 0;">
-<div class="flex flex-row flex-wrap flex-items-stretch flex-main-stretch roundy-10 text-center bg-gradient text-black" style="padding: 0.2em; ${bg}">${prevbox}${middlebox}${nextbox}</div></div>]=],
+<div class="flex flex-row flex-wrap flex-items-stretch flex-main-stretch gap roundy text-center text-auto bg-gradient" style="margin: var(--space) 0; ${bg}">${prevbox}${middlebox}${nextbox}</div>]=],
     SIDE_BOX = [=[
-<div class="width-xl-30 ${class1}" style="padding: 0.2em;">
-<div class="flex flex-row flex-wrap flex-items-center flex-main-center roundy-5 height-100 ${class2}" style="padding: 0.2em;">${content}</div></div>]=],
+<div class="width-xl-30 ${class}">${content}</div>]=],
     MIDDLE_BOX = [=[
-<div class="width-xl-30 width-sm-100" style="padding: 0.2em;">
-<div class="flex flex-row flex-items-center flex-main-center roundy-5 bg-white height-100" style="padding: 0.2em;">${imgpre}${list}${imgpost}</div></div>]=],
+<div class="width-xl-30 width-sm-100 roundy box-text bg-white flex flex-row flex-items-center flex-main-center">${imgpre}${list}${imgpost}</div>]=],
     PREV_CONTENT = [=[
 <div class="width-xl-100">[[${link}|&larr;]]${spr}${bag}&nbsp;[[${link}|${name}]]${sup}</div>]=],
     NEXT_CONTENT = [=[
@@ -100,9 +97,10 @@ Arguments:
 --]]
 p.sideBox = function(presence, content)
     return txt.interp(p.strings.SIDE_BOX, {
-        class1 = presence and "width-sm-100" or "hidden-sm",
-        class2 = presence and "bg-white" or "hidden-xl",
-        content = presence and content,
+        class = presence
+            and "width-sm-100 roundy box-text bg-white flex flex-row flex-wrap flex-items-center"
+            or "hidden-sm",
+        content = presence and content or "",
     })
 end
 
