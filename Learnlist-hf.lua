@@ -295,8 +295,8 @@ local function header(pars, kind)
 <div>${links}</div>
 </div>
 </div>
-<div class="bg-white" style="overflow-x: auto; margin: 0 0.3ex;">
-{| class="std-table width-xl-100 bg-gradient" style="${bg} margin-top: 0; border-radius: 0;"
+<div style="overflow-x: auto; margin: 0 0.3ex;">
+{| class="std-table pull-center width-xl-100 bg-gradient" style="${bg} margin-top: 0; border-radius: 0;"
 |- class="text-center"
 ${low_row}]=],
         {
@@ -350,8 +350,8 @@ d.levelhLGPE = function(frame)
 <div class="roundy text-center inline-block max-width-xl-100 bg-gradient text-auto" style="${bg} padding: 0.2em;">
 <div class="flex-row-center-around flex-wrap" style="padding: 0.5ex;"><div class="big-font"><span class="big-font">'''Settima&nbsp;generazione: [[Pokémon: Let's Go, Pikachu! e Let's Go, Eevee!|LGPE]]'''</span></div>
 </div>
-<div class="bg-white" style="overflow-x: auto; margin: 0 0.3ex;">
-{| class="std-table width-xl-100 bg-gradient" style="${bg} margin-top: 0; border-radius: 0;"
+<div style="overflow-x: auto; margin: 0 0.3ex;">
+{| class="std-table pull-center width-xl-100 bg-gradient" style="${bg} margin-top: 0; border-radius: 0;"
 |- class="text-center"
 ! colspan="2" | [[Livello|Lv.]]
 ! [[Mossa]]
@@ -384,8 +384,8 @@ d.levelhLPA = function(frame)
 <div>${links}</div>
 </div>
 </div>
-<div class="bg-white" style="overflow-x: auto; margin: 0 0.3ex;">
-{| class="std-table width-xl-100 bg-gradient" style="${bg} margin-top: 0; border-radius: 0;"
+<div style="overflow-x: auto; margin: 0 0.3ex;">
+{| class="std-table pull-center width-xl-100 bg-gradient" style="${bg} margin-top: 0; border-radius: 0;"
 |- class="text-center"
 ! colspan="2" | [[Livello|Lv.]]
 ! rowspan="2" | [[Mossa]]
@@ -426,8 +426,8 @@ d.tmhLGPE = function(frame)
 <div class="roundy text-center inline-block max-width-xl-100 bg-gradient text-auto" style="${bg} padding: 0.2em;">
 <div class="flex-row-center-around flex-wrap" style="padding: 0.5ex;"><div class="big-font"><span class="big-font">'''Settima&nbsp;generazione: [[Pokémon: Let's Go, Pikachu! e Let's Go, Eevee!|LGPE]]'''</span></div>
 </div>
-<div class="bg-white" style="overflow-x: auto; margin: 0 0.3ex;">
-{| class="std-table width-xl-100 bg-gradient" style="${bg} margin-top: 0; border-radius: 0;"
+<div style="overflow-x: auto; margin: 0 0.3ex;">
+{| class="std-table pull-center width-xl-100 bg-gradient" style="${bg} margin-top: 0; border-radius: 0;"
 |- class="text-center"
 ! [[MT]]
 ! [[Mossa]]
@@ -475,8 +475,8 @@ d.tutorhLPA = function(frame)
 <div>${links}</div>
 </div>
 </div>
-<div class="bg-white" style="overflow-x: auto; margin: 0 0.3ex;">
-{| class="std-table width-xl-100 bg-gradient" style="${bg} margin-top: 0; border-radius: 0;"
+<div style="overflow-x: auto; margin: 0 0.3ex;">
+{| class="std-table pull-center width-xl-100 bg-gradient" style="${bg} margin-top: 0; border-radius: 0;"
 |- class="text-center"
 ! colspan = "1" | &nbsp;[[Videogiochi Pokémon|Gioco]]&nbsp;
 ! [[Mossa]]

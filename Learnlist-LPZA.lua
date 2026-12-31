@@ -120,8 +120,8 @@ l.level = function(frame)
 <div>${links}</div>
 </div>
 </div>
-<div class="bg-white" style="overflow-x: auto; margin: 0 0.3ex;">
-{| class="std-table width-xl-100 bg-gradient" style="${bg} margin-top: 0; border-radius: 0;"
+<div style="overflow-x: auto; margin: 0 0.3ex;">
+{| class="std-table pull-center width-xl-100 bg-gradient" style="${bg} margin-top: 0; border-radius: 0;"
 |- class="text-center"
 ! colspan="2" | [[Livello]]
 ! rowspan="2" | [[Mossa]]
@@ -203,8 +203,8 @@ l.tm = function(frame)
 <div>${links}</div>
 </div>
 </div>
-<div class="bg-white" style="overflow-x: auto; margin: 0 0.3ex;">
-{| class="std-table width-xl-100 bg-gradient" style="${bg} margin-top: 0; border-radius: 0;"
+<div style="overflow-x: auto; margin: 0 0.3ex;">
+{| class="std-table pull-center width-xl-100 bg-gradient" style="${bg} margin-top: 0; border-radius: 0;"
 |- class="text-center"
 ! [[MT]]
 ! [[Mossa]]
@@ -276,8 +276,8 @@ l.event = function(frame)
 <div>${links}</div>
 </div>
 </div>
-<div class="bg-white" style="overflow-x: auto; margin: 0 0.3ex;">
-{| class="std-table width-xl-100 bg-gradient" style="${bg} margin-top: 0; border-radius: 0;"
+<div style="overflow-x: auto; margin: 0 0.3ex;">
+{| class="std-table pull-center width-xl-100 bg-gradient" style="${bg} margin-top: 0; border-radius: 0;"
 |- class="text-center"
 ! Evento
 ! [[Mossa]]
