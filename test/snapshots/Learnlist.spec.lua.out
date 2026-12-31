@@ -7,8 +7,8 @@
 <div>[[Staraptor/Mosse apprese in quarta generazione#Aumentando di livello|IV]]&nbsp;•&nbsp;[[Staraptor/Mosse apprese in quinta generazione#Aumentando di livello|V]]&nbsp;•&nbsp;[[Staraptor/Mosse apprese in sesta generazione#Aumentando di livello|VI]]&nbsp;•&nbsp;[[Staraptor/Mosse apprese in settima generazione#Aumentando di livello|VII]]&nbsp;•&nbsp;[[Staraptor/Mosse apprese in ottava generazione#Aumentando di livello|VIII]]</div>
 </div>
 </div>
-<div style="overflow-x: auto; margin: 0 0.3ex;">
-{| class="white-rows max-width-xl-100 width-xl-100 no-border-spacing" style="margin-top: 0; background: transparent;"
+<div class="bg-white" style="overflow-x: auto; margin: 0 0.3ex;">
+{| class="std-table width-xl-100 bg-gradient" style="--gradient: var(--c-normale, var(--c-sconosciuto)), var(--c-volante, var(--c-sconosciuto)); margin-top: 0; border-radius: 0;"
 |- class="text-center"
 ! colspan = "1" | &nbsp;[[Livello|Lv.]]&nbsp;
 ! rowspan = "1" | &nbsp;[[Mossa]]&nbsp;
@@ -19,28 +19,28 @@
 ! rowspan = "1" | &nbsp;[[PP]]&nbsp;
 |-
 |  | 41
-| class="text-black" style="padding: 0.1em 0.3em;" | [[Agilità]]
-| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-psico-dark, var(--c-sconosciuto-dark)), var(--c-psico, var(--c-sconosciuto)); padding: 0.5ex;">[[Psico|Psico]]</div>
-| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-stato-dark, var(--c-sconosciuto-dark)), var(--c-stato, var(--c-sconosciuto)); padding: 0.5ex;">[[Categoria danno#Stato|Stato]]</div>
-| style="padding: 0.1em 0.3em;" | &mdash;
-| style="padding: 0.1em 0.3em;" | &mdash;%
-| style="padding: 0.1em 0.3em;" | 30
+| class="text-black" | [[Agilità]]
+| class="height-100" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-psico-dark, var(--c-sconosciuto-dark)), var(--c-psico, var(--c-sconosciuto)); padding: 0.5ex;">[[Psico|Psico]]</div>
+| class="height-100" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-stato-dark, var(--c-sconosciuto-dark)), var(--c-stato, var(--c-sconosciuto)); padding: 0.5ex;">[[Categoria danno#Stato|Stato]]</div>
+| &mdash;
+| &mdash;%
+| 30
 |-
 |  | 49
-| class="text-black" style="padding: 0.1em 0.3em;" | '''[[Baldeali]]'''
-| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-volante-dark, var(--c-sconosciuto-dark)), var(--c-volante, var(--c-sconosciuto)); padding: 0.5ex;">[[Volante|Volante]]</div>
-| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-fisico-dark, var(--c-sconosciuto-dark)), var(--c-fisico, var(--c-sconosciuto)); padding: 0.5ex;">[[Categoria danno#Fisico|Fisico]]</div>
-| style="padding: 0.1em 0.3em;" | 120
-| style="padding: 0.1em 0.3em;" | 100%
-| style="padding: 0.1em 0.3em;" | 15
+| class="text-black" | '''[[Baldeali]]'''
+| class="height-100" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-volante-dark, var(--c-sconosciuto-dark)), var(--c-volante, var(--c-sconosciuto)); padding: 0.5ex;">[[Volante|Volante]]</div>
+| class="height-100" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-fisico-dark, var(--c-sconosciuto-dark)), var(--c-fisico, var(--c-sconosciuto)); padding: 0.5ex;">[[Categoria danno#Fisico|Fisico]]</div>
+| 120
+| 100%
+| 15
 |-
 |  | 57
-| class="text-black" style="padding: 0.1em 0.3em;" | [[Azzardo]]
-| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-lotta-dark, var(--c-sconosciuto-dark)), var(--c-lotta, var(--c-sconosciuto)); padding: 0.5ex;">[[Lotta|Lotta]]</div>
-| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-speciale-dark, var(--c-sconosciuto-dark)), var(--c-speciale, var(--c-sconosciuto)); padding: 0.5ex;">[[Categoria danno#Speciale|Speciale]]</div>
-| style="padding: 0.1em 0.3em;" | &mdash;
-| style="padding: 0.1em 0.3em;" | 100%
-| style="padding: 0.1em 0.3em;" | 5
+| class="text-black" | [[Azzardo]]
+| class="height-100" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-lotta-dark, var(--c-sconosciuto-dark)), var(--c-lotta, var(--c-sconosciuto)); padding: 0.5ex;">[[Lotta|Lotta]]</div>
+| class="height-100" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-speciale-dark, var(--c-sconosciuto-dark)), var(--c-speciale, var(--c-sconosciuto)); padding: 0.5ex;">[[Categoria danno#Speciale|Speciale]]</div>
+| &mdash;
+| 100%
+| 5
 |}</div>
 <div class="text-left small-font" style="line-height: 1em; padding: 0 0.5ex 1ex;">
 *Il livello "Inizio" indica una mossa conosciuta da Staraptor ottenuto a livello 1 in nona generazione.
@@ -61,8 +61,8 @@
 <div>[[Staraptor/Mosse apprese in quarta generazione#Tramite MT/MN|IV]]&nbsp;•&nbsp;[[Staraptor/Mosse apprese in quinta generazione#Tramite MT/MN|V]]&nbsp;•&nbsp;[[Staraptor/Mosse apprese in sesta generazione#Tramite MT/MN|VI]]&nbsp;•&nbsp;[[Staraptor/Mosse apprese in settima generazione#Tramite MT|VII]]&nbsp;•&nbsp;[[Staraptor/Mosse apprese in ottava generazione#Tramite MT|VIII]]</div>
 </div>
 </div>
-<div style="overflow-x: auto; margin: 0 0.3ex;">
-{| class="white-rows max-width-xl-100 width-xl-100 no-border-spacing" style="margin-top: 0; background: transparent;"
+<div class="bg-white" style="overflow-x: auto; margin: 0 0.3ex;">
+{| class="std-table width-xl-100 bg-gradient" style="--gradient: var(--c-normale, var(--c-sconosciuto)), var(--c-volante, var(--c-sconosciuto)); margin-top: 0; border-radius: 0;"
 |- class="text-center"
 ! colspan = "1" | &nbsp;[[MT]]&nbsp;
 ! rowspan = "1" | &nbsp;[[Mossa]]&nbsp;
@@ -72,29 +72,29 @@
 ! rowspan = "1" | &nbsp;[[Precisione|Prec.]]&nbsp;
 ! rowspan = "1" | &nbsp;[[PP]]&nbsp;
 |-
-| class="black-text" style="padding: 0.1em 0.3em;" | <span class="hidden-xs">[[File:MT Volante VIII Sprite Zaino.png]]</span>[[MT164]] 
-| class="text-black" style="padding: 0.1em 0.3em;" | '''[[Baldeali]]'''
-| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-volante-dark, var(--c-sconosciuto-dark)), var(--c-volante, var(--c-sconosciuto)); padding: 0.5ex;">[[Volante|Volante]]</div>
-| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-fisico-dark, var(--c-sconosciuto-dark)), var(--c-fisico, var(--c-sconosciuto)); padding: 0.5ex;">[[Categoria danno#Fisico|Fisico]]</div>
-| style="padding: 0.1em 0.3em;" | 120
-| style="padding: 0.1em 0.3em;" | 100%
-| style="padding: 0.1em 0.3em;" | 15
+| class="black-text" | <span class="hidden-xs">[[File:MT Volante VIII Sprite Zaino.png]]</span>[[MT164]] 
+| class="text-black" | '''[[Baldeali]]'''
+| class="height-100" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-volante-dark, var(--c-sconosciuto-dark)), var(--c-volante, var(--c-sconosciuto)); padding: 0.5ex;">[[Volante|Volante]]</div>
+| class="height-100" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-fisico-dark, var(--c-sconosciuto-dark)), var(--c-fisico, var(--c-sconosciuto)); padding: 0.5ex;">[[Categoria danno#Fisico|Fisico]]</div>
+| 120
+| 100%
+| 15
 |-
-| class="black-text" style="padding: 0.1em 0.3em;" | <span class="hidden-xs">[[File:MT Lotta VIII Sprite Zaino.png]]</span>[[MT167]] 
-| class="text-black" style="padding: 0.1em 0.3em;" | [[Zuffa]]
-| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-lotta-dark, var(--c-sconosciuto-dark)), var(--c-lotta, var(--c-sconosciuto)); padding: 0.5ex;">[[Lotta|Lotta]]</div>
-| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-fisico-dark, var(--c-sconosciuto-dark)), var(--c-fisico, var(--c-sconosciuto)); padding: 0.5ex;">[[Categoria danno#Fisico|Fisico]]</div>
-| style="padding: 0.1em 0.3em;" | 120
-| style="padding: 0.1em 0.3em;" | 100%
-| style="padding: 0.1em 0.3em;" | 5
+| class="black-text" | <span class="hidden-xs">[[File:MT Lotta VIII Sprite Zaino.png]]</span>[[MT167]] 
+| class="text-black" | [[Zuffa]]
+| class="height-100" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-lotta-dark, var(--c-sconosciuto-dark)), var(--c-lotta, var(--c-sconosciuto)); padding: 0.5ex;">[[Lotta|Lotta]]</div>
+| class="height-100" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-fisico-dark, var(--c-sconosciuto-dark)), var(--c-fisico, var(--c-sconosciuto)); padding: 0.5ex;">[[Categoria danno#Fisico|Fisico]]</div>
+| 120
+| 100%
+| 5
 |-
-| class="black-text" style="padding: 0.1em 0.3em;" | <span class="hidden-xs">[[File:MT Normale VIII Sprite Zaino.png]]</span>[[MT171]] 
-| class="text-black" style="padding: 0.1em 0.3em;" | '''[[Terascoppio]]'''
-| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-normale-dark, var(--c-sconosciuto-dark)), var(--c-normale, var(--c-sconosciuto)); padding: 0.5ex;">[[Normale|Normale]]</div>
-| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-speciale-dark, var(--c-sconosciuto-dark)), var(--c-speciale, var(--c-sconosciuto)); padding: 0.5ex;">[[Categoria danno#Speciale|Speciale]]</div>
-| style="padding: 0.1em 0.3em;" | 80
-| style="padding: 0.1em 0.3em;" | 100%
-| style="padding: 0.1em 0.3em;" | 10
+| class="black-text" | <span class="hidden-xs">[[File:MT Normale VIII Sprite Zaino.png]]</span>[[MT171]] 
+| class="text-black" | '''[[Terascoppio]]'''
+| class="height-100" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-normale-dark, var(--c-sconosciuto-dark)), var(--c-normale, var(--c-sconosciuto)); padding: 0.5ex;">[[Normale|Normale]]</div>
+| class="height-100" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-speciale-dark, var(--c-sconosciuto-dark)), var(--c-speciale, var(--c-sconosciuto)); padding: 0.5ex;">[[Categoria danno#Speciale|Speciale]]</div>
+| 80
+| 100%
+| 10
 |}</div>
 <div class="text-left small-font" style="line-height: 1em; padding: 0 0.5ex 1ex;">
 
@@ -114,8 +114,8 @@
 <div>[[Staraptor/Mosse apprese in quarta generazione#Tramite accoppiamento|IV]]&nbsp;•&nbsp;[[Staraptor/Mosse apprese in quinta generazione#Tramite accoppiamento|V]]&nbsp;•&nbsp;[[Staraptor/Mosse apprese in sesta generazione#Tramite accoppiamento|VI]]&nbsp;•&nbsp;[[Staraptor/Mosse apprese in settima generazione#Tramite accoppiamento|VII]]&nbsp;•&nbsp;[[Staraptor/Mosse apprese in ottava generazione#Tramite accoppiamento|VIII]]</div>
 </div>
 </div>
-<div style="overflow-x: auto; margin: 0 0.3ex;">
-{| class="white-rows max-width-xl-100 width-xl-100 no-border-spacing" style="margin-top: 0; background: transparent;"
+<div class="bg-white" style="overflow-x: auto; margin: 0 0.3ex;">
+{| class="std-table width-xl-100 bg-gradient" style="--gradient: var(--c-normale, var(--c-sconosciuto)), var(--c-volante, var(--c-sconosciuto)); margin-top: 0; border-radius: 0;"
 |- class="text-center"
 
 ! rowspan = "1" | &nbsp;[[Mossa]]&nbsp;
@@ -125,26 +125,26 @@
 ! rowspan = "1" | &nbsp;[[Precisione|Prec.]]&nbsp;
 ! rowspan = "1" | &nbsp;[[PP]]&nbsp;
 |-
-| class="text-black" style="padding: 0.1em 0.3em;" | '''[[Baraonda]]'''
-| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-normale-dark, var(--c-sconosciuto-dark)), var(--c-normale, var(--c-sconosciuto)); padding: 0.5ex;">[[Normale|Normale]]</div>
-| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-speciale-dark, var(--c-sconosciuto-dark)), var(--c-speciale, var(--c-sconosciuto)); padding: 0.5ex;">[[Categoria danno#Speciale|Speciale]]</div>
-| style="padding: 0.1em 0.3em;" | 90
-| style="padding: 0.1em 0.3em;" | 100%
-| style="padding: 0.1em 0.3em;" | 10
+| class="text-black" | '''[[Baraonda]]'''
+| class="height-100" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-normale-dark, var(--c-sconosciuto-dark)), var(--c-normale, var(--c-sconosciuto)); padding: 0.5ex;">[[Normale|Normale]]</div>
+| class="height-100" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-speciale-dark, var(--c-sconosciuto-dark)), var(--c-speciale, var(--c-sconosciuto)); padding: 0.5ex;">[[Categoria danno#Speciale|Speciale]]</div>
+| 90
+| 100%
+| 10
 |-
-| class="text-black" style="padding: 0.1em 0.3em;" | [[Danzadipiume]]
-| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-volante-dark, var(--c-sconosciuto-dark)), var(--c-volante, var(--c-sconosciuto)); padding: 0.5ex;">[[Volante|Volante]]</div>
-| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-stato-dark, var(--c-sconosciuto-dark)), var(--c-stato, var(--c-sconosciuto)); padding: 0.5ex;">[[Categoria danno#Stato|Stato]]</div>
-| style="padding: 0.1em 0.3em;" | &mdash;
-| style="padding: 0.1em 0.3em;" | 100%
-| style="padding: 0.1em 0.3em;" | 15
+| class="text-black" | [[Danzadipiume]]
+| class="height-100" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-volante-dark, var(--c-sconosciuto-dark)), var(--c-volante, var(--c-sconosciuto)); padding: 0.5ex;">[[Volante|Volante]]</div>
+| class="height-100" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-stato-dark, var(--c-sconosciuto-dark)), var(--c-stato, var(--c-sconosciuto)); padding: 0.5ex;">[[Categoria danno#Stato|Stato]]</div>
+| &mdash;
+| 100%
+| 15
 |-
-| class="text-black" style="padding: 0.1em 0.3em;" | '''[[Furia]]'''
-| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-normale-dark, var(--c-sconosciuto-dark)), var(--c-normale, var(--c-sconosciuto)); padding: 0.5ex;">[[Normale|Normale]]</div>
-| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-fisico-dark, var(--c-sconosciuto-dark)), var(--c-fisico, var(--c-sconosciuto)); padding: 0.5ex;">[[Categoria danno#Fisico|Fisico]]</div>
-| style="padding: 0.1em 0.3em;" | 15
-| style="padding: 0.1em 0.3em;" | 85%
-| style="padding: 0.1em 0.3em;" | 20
+| class="text-black" | '''[[Furia]]'''
+| class="height-100" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-normale-dark, var(--c-sconosciuto-dark)), var(--c-normale, var(--c-sconosciuto)); padding: 0.5ex;">[[Normale|Normale]]</div>
+| class="height-100" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-fisico-dark, var(--c-sconosciuto-dark)), var(--c-fisico, var(--c-sconosciuto)); padding: 0.5ex;">[[Categoria danno#Fisico|Fisico]]</div>
+| 15
+| 85%
+| 20
 |}</div>
 <div class="text-left small-font" style="line-height: 1em; padding: 0 0.5ex 1ex;">
 *Maggiori informazioni su come il Pokémon può imparare queste mosse nella pagina delle [[Mossa Uovo#Pokémon Scarlatto e Violetto|mosse Uovo]].
@@ -164,8 +164,8 @@
 <div>[[Staraptor/Mosse apprese in quarta generazione#Dall'Insegnamosse|IV]]&nbsp;•&nbsp;[[Staraptor/Mosse apprese in quinta generazione#Dall'Insegnamosse|V]]&nbsp;•&nbsp;[[Staraptor/Mosse apprese in sesta generazione#Dall'Insegnamosse|VI]]&nbsp;•&nbsp;[[Staraptor/Mosse apprese in settima generazione#Dall'Insegnamosse|VII]]&nbsp;•&nbsp;[[Staraptor/Mosse apprese in ottava generazione#Dall'Insegnamosse|VIII]]</div>
 </div>
 </div>
-<div style="overflow-x: auto; margin: 0 0.3ex;">
-{| class="white-rows max-width-xl-100 width-xl-100 no-border-spacing" style="margin-top: 0; background: transparent;"
+<div class="bg-white" style="overflow-x: auto; margin: 0 0.3ex;">
+{| class="std-table width-xl-100 bg-gradient" style="--gradient: var(--c-normale, var(--c-sconosciuto)), var(--c-volante, var(--c-sconosciuto)); margin-top: 0; border-radius: 0;"
 |- class="text-center"
 ! colspan = "1" | &nbsp;[[Videogiochi Pokémon|Gioco]]&nbsp;
 ! rowspan = "1" | &nbsp;[[Mossa]]&nbsp;
@@ -175,13 +175,13 @@
 ! rowspan = "1" | &nbsp;[[Precisione|Prec.]]&nbsp;
 ! rowspan = "1" | &nbsp;[[PP]]&nbsp;
 |-
-| style="padding: 0.8ex 0.5ex;" |<div class="text-center roundy-5 bg-gradient text-auto" style="--gradient: var(--c-scarlatto-dark, var(--c-sconosciuto-dark)), var(--c-violetto-dark, var(--c-sconosciuto-dark)); padding: 0 0.5ex; margin-bottom: 0.2ex;">[[Pokémon Scarlatto e Violetto|<span style="padding: 0.3em 0;">'''S'''</span><span style="padding: 0.3em 0;">'''V'''</span>]]</div> 
-| class="text-black" style="padding: 0.1em 0.3em;" | '''[[Baldeali]]'''
-| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-volante-dark, var(--c-sconosciuto-dark)), var(--c-volante, var(--c-sconosciuto)); padding: 0.5ex;">[[Volante|Volante]]</div>
-| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-fisico-dark, var(--c-sconosciuto-dark)), var(--c-fisico, var(--c-sconosciuto)); padding: 0.5ex;">[[Categoria danno#Fisico|Fisico]]</div>
-| style="padding: 0.1em 0.3em;" | 120
-| style="padding: 0.1em 0.3em;" | 100%
-| style="padding: 0.1em 0.3em;" | 15
+|<div class="text-center roundy-5 bg-gradient text-auto" style="--gradient: var(--c-scarlatto-dark, var(--c-sconosciuto-dark)), var(--c-violetto-dark, var(--c-sconosciuto-dark)); padding: 0 0.5ex;">[[Pokémon Scarlatto e Violetto|<span style="padding: 0.3em 0;">'''S'''</span><span style="padding: 0.3em 0;">'''V'''</span>]]</div> 
+| class="text-black" | '''[[Baldeali]]'''
+| class="height-100" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-volante-dark, var(--c-sconosciuto-dark)), var(--c-volante, var(--c-sconosciuto)); padding: 0.5ex;">[[Volante|Volante]]</div>
+| class="height-100" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-fisico-dark, var(--c-sconosciuto-dark)), var(--c-fisico, var(--c-sconosciuto)); padding: 0.5ex;">[[Categoria danno#Fisico|Fisico]]</div>
+| 120
+| 100%
+| 15
 |}</div>
 <div class="text-left small-font" style="line-height: 1em; padding: 0 0.5ex 1ex;">
 *Un'abbreviazione bianca in una casella colorata indica che Staraptor può imparare la mossa dall'Insegnamosse in quel gioco.
@@ -201,8 +201,8 @@
 <div>[[Staraptor/Mosse apprese in quarta generazione#Tramite evoluzioni precedenti|IV]]&nbsp;•&nbsp;[[Staraptor/Mosse apprese in quinta generazione#Tramite evoluzioni precedenti|V]]&nbsp;•&nbsp;[[Staraptor/Mosse apprese in sesta generazione#Tramite evoluzioni precedenti|VI]]&nbsp;•&nbsp;[[Staraptor/Mosse apprese in settima generazione#Tramite evoluzioni precedenti|VII]]&nbsp;•&nbsp;[[Staraptor/Mosse apprese in ottava generazione#Tramite evoluzioni precedenti|VIII]]</div>
 </div>
 </div>
-<div style="overflow-x: auto; margin: 0 0.3ex;">
-{| class="white-rows max-width-xl-100 width-xl-100 no-border-spacing" style="margin-top: 0; background: transparent;"
+<div class="bg-white" style="overflow-x: auto; margin: 0 0.3ex;">
+{| class="std-table width-xl-100 bg-gradient" style="--gradient: var(--c-normale, var(--c-sconosciuto)), var(--c-volante, var(--c-sconosciuto)); margin-top: 0; border-radius: 0;"
 |- class="text-center"
 ! colspan = "1" | &nbsp;[[Evoluzione|Stadio]]&nbsp;
 ! rowspan = "1" | &nbsp;[[Mossa]]&nbsp;
@@ -212,13 +212,13 @@
 ! rowspan = "1" | &nbsp;[[Precisione|Prec.]]&nbsp;
 ! rowspan = "1" | &nbsp;[[PP]]&nbsp;
 |-
-| style="padding: 0.1em 0.3em;" | [[File:Minim396.png|Starly|40px|link=Starly]] 
-| class="text-black" style="padding: 0.1em 0.3em;" | '''[[Beccata]]'''
-| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-volante-dark, var(--c-sconosciuto-dark)), var(--c-volante, var(--c-sconosciuto)); padding: 0.5ex;">[[Volante|Volante]]</div>
-| class="height-100" style="padding: 0.8ex 0.3ex;" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-fisico-dark, var(--c-sconosciuto-dark)), var(--c-fisico, var(--c-sconosciuto)); padding: 0.5ex;">[[Categoria danno#Fisico|Fisico]]</div>
-| style="padding: 0.1em 0.3em;" | 35
-| style="padding: 0.1em 0.3em;" | 100%
-| style="padding: 0.1em 0.3em;" | 35
+| [[File:Minim396.png|Starly|40px|link=Starly]] 
+| class="text-black" | '''[[Beccata]]'''
+| class="height-100" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-volante-dark, var(--c-sconosciuto-dark)), var(--c-volante, var(--c-sconosciuto)); padding: 0.5ex;">[[Volante|Volante]]</div>
+| class="height-100" | <div class="roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-fisico-dark, var(--c-sconosciuto-dark)), var(--c-fisico, var(--c-sconosciuto)); padding: 0.5ex;">[[Categoria danno#Fisico|Fisico]]</div>
+| 35
+| 100%
+| 35
 |}</div>
 <div class="text-left small-font" style="line-height: 1em; padding: 0 0.5ex 1ex;">
 

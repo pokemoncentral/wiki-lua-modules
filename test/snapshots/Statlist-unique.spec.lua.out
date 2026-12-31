@@ -1,640 +1,640 @@
 
 ~~~~~~~~~~~~~~ Latest gen ~~~~~~~~~~~~~~
 
-{| class="bg-gradient sortable roundy-corners pull-center text-center white-rows" style="border-spacing: 0; padding: 0.3ex; --gradient: var(--c-pcwiki-light, var(--c-sconosciuto-light)), var(--c-pcwiki, var(--c-sconosciuto));"
+{| class="std-table bg-gradient sortable pull-center" style="--gradient: var(--c-pcwiki-light, var(--c-sconosciuto-light)), var(--c-pcwiki, var(--c-sconosciuto));"
 |-
-! class="hidden-xs text-auto" style="padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 0.8ex;" | [[Pokédex Nazionale|#]]
-! style="padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 0.8ex;" | &nbsp;
-! style="padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 0.8ex;" | Pokémon
-! style="padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 0.8ex;" | Totale
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0016
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0016.png|Pidgey|40px|link=Pidgey]]
-| style="padding: 0.3ex 0.6ex" | [[Pidgey|<span class="text-black">Pidgey</span>]]
-| style="padding: 0.3ex 0.6ex" | '''251'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0017
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0017.png|Pidgeotto|40px|link=Pidgeotto]]
-| style="padding: 0.3ex 0.6ex" | [[Pidgeotto|<span class="text-black">Pidgeotto</span>]]
-| style="padding: 0.3ex 0.6ex" | '''349'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0018
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0018M.png|Pidgeot|40px|link=Pidgeot]]
-| style="padding: 0.3ex 0.6ex" | [[Pidgeot|<span class="text-black">Pidgeot</span>]]<div class="small-text black-text">[[Megaevoluzione#Pidgeot|MegaPidgeot]]</div>
-| style="padding: 0.3ex 0.6ex" | '''579'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0022
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0022.png|Fearow|40px|link=Fearow]]
-| style="padding: 0.3ex 0.6ex" | [[Fearow|<span class="text-black">Fearow</span>]]
-| style="padding: 0.3ex 0.6ex" | '''442'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0032
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0032.png|Nidoran♂|40px|link=Nidoran♂]]
-| style="padding: 0.3ex 0.6ex" | [[Nidoran♂|<span class="text-black">Nidoran♂</span>]]
-| style="padding: 0.3ex 0.6ex" | '''273'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0130
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0130M.png|Gyarados|40px|link=Gyarados]]
-| style="padding: 0.3ex 0.6ex" | [[Gyarados|<span class="text-black">Gyarados</span>]]<div class="small-text black-text">[[Megaevoluzione#Gyarados|MegaGyarados]]</div>
-| style="padding: 0.3ex 0.6ex" | '''640'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0161
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0161.png|Sentret|40px|link=Sentret]]
-| style="padding: 0.3ex 0.6ex" | [[Sentret|<span class="text-black">Sentret</span>]]
-| style="padding: 0.3ex 0.6ex" | '''215'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0173
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0173.png|Cleffa|40px|link=Cleffa]]
-| style="padding: 0.3ex 0.6ex" | [[Cleffa|<span class="text-black">Cleffa</span>]]
-| style="padding: 0.3ex 0.6ex" | '''218'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0201
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0201.png|Unown|40px|link=Unown]]
-| style="padding: 0.3ex 0.6ex" | [[Unown|<span class="text-black">Unown</span>]]
-| style="padding: 0.3ex 0.6ex" | '''336'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0260
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0260M.png|Swampert|40px|link=Swampert]]
-| style="padding: 0.3ex 0.6ex" | [[Swampert|<span class="text-black">Swampert</span>]]<div class="small-text black-text">[[Megaevoluzione#Swampert|MegaSwampert]]</div>
-| style="padding: 0.3ex 0.6ex" | '''635'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0280
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0280.png|Ralts|40px|link=Ralts]]
-| style="padding: 0.3ex 0.6ex" | [[Ralts|<span class="text-black">Ralts</span>]]
-| style="padding: 0.3ex 0.6ex" | '''198'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0290
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0290.png|Nincada|40px|link=Nincada]]
-| style="padding: 0.3ex 0.6ex" | [[Nincada|<span class="text-black">Nincada</span>]]
-| style="padding: 0.3ex 0.6ex" | '''266'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0291
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0291.png|Ninjask|40px|link=Ninjask]]
-| style="padding: 0.3ex 0.6ex" | [[Ninjask|<span class="text-black">Ninjask</span>]]
-| style="padding: 0.3ex 0.6ex" | '''456'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0292
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0292.png|Shedinja|40px|link=Shedinja]]
-| style="padding: 0.3ex 0.6ex" | [[Shedinja|<span class="text-black">Shedinja</span>]]
-| style="padding: 0.3ex 0.6ex" | '''236'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0298
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0298.png|Azurill|40px|link=Azurill]]
-| style="padding: 0.3ex 0.6ex" | [[Azurill|<span class="text-black">Azurill</span>]]
-| style="padding: 0.3ex 0.6ex" | '''190'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0299
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0299.png|Nosepass|40px|link=Nosepass]]
-| style="padding: 0.3ex 0.6ex" | [[Nosepass|<span class="text-black">Nosepass</span>]]
-| style="padding: 0.3ex 0.6ex" | '''375'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0316
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0316.png|Gulpin|40px|link=Gulpin]]
-| style="padding: 0.3ex 0.6ex" | [[Gulpin|<span class="text-black">Gulpin</span>]]
-| style="padding: 0.3ex 0.6ex" | '''302'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0317
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0317.png|Swalot|40px|link=Swalot]]
-| style="padding: 0.3ex 0.6ex" | [[Swalot|<span class="text-black">Swalot</span>]]
-| style="padding: 0.3ex 0.6ex" | '''467'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0401
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0401.png|Kricketot|40px|link=Kricketot]]
-| style="padding: 0.3ex 0.6ex" | [[Kricketot|<span class="text-black">Kricketot</span>]]
-| style="padding: 0.3ex 0.6ex" | '''194'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0403
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0403.png|Shinx|40px|link=Shinx]]
-| style="padding: 0.3ex 0.6ex" | [[Shinx|<span class="text-black">Shinx</span>]]
-| style="padding: 0.3ex 0.6ex" | '''263'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0404
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0404.png|Luxio|40px|link=Luxio]]
-| style="padding: 0.3ex 0.6ex" | [[Luxio|<span class="text-black">Luxio</span>]]
-| style="padding: 0.3ex 0.6ex" | '''363'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0405
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0405.png|Luxray|40px|link=Luxray]]
-| style="padding: 0.3ex 0.6ex" | [[Luxray|<span class="text-black">Luxray</span>]]
-| style="padding: 0.3ex 0.6ex" | '''523'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0412
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0412.png|Burmy|40px|link=Burmy]]
-| style="padding: 0.3ex 0.6ex" | [[Burmy|<span class="text-black">Burmy</span>]]
-| style="padding: 0.3ex 0.6ex" | '''224'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0415
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0415.png|Combee|40px|link=Combee]]
-| style="padding: 0.3ex 0.6ex" | [[Combee|<span class="text-black">Combee</span>]]
-| style="padding: 0.3ex 0.6ex" | '''244'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0500
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0500M.png|Emboar|40px|link=Emboar]]
-| style="padding: 0.3ex 0.6ex" | [[Emboar|<span class="text-black">Emboar</span>]]<div class="small-text black-text">[[Megaevoluzione#Emboar|MegaEmboar]]</div>
-| style="padding: 0.3ex 0.6ex" | '''628'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0509
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0509.png|Purrloin|40px|link=Purrloin]]
-| style="padding: 0.3ex 0.6ex" | [[Purrloin|<span class="text-black">Purrloin</span>]]
-| style="padding: 0.3ex 0.6ex" | '''281'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0510
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0510.png|Liepard|40px|link=Liepard]]
-| style="padding: 0.3ex 0.6ex" | [[Liepard|<span class="text-black">Liepard</span>]]
-| style="padding: 0.3ex 0.6ex" | '''446'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0519
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0519.png|Pidove|40px|link=Pidove]]
-| style="padding: 0.3ex 0.6ex" | [[Pidove|<span class="text-black">Pidove</span>]]
-| style="padding: 0.3ex 0.6ex" | '''264'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0520
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0520.png|Tranquill|40px|link=Tranquill]]
-| style="padding: 0.3ex 0.6ex" | [[Tranquill|<span class="text-black">Tranquill</span>]]
-| style="padding: 0.3ex 0.6ex" | '''358'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0523
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0523.png|Zebstrika|40px|link=Zebstrika]]
-| style="padding: 0.3ex 0.6ex" | [[Zebstrika|<span class="text-black">Zebstrika</span>]]
-| style="padding: 0.3ex 0.6ex" | '''497'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0530
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0530M.png|Excadrill|40px|link=Excadrill]]
-| style="padding: 0.3ex 0.6ex" | [[Excadrill|<span class="text-black">Excadrill</span>]]<div class="small-text black-text">[[Megaevoluzione#Excadrill|MegaExcadrill]]</div>
-| style="padding: 0.3ex 0.6ex" | '''608'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0531
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0531.png|Audino|40px|link=Audino]]
-| style="padding: 0.3ex 0.6ex" | [[Audino|<span class="text-black">Audino</span>]]
-| style="padding: 0.3ex 0.6ex" | '''445'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0537
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0537.png|Seismitoad|40px|link=Seismitoad]]
-| style="padding: 0.3ex 0.6ex" | [[Seismitoad|<span class="text-black">Seismitoad</span>]]
-| style="padding: 0.3ex 0.6ex" | '''509'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0552
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0552.png|Krokorok|40px|link=Krokorok]]
-| style="padding: 0.3ex 0.6ex" | [[Krokorok|<span class="text-black">Krokorok</span>]]
-| style="padding: 0.3ex 0.6ex" | '''351'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0556
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0556.png|Maractus|40px|link=Maractus]]
-| style="padding: 0.3ex 0.6ex" | [[Maractus|<span class="text-black">Maractus</span>]]
-| style="padding: 0.3ex 0.6ex" | '''461'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0560
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0560M.png|Scrafty|40px|link=Scrafty]]
-| style="padding: 0.3ex 0.6ex" | [[Scrafty|<span class="text-black">Scrafty</span>]]<div class="small-text black-text">[[Megaevoluzione#Scrafty|MegaScrafty]]</div>
-| style="padding: 0.3ex 0.6ex" | '''588'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0566
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0566.png|Archen|40px|link=Archen]]
-| style="padding: 0.3ex 0.6ex" | [[Archen|<span class="text-black">Archen</span>]]
-| style="padding: 0.3ex 0.6ex" | '''401'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0567
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0567.png|Archeops|40px|link=Archeops]]
-| style="padding: 0.3ex 0.6ex" | [[Archeops|<span class="text-black">Archeops</span>]]
-| style="padding: 0.3ex 0.6ex" | '''567'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0581
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0581.png|Swanna|40px|link=Swanna]]
-| style="padding: 0.3ex 0.6ex" | [[Swanna|<span class="text-black">Swanna</span>]]
-| style="padding: 0.3ex 0.6ex" | '''473'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0587
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0587.png|Emolga|40px|link=Emolga]]
-| style="padding: 0.3ex 0.6ex" | [[Emolga|<span class="text-black">Emolga</span>]]
-| style="padding: 0.3ex 0.6ex" | '''428'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0595
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0595.png|Joltik|40px|link=Joltik]]
-| style="padding: 0.3ex 0.6ex" | [[Joltik|<span class="text-black">Joltik</span>]]
-| style="padding: 0.3ex 0.6ex" | '''319'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0650
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0650.png|Chespin|40px|link=Chespin]]
-| style="padding: 0.3ex 0.6ex" | [[Chespin|<span class="text-black">Chespin</span>]]
-| style="padding: 0.3ex 0.6ex" | '''313'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0653
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0653.png|Fennekin|40px|link=Fennekin]]
-| style="padding: 0.3ex 0.6ex" | [[Fennekin|<span class="text-black">Fennekin</span>]]
-| style="padding: 0.3ex 0.6ex" | '''307'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0654
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0654.png|Braixen|40px|link=Braixen]]
-| style="padding: 0.3ex 0.6ex" | [[Braixen|<span class="text-black">Braixen</span>]]
-| style="padding: 0.3ex 0.6ex" | '''409'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0662
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0662.png|Fletchinder|40px|link=Fletchinder]]
-| style="padding: 0.3ex 0.6ex" | [[Fletchinder|<span class="text-black">Fletchinder</span>]]
-| style="padding: 0.3ex 0.6ex" | '''382'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0663
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0663.png|Talonflame|40px|link=Talonflame]]
-| style="padding: 0.3ex 0.6ex" | [[Talonflame|<span class="text-black">Talonflame</span>]]
-| style="padding: 0.3ex 0.6ex" | '''499'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0665
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0665.png|Spewpa|40px|link=Spewpa]]
-| style="padding: 0.3ex 0.6ex" | [[Spewpa|<span class="text-black">Spewpa</span>]]
-| style="padding: 0.3ex 0.6ex" | '''213'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0667
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0667.png|Litleo|40px|link=Litleo]]
-| style="padding: 0.3ex 0.6ex" | [[Litleo|<span class="text-black">Litleo</span>]]
-| style="padding: 0.3ex 0.6ex" | '''369'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0668
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0668M.png|Pyroar|40px|link=Pyroar]]
-| style="padding: 0.3ex 0.6ex" | [[Pyroar|<span class="text-black">Pyroar</span>]]<div class="small-text black-text">[[Megaevoluzione#Pyroar|MegaPyroar]]</div>
-| style="padding: 0.3ex 0.6ex" | '''607'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0670
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0670.png|Floette|40px|link=Floette]]
-| style="padding: 0.3ex 0.6ex" | [[Floette|<span class="text-black">Floette</span>]]
-| style="padding: 0.3ex 0.6ex" | '''371'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0670
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0670E.png|Floette|40px|link=Floette]]
-| style="padding: 0.3ex 0.6ex" | [[Floette|<span class="text-black">Floette</span>]]<div class="small-text black-text">[[Floette/Forme|Fiore Eterno]]</div>
-| style="padding: 0.3ex 0.6ex" | '''551'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0670
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0670M.png|Floette|40px|link=Floette]]
-| style="padding: 0.3ex 0.6ex" | [[Floette|<span class="text-black">Floette</span>]]<div class="small-text black-text">[[Megaevoluzione#Flabébé, Floette e Florges|MegaFloette]]</div>
-| style="padding: 0.3ex 0.6ex" | '''651'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0671
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0671.png|Florges|40px|link=Florges]]
-| style="padding: 0.3ex 0.6ex" | [[Florges|<span class="text-black">Florges</span>]]
-| style="padding: 0.3ex 0.6ex" | '''552'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0673
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0673.png|Gogoat|40px|link=Gogoat]]
-| style="padding: 0.3ex 0.6ex" | [[Gogoat|<span class="text-black">Gogoat</span>]]
-| style="padding: 0.3ex 0.6ex" | '''531'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0678
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0678M.png|Meowstic|40px|link=Meowstic]]
-| style="padding: 0.3ex 0.6ex" | [[Meowstic|<span class="text-black">Meowstic</span>]]<div class="small-text black-text">[[Megaevoluzione#Meowstic|MegaMeowstic]]</div>
-| style="padding: 0.3ex 0.6ex" | '''566'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0683
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0683.png|Aromatisse|40px|link=Aromatisse]]
-| style="padding: 0.3ex 0.6ex" | [[Aromatisse|<span class="text-black">Aromatisse</span>]]
-| style="padding: 0.3ex 0.6ex" | '''462'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0687
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0687M.png|Malamar|40px|link=Malamar]]
-| style="padding: 0.3ex 0.6ex" | [[Malamar|<span class="text-black">Malamar</span>]]<div class="small-text black-text">[[Megaevoluzione#Malamar|MegaMalamar]]</div>
-| style="padding: 0.3ex 0.6ex" | '''582'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0688
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0688.png|Binacle|40px|link=Binacle]]
-| style="padding: 0.3ex 0.6ex" | [[Binacle|<span class="text-black">Binacle</span>]]
-| style="padding: 0.3ex 0.6ex" | '''306'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0694
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0694.png|Helioptile|40px|link=Helioptile]]
-| style="padding: 0.3ex 0.6ex" | [[Helioptile|<span class="text-black">Helioptile</span>]]
-| style="padding: 0.3ex 0.6ex" | '''289'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0702
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0702.png|Dedenne|40px|link=Dedenne]]
-| style="padding: 0.3ex 0.6ex" | [[Dedenne|<span class="text-black">Dedenne</span>]]
-| style="padding: 0.3ex 0.6ex" | '''431'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0718
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0718P.png|Zygarde|40px|link=Zygarde]]
-| style="padding: 0.3ex 0.6ex" | [[Zygarde|<span class="text-black">Zygarde</span>]]<div class="small-text black-text">[[Zygarde/Forme|Forma Perfetta]]</div>
-| style="padding: 0.3ex 0.6ex" | '''708'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0718
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0718M.png|Zygarde|40px|link=Zygarde]]
-| style="padding: 0.3ex 0.6ex" | [[Zygarde|<span class="text-black">Zygarde</span>]]<div class="small-text black-text">[[Megaevoluzione#Zygarde|MegaZygarde]]</div>
-| style="padding: 0.3ex 0.6ex" | '''778'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0739
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0739.png|Crabrawler|40px|link=Crabrawler]]
-| style="padding: 0.3ex 0.6ex" | [[Crabrawler|<span class="text-black">Crabrawler</span>]]
-| style="padding: 0.3ex 0.6ex" | '''338'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0740
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0740M.png|Crabominable|40px|link=Crabominable]]
-| style="padding: 0.3ex 0.6ex" | [[Crabominable|<span class="text-black">Crabominable</span>]]<div class="small-text black-text">[[Megaevoluzione#Crabominable|MegaCrabominable]]</div>
-| style="padding: 0.3ex 0.6ex" | '''578'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0746
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0746.png|Wishiwashi|40px|link=Wishiwashi]]
-| style="padding: 0.3ex 0.6ex" | [[Wishiwashi|<span class="text-black">Wishiwashi</span>]]<div class="small-text black-text">[[Wishiwashi/Forme|Forma Individuale]]</div>
-| style="padding: 0.3ex 0.6ex" | '''175'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0767
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0767.png|Wimpod|40px|link=Wimpod]]
-| style="padding: 0.3ex 0.6ex" | [[Wimpod|<span class="text-black">Wimpod</span>]]
-| style="padding: 0.3ex 0.6ex" | '''230'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0781
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0781.png|Dhelmise|40px|link=Dhelmise]]
-| style="padding: 0.3ex 0.6ex" | [[Dhelmise|<span class="text-black">Dhelmise</span>]]
-| style="padding: 0.3ex 0.6ex" | '''517'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0800
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0800U.png|Necrozma|40px|link=Necrozma]]
-| style="padding: 0.3ex 0.6ex" | [[Necrozma|<span class="text-black">Necrozma</span>]]<div class="small-text black-text">[[Necrozma/Forme|UltraNecrozma]]</div>
-| style="padding: 0.3ex 0.6ex" | '''754'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0833
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0833.png|Chewtle|40px|link=Chewtle]]
-| style="padding: 0.3ex 0.6ex" | [[Chewtle|<span class="text-black">Chewtle</span>]]
-| style="padding: 0.3ex 0.6ex" | '''284'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0848
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0848.png|Toxel|40px|link=Toxel]]
-| style="padding: 0.3ex 0.6ex" | [[Toxel|<span class="text-black">Toxel</span>]]
-| style="padding: 0.3ex 0.6ex" | '''242'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0872
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0872.png|Snom|40px|link=Snom]]
-| style="padding: 0.3ex 0.6ex" | [[Snom|<span class="text-black">Snom</span>]]
-| style="padding: 0.3ex 0.6ex" | '''185'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0890
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0890.png|Eternatus|40px|link=Eternatus]]
-| style="padding: 0.3ex 0.6ex" | [[Eternatus|<span class="text-black">Eternatus</span>]]
-| style="padding: 0.3ex 0.6ex" | '''690'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0890
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0890D.png|Eternatus|40px|link=Eternatus]]
-| style="padding: 0.3ex 0.6ex" | [[Eternatus|<span class="text-black">Eternatus</span>]]<div class="small-text black-text">[[Eternatus/Forme|Dynamax Infinito]]</div>
-| style="padding: 0.3ex 0.6ex" | '''1125'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0915
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0915.png|Lechonk|40px|link=Lechonk]]
-| style="padding: 0.3ex 0.6ex" | [[Lechonk|<span class="text-black">Lechonk</span>]]
-| style="padding: 0.3ex 0.6ex" | '''254'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0918
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0918.png|Spidops|40px|link=Spidops]]
-| style="padding: 0.3ex 0.6ex" | [[Spidops|<span class="text-black">Spidops</span>]]
-| style="padding: 0.3ex 0.6ex" | '''404'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0926
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0926.png|Fidough|40px|link=Fidough]]
-| style="padding: 0.3ex 0.6ex" | [[Fidough|<span class="text-black">Fidough</span>]]
-| style="padding: 0.3ex 0.6ex" | '''312'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0927
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0927.png|Dachsbun|40px|link=Dachsbun]]
-| style="padding: 0.3ex 0.6ex" | [[Dachsbun|<span class="text-black">Dachsbun</span>]]
-| style="padding: 0.3ex 0.6ex" | '''477'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0929
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0929.png|Dolliv|40px|link=Dolliv]]
-| style="padding: 0.3ex 0.6ex" | [[Dolliv|<span class="text-black">Dolliv</span>]]
-| style="padding: 0.3ex 0.6ex" | '''354'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0938
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0938.png|Tadbulb|40px|link=Tadbulb]]
-| style="padding: 0.3ex 0.6ex" | [[Tadbulb|<span class="text-black">Tadbulb</span>]]
-| style="padding: 0.3ex 0.6ex" | '''272'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0952
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0952M.png|Scovillain|40px|link=Scovillain]]
-| style="padding: 0.3ex 0.6ex" | [[Scovillain|<span class="text-black">Scovillain</span>]]<div class="small-text black-text">[[Megaevoluzione#Scovillain|MegaScovillain]]</div>
-| style="padding: 0.3ex 0.6ex" | '''586'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0957
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0957.png|Tinkatink|40px|link=Tinkatink]]
-| style="padding: 0.3ex 0.6ex" | [[Tinkatink|<span class="text-black">Tinkatink</span>]]
-| style="padding: 0.3ex 0.6ex" | '''297'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0959
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0959.png|Tinkaton|40px|link=Tinkaton]]
-| style="padding: 0.3ex 0.6ex" | [[Tinkaton|<span class="text-black">Tinkaton</span>]]
-| style="padding: 0.3ex 0.6ex" | '''506'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0964
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0964.png|Palafin|40px|link=Palafin]]
-| style="padding: 0.3ex 0.6ex" | [[Palafin|<span class="text-black">Palafin</span>]]<div class="small-text black-text">[[Palafin/Forme|Forma Ingenua]]</div>
-| style="padding: 0.3ex 0.6ex" | '''457'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0964
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0964P.png|Palafin|40px|link=Palafin]]
-| style="padding: 0.3ex 0.6ex" | [[Palafin|<span class="text-black">Palafin</span>]]<div class="small-text black-text">[[Palafin/Forme|Forma Possente]]</div>
-| style="padding: 0.3ex 0.6ex" | '''650'''
-|- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0967
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0967.png|Cyclizar|40px|link=Cyclizar]]
-| style="padding: 0.3ex 0.6ex" | [[Cyclizar|<span class="text-black">Cyclizar</span>]]
-| style="padding: 0.3ex 0.6ex" | '''501'''
+! class="hidden-xs text-auto" | [[Pokédex Nazionale|#]]
+! &nbsp;
+! Pokémon
+! Totale
+|- style="height: 100%;"
+| class="hidden-xs" | 0016
+| [[File:Minim0016.png|Pidgey|40px|link=Pidgey]]
+| [[Pidgey|<span class="text-black">Pidgey</span>]]
+| '''251'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0017
+| [[File:Minim0017.png|Pidgeotto|40px|link=Pidgeotto]]
+| [[Pidgeotto|<span class="text-black">Pidgeotto</span>]]
+| '''349'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0018
+| [[File:Minim0018M.png|Pidgeot|40px|link=Pidgeot]]
+| [[Pidgeot|<span class="text-black">Pidgeot</span>]]<div class="small-text black-text">[[Megaevoluzione#Pidgeot|MegaPidgeot]]</div>
+| '''579'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0022
+| [[File:Minim0022.png|Fearow|40px|link=Fearow]]
+| [[Fearow|<span class="text-black">Fearow</span>]]
+| '''442'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0032
+| [[File:Minim0032.png|Nidoran♂|40px|link=Nidoran♂]]
+| [[Nidoran♂|<span class="text-black">Nidoran♂</span>]]
+| '''273'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0130
+| [[File:Minim0130M.png|Gyarados|40px|link=Gyarados]]
+| [[Gyarados|<span class="text-black">Gyarados</span>]]<div class="small-text black-text">[[Megaevoluzione#Gyarados|MegaGyarados]]</div>
+| '''640'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0161
+| [[File:Minim0161.png|Sentret|40px|link=Sentret]]
+| [[Sentret|<span class="text-black">Sentret</span>]]
+| '''215'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0173
+| [[File:Minim0173.png|Cleffa|40px|link=Cleffa]]
+| [[Cleffa|<span class="text-black">Cleffa</span>]]
+| '''218'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0201
+| [[File:Minim0201.png|Unown|40px|link=Unown]]
+| [[Unown|<span class="text-black">Unown</span>]]
+| '''336'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0260
+| [[File:Minim0260M.png|Swampert|40px|link=Swampert]]
+| [[Swampert|<span class="text-black">Swampert</span>]]<div class="small-text black-text">[[Megaevoluzione#Swampert|MegaSwampert]]</div>
+| '''635'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0280
+| [[File:Minim0280.png|Ralts|40px|link=Ralts]]
+| [[Ralts|<span class="text-black">Ralts</span>]]
+| '''198'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0290
+| [[File:Minim0290.png|Nincada|40px|link=Nincada]]
+| [[Nincada|<span class="text-black">Nincada</span>]]
+| '''266'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0291
+| [[File:Minim0291.png|Ninjask|40px|link=Ninjask]]
+| [[Ninjask|<span class="text-black">Ninjask</span>]]
+| '''456'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0292
+| [[File:Minim0292.png|Shedinja|40px|link=Shedinja]]
+| [[Shedinja|<span class="text-black">Shedinja</span>]]
+| '''236'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0298
+| [[File:Minim0298.png|Azurill|40px|link=Azurill]]
+| [[Azurill|<span class="text-black">Azurill</span>]]
+| '''190'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0299
+| [[File:Minim0299.png|Nosepass|40px|link=Nosepass]]
+| [[Nosepass|<span class="text-black">Nosepass</span>]]
+| '''375'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0316
+| [[File:Minim0316.png|Gulpin|40px|link=Gulpin]]
+| [[Gulpin|<span class="text-black">Gulpin</span>]]
+| '''302'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0317
+| [[File:Minim0317.png|Swalot|40px|link=Swalot]]
+| [[Swalot|<span class="text-black">Swalot</span>]]
+| '''467'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0401
+| [[File:Minim0401.png|Kricketot|40px|link=Kricketot]]
+| [[Kricketot|<span class="text-black">Kricketot</span>]]
+| '''194'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0403
+| [[File:Minim0403.png|Shinx|40px|link=Shinx]]
+| [[Shinx|<span class="text-black">Shinx</span>]]
+| '''263'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0404
+| [[File:Minim0404.png|Luxio|40px|link=Luxio]]
+| [[Luxio|<span class="text-black">Luxio</span>]]
+| '''363'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0405
+| [[File:Minim0405.png|Luxray|40px|link=Luxray]]
+| [[Luxray|<span class="text-black">Luxray</span>]]
+| '''523'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0412
+| [[File:Minim0412.png|Burmy|40px|link=Burmy]]
+| [[Burmy|<span class="text-black">Burmy</span>]]
+| '''224'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0415
+| [[File:Minim0415.png|Combee|40px|link=Combee]]
+| [[Combee|<span class="text-black">Combee</span>]]
+| '''244'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0500
+| [[File:Minim0500M.png|Emboar|40px|link=Emboar]]
+| [[Emboar|<span class="text-black">Emboar</span>]]<div class="small-text black-text">[[Megaevoluzione#Emboar|MegaEmboar]]</div>
+| '''628'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0509
+| [[File:Minim0509.png|Purrloin|40px|link=Purrloin]]
+| [[Purrloin|<span class="text-black">Purrloin</span>]]
+| '''281'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0510
+| [[File:Minim0510.png|Liepard|40px|link=Liepard]]
+| [[Liepard|<span class="text-black">Liepard</span>]]
+| '''446'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0519
+| [[File:Minim0519.png|Pidove|40px|link=Pidove]]
+| [[Pidove|<span class="text-black">Pidove</span>]]
+| '''264'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0520
+| [[File:Minim0520.png|Tranquill|40px|link=Tranquill]]
+| [[Tranquill|<span class="text-black">Tranquill</span>]]
+| '''358'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0523
+| [[File:Minim0523.png|Zebstrika|40px|link=Zebstrika]]
+| [[Zebstrika|<span class="text-black">Zebstrika</span>]]
+| '''497'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0530
+| [[File:Minim0530M.png|Excadrill|40px|link=Excadrill]]
+| [[Excadrill|<span class="text-black">Excadrill</span>]]<div class="small-text black-text">[[Megaevoluzione#Excadrill|MegaExcadrill]]</div>
+| '''608'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0531
+| [[File:Minim0531.png|Audino|40px|link=Audino]]
+| [[Audino|<span class="text-black">Audino</span>]]
+| '''445'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0537
+| [[File:Minim0537.png|Seismitoad|40px|link=Seismitoad]]
+| [[Seismitoad|<span class="text-black">Seismitoad</span>]]
+| '''509'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0552
+| [[File:Minim0552.png|Krokorok|40px|link=Krokorok]]
+| [[Krokorok|<span class="text-black">Krokorok</span>]]
+| '''351'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0556
+| [[File:Minim0556.png|Maractus|40px|link=Maractus]]
+| [[Maractus|<span class="text-black">Maractus</span>]]
+| '''461'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0560
+| [[File:Minim0560M.png|Scrafty|40px|link=Scrafty]]
+| [[Scrafty|<span class="text-black">Scrafty</span>]]<div class="small-text black-text">[[Megaevoluzione#Scrafty|MegaScrafty]]</div>
+| '''588'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0566
+| [[File:Minim0566.png|Archen|40px|link=Archen]]
+| [[Archen|<span class="text-black">Archen</span>]]
+| '''401'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0567
+| [[File:Minim0567.png|Archeops|40px|link=Archeops]]
+| [[Archeops|<span class="text-black">Archeops</span>]]
+| '''567'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0581
+| [[File:Minim0581.png|Swanna|40px|link=Swanna]]
+| [[Swanna|<span class="text-black">Swanna</span>]]
+| '''473'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0587
+| [[File:Minim0587.png|Emolga|40px|link=Emolga]]
+| [[Emolga|<span class="text-black">Emolga</span>]]
+| '''428'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0595
+| [[File:Minim0595.png|Joltik|40px|link=Joltik]]
+| [[Joltik|<span class="text-black">Joltik</span>]]
+| '''319'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0650
+| [[File:Minim0650.png|Chespin|40px|link=Chespin]]
+| [[Chespin|<span class="text-black">Chespin</span>]]
+| '''313'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0653
+| [[File:Minim0653.png|Fennekin|40px|link=Fennekin]]
+| [[Fennekin|<span class="text-black">Fennekin</span>]]
+| '''307'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0654
+| [[File:Minim0654.png|Braixen|40px|link=Braixen]]
+| [[Braixen|<span class="text-black">Braixen</span>]]
+| '''409'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0662
+| [[File:Minim0662.png|Fletchinder|40px|link=Fletchinder]]
+| [[Fletchinder|<span class="text-black">Fletchinder</span>]]
+| '''382'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0663
+| [[File:Minim0663.png|Talonflame|40px|link=Talonflame]]
+| [[Talonflame|<span class="text-black">Talonflame</span>]]
+| '''499'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0665
+| [[File:Minim0665.png|Spewpa|40px|link=Spewpa]]
+| [[Spewpa|<span class="text-black">Spewpa</span>]]
+| '''213'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0667
+| [[File:Minim0667.png|Litleo|40px|link=Litleo]]
+| [[Litleo|<span class="text-black">Litleo</span>]]
+| '''369'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0668
+| [[File:Minim0668M.png|Pyroar|40px|link=Pyroar]]
+| [[Pyroar|<span class="text-black">Pyroar</span>]]<div class="small-text black-text">[[Megaevoluzione#Pyroar|MegaPyroar]]</div>
+| '''607'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0670
+| [[File:Minim0670.png|Floette|40px|link=Floette]]
+| [[Floette|<span class="text-black">Floette</span>]]
+| '''371'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0670
+| [[File:Minim0670E.png|Floette|40px|link=Floette]]
+| [[Floette|<span class="text-black">Floette</span>]]<div class="small-text black-text">[[Floette/Forme|Fiore Eterno]]</div>
+| '''551'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0670
+| [[File:Minim0670M.png|Floette|40px|link=Floette]]
+| [[Floette|<span class="text-black">Floette</span>]]<div class="small-text black-text">[[Megaevoluzione#Flabébé, Floette e Florges|MegaFloette]]</div>
+| '''651'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0671
+| [[File:Minim0671.png|Florges|40px|link=Florges]]
+| [[Florges|<span class="text-black">Florges</span>]]
+| '''552'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0673
+| [[File:Minim0673.png|Gogoat|40px|link=Gogoat]]
+| [[Gogoat|<span class="text-black">Gogoat</span>]]
+| '''531'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0678
+| [[File:Minim0678M.png|Meowstic|40px|link=Meowstic]]
+| [[Meowstic|<span class="text-black">Meowstic</span>]]<div class="small-text black-text">[[Megaevoluzione#Meowstic|MegaMeowstic]]</div>
+| '''566'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0683
+| [[File:Minim0683.png|Aromatisse|40px|link=Aromatisse]]
+| [[Aromatisse|<span class="text-black">Aromatisse</span>]]
+| '''462'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0687
+| [[File:Minim0687M.png|Malamar|40px|link=Malamar]]
+| [[Malamar|<span class="text-black">Malamar</span>]]<div class="small-text black-text">[[Megaevoluzione#Malamar|MegaMalamar]]</div>
+| '''582'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0688
+| [[File:Minim0688.png|Binacle|40px|link=Binacle]]
+| [[Binacle|<span class="text-black">Binacle</span>]]
+| '''306'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0694
+| [[File:Minim0694.png|Helioptile|40px|link=Helioptile]]
+| [[Helioptile|<span class="text-black">Helioptile</span>]]
+| '''289'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0702
+| [[File:Minim0702.png|Dedenne|40px|link=Dedenne]]
+| [[Dedenne|<span class="text-black">Dedenne</span>]]
+| '''431'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0718
+| [[File:Minim0718P.png|Zygarde|40px|link=Zygarde]]
+| [[Zygarde|<span class="text-black">Zygarde</span>]]<div class="small-text black-text">[[Zygarde/Forme|Forma Perfetta]]</div>
+| '''708'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0718
+| [[File:Minim0718M.png|Zygarde|40px|link=Zygarde]]
+| [[Zygarde|<span class="text-black">Zygarde</span>]]<div class="small-text black-text">[[Megaevoluzione#Zygarde|MegaZygarde]]</div>
+| '''778'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0739
+| [[File:Minim0739.png|Crabrawler|40px|link=Crabrawler]]
+| [[Crabrawler|<span class="text-black">Crabrawler</span>]]
+| '''338'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0740
+| [[File:Minim0740M.png|Crabominable|40px|link=Crabominable]]
+| [[Crabominable|<span class="text-black">Crabominable</span>]]<div class="small-text black-text">[[Megaevoluzione#Crabominable|MegaCrabominable]]</div>
+| '''578'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0746
+| [[File:Minim0746.png|Wishiwashi|40px|link=Wishiwashi]]
+| [[Wishiwashi|<span class="text-black">Wishiwashi</span>]]<div class="small-text black-text">[[Wishiwashi/Forme|Forma Individuale]]</div>
+| '''175'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0767
+| [[File:Minim0767.png|Wimpod|40px|link=Wimpod]]
+| [[Wimpod|<span class="text-black">Wimpod</span>]]
+| '''230'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0781
+| [[File:Minim0781.png|Dhelmise|40px|link=Dhelmise]]
+| [[Dhelmise|<span class="text-black">Dhelmise</span>]]
+| '''517'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0800
+| [[File:Minim0800U.png|Necrozma|40px|link=Necrozma]]
+| [[Necrozma|<span class="text-black">Necrozma</span>]]<div class="small-text black-text">[[Necrozma/Forme|UltraNecrozma]]</div>
+| '''754'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0833
+| [[File:Minim0833.png|Chewtle|40px|link=Chewtle]]
+| [[Chewtle|<span class="text-black">Chewtle</span>]]
+| '''284'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0848
+| [[File:Minim0848.png|Toxel|40px|link=Toxel]]
+| [[Toxel|<span class="text-black">Toxel</span>]]
+| '''242'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0872
+| [[File:Minim0872.png|Snom|40px|link=Snom]]
+| [[Snom|<span class="text-black">Snom</span>]]
+| '''185'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0890
+| [[File:Minim0890.png|Eternatus|40px|link=Eternatus]]
+| [[Eternatus|<span class="text-black">Eternatus</span>]]
+| '''690'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0890
+| [[File:Minim0890D.png|Eternatus|40px|link=Eternatus]]
+| [[Eternatus|<span class="text-black">Eternatus</span>]]<div class="small-text black-text">[[Eternatus/Forme|Dynamax Infinito]]</div>
+| '''1125'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0915
+| [[File:Minim0915.png|Lechonk|40px|link=Lechonk]]
+| [[Lechonk|<span class="text-black">Lechonk</span>]]
+| '''254'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0918
+| [[File:Minim0918.png|Spidops|40px|link=Spidops]]
+| [[Spidops|<span class="text-black">Spidops</span>]]
+| '''404'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0926
+| [[File:Minim0926.png|Fidough|40px|link=Fidough]]
+| [[Fidough|<span class="text-black">Fidough</span>]]
+| '''312'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0927
+| [[File:Minim0927.png|Dachsbun|40px|link=Dachsbun]]
+| [[Dachsbun|<span class="text-black">Dachsbun</span>]]
+| '''477'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0929
+| [[File:Minim0929.png|Dolliv|40px|link=Dolliv]]
+| [[Dolliv|<span class="text-black">Dolliv</span>]]
+| '''354'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0938
+| [[File:Minim0938.png|Tadbulb|40px|link=Tadbulb]]
+| [[Tadbulb|<span class="text-black">Tadbulb</span>]]
+| '''272'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0952
+| [[File:Minim0952M.png|Scovillain|40px|link=Scovillain]]
+| [[Scovillain|<span class="text-black">Scovillain</span>]]<div class="small-text black-text">[[Megaevoluzione#Scovillain|MegaScovillain]]</div>
+| '''586'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0957
+| [[File:Minim0957.png|Tinkatink|40px|link=Tinkatink]]
+| [[Tinkatink|<span class="text-black">Tinkatink</span>]]
+| '''297'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0959
+| [[File:Minim0959.png|Tinkaton|40px|link=Tinkaton]]
+| [[Tinkaton|<span class="text-black">Tinkaton</span>]]
+| '''506'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0964
+| [[File:Minim0964.png|Palafin|40px|link=Palafin]]
+| [[Palafin|<span class="text-black">Palafin</span>]]<div class="small-text black-text">[[Palafin/Forme|Forma Ingenua]]</div>
+| '''457'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0964
+| [[File:Minim0964P.png|Palafin|40px|link=Palafin]]
+| [[Palafin|<span class="text-black">Palafin</span>]]<div class="small-text black-text">[[Palafin/Forme|Forma Possente]]</div>
+| '''650'''
+|- style="height: 100%;"
+| class="hidden-xs" | 0967
+| [[File:Minim0967.png|Cyclizar|40px|link=Cyclizar]]
+| [[Cyclizar|<span class="text-black">Cyclizar</span>]]
+| '''501'''
 |}
 
 ~~~~~~~~~~~~~~ Gen 3 ~~~~~~~~~~~~~~
 
-{| class="bg-gradient sortable roundy-corners pull-center text-center white-rows" style="border-spacing: 0; padding: 0.3ex; --gradient: var(--c-pcwiki-light, var(--c-sconosciuto-light)), var(--c-pcwiki, var(--c-sconosciuto));"
+{| class="std-table bg-gradient sortable pull-center" style="--gradient: var(--c-pcwiki-light, var(--c-sconosciuto-light)), var(--c-pcwiki, var(--c-sconosciuto));"
 |-
-! class="hidden-xs text-auto" style="padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 0.8ex;" | [[Pokédex Nazionale|#]]
-! style="padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 0.8ex;" | &nbsp;
-! style="padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 0.8ex;" | Pokémon
-! style="padding-top: 0.8ex; padding-bottom: 0.8ex; padding-left: 0.8ex;" | Totale
+! class="hidden-xs text-auto" | [[Pokédex Nazionale|#]]
+! &nbsp;
+! Pokémon
+! Totale
 |- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0016
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0016.png|Pidgey|40px|link=Pidgey]]
-| style="padding: 0.3ex 0.6ex" | [[Pidgey|<span class="text-black">Pidgey</span>]]
-| style="padding: 0.3ex 0.6ex" | '''251'''
+| class="hidden-xs" | 0016
+| [[File:Minim0016.png|Pidgey|40px|link=Pidgey]]
+| [[Pidgey|<span class="text-black">Pidgey</span>]]
+| '''251'''
 |- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0017
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0017.png|Pidgeotto|40px|link=Pidgeotto]]
-| style="padding: 0.3ex 0.6ex" | [[Pidgeotto|<span class="text-black">Pidgeotto</span>]]
-| style="padding: 0.3ex 0.6ex" | '''349'''
+| class="hidden-xs" | 0017
+| [[File:Minim0017.png|Pidgeotto|40px|link=Pidgeotto]]
+| [[Pidgeotto|<span class="text-black">Pidgeotto</span>]]
+| '''349'''
 |- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0018
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0018.png|Pidgeot|40px|link=Pidgeot]]
-| style="padding: 0.3ex 0.6ex" | [[Pidgeot|<span class="text-black">Pidgeot</span>]]
-| style="padding: 0.3ex 0.6ex" | '''469'''
+| class="hidden-xs" | 0018
+| [[File:Minim0018.png|Pidgeot|40px|link=Pidgeot]]
+| [[Pidgeot|<span class="text-black">Pidgeot</span>]]
+| '''469'''
 |- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0019
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0019.png|Rattata|40px|link=Rattata]]
-| style="padding: 0.3ex 0.6ex" | [[Rattata|<span class="text-black">Rattata</span>]]
-| style="padding: 0.3ex 0.6ex" | '''253'''
+| class="hidden-xs" | 0019
+| [[File:Minim0019.png|Rattata|40px|link=Rattata]]
+| [[Rattata|<span class="text-black">Rattata</span>]]
+| '''253'''
 |- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0020
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0020.png|Raticate|40px|link=Raticate]]
-| style="padding: 0.3ex 0.6ex" | [[Raticate|<span class="text-black">Raticate</span>]]
-| style="padding: 0.3ex 0.6ex" | '''413'''
+| class="hidden-xs" | 0020
+| [[File:Minim0020.png|Raticate|40px|link=Raticate]]
+| [[Raticate|<span class="text-black">Raticate</span>]]
+| '''413'''
 |- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0024
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0024.png|Arbok|40px|link=Arbok]]
-| style="padding: 0.3ex 0.6ex" | [[Arbok|<span class="text-black">Arbok</span>]]
-| style="padding: 0.3ex 0.6ex" | '''438'''
+| class="hidden-xs" | 0024
+| [[File:Minim0024.png|Arbok|40px|link=Arbok]]
+| [[Arbok|<span class="text-black">Arbok</span>]]
+| '''438'''
 |- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0029
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0029.png|Nidoran♀|40px|link=Nidoran♀]]
-| style="padding: 0.3ex 0.6ex" | [[Nidoran♀|<span class="text-black">Nidoran♀</span>]]
-| style="padding: 0.3ex 0.6ex" | '''275'''
+| class="hidden-xs" | 0029
+| [[File:Minim0029.png|Nidoran♀|40px|link=Nidoran♀]]
+| [[Nidoran♀|<span class="text-black">Nidoran♀</span>]]
+| '''275'''
 |- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0032
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0032.png|Nidoran♂|40px|link=Nidoran♂]]
-| style="padding: 0.3ex 0.6ex" | [[Nidoran♂|<span class="text-black">Nidoran♂</span>]]
-| style="padding: 0.3ex 0.6ex" | '''273'''
+| class="hidden-xs" | 0032
+| [[File:Minim0032.png|Nidoran♂|40px|link=Nidoran♂]]
+| [[Nidoran♂|<span class="text-black">Nidoran♂</span>]]
+| '''273'''
 |- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0035
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0035.png|Clefairy|40px|link=Clefairy]]
-| style="padding: 0.3ex 0.6ex" | [[Clefairy|<span class="text-black">Clefairy</span>]]
-| style="padding: 0.3ex 0.6ex" | '''323'''
+| class="hidden-xs" | 0035
+| [[File:Minim0035.png|Clefairy|40px|link=Clefairy]]
+| [[Clefairy|<span class="text-black">Clefairy</span>]]
+| '''323'''
 |- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0036
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0036.png|Clefable|40px|link=Clefable]]
-| style="padding: 0.3ex 0.6ex" | [[Clefable|<span class="text-black">Clefable</span>]]
-| style="padding: 0.3ex 0.6ex" | '''473'''
+| class="hidden-xs" | 0036
+| [[File:Minim0036.png|Clefable|40px|link=Clefable]]
+| [[Clefable|<span class="text-black">Clefable</span>]]
+| '''473'''
 |- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0037
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0037.png|Vulpix|40px|link=Vulpix]]
-| style="padding: 0.3ex 0.6ex" | [[Vulpix|<span class="text-black">Vulpix</span>]]
-| style="padding: 0.3ex 0.6ex" | '''299'''
+| class="hidden-xs" | 0037
+| [[File:Minim0037.png|Vulpix|40px|link=Vulpix]]
+| [[Vulpix|<span class="text-black">Vulpix</span>]]
+| '''299'''
 |- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0046
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0046.png|Paras|40px|link=Paras]]
-| style="padding: 0.3ex 0.6ex" | [[Paras|<span class="text-black">Paras</span>]]
-| style="padding: 0.3ex 0.6ex" | '''285'''
+| class="hidden-xs" | 0046
+| [[File:Minim0046.png|Paras|40px|link=Paras]]
+| [[Paras|<span class="text-black">Paras</span>]]
+| '''285'''
 |- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0058
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0058.png|Growlithe|40px|link=Growlithe]]
-| style="padding: 0.3ex 0.6ex" | [[Growlithe|<span class="text-black">Growlithe</span>]]
-| style="padding: 0.3ex 0.6ex" | '''350'''
+| class="hidden-xs" | 0058
+| [[File:Minim0058.png|Growlithe|40px|link=Growlithe]]
+| [[Growlithe|<span class="text-black">Growlithe</span>]]
+| '''350'''
 |- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0059
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0059.png|Arcanine|40px|link=Arcanine]]
-| style="padding: 0.3ex 0.6ex" | [[Arcanine|<span class="text-black">Arcanine</span>]]
-| style="padding: 0.3ex 0.6ex" | '''555'''
+| class="hidden-xs" | 0059
+| [[File:Minim0059.png|Arcanine|40px|link=Arcanine]]
+| [[Arcanine|<span class="text-black">Arcanine</span>]]
+| '''555'''
 |- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0079
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0079.png|Slowpoke|40px|link=Slowpoke]]
-| style="padding: 0.3ex 0.6ex" | [[Slowpoke|<span class="text-black">Slowpoke</span>]]
-| style="padding: 0.3ex 0.6ex" | '''315'''
+| class="hidden-xs" | 0079
+| [[File:Minim0079.png|Slowpoke|40px|link=Slowpoke]]
+| [[Slowpoke|<span class="text-black">Slowpoke</span>]]
+| '''315'''
 |- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0083
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0083.png|Farfetch'd|40px|link=Farfetch'd]]
-| style="padding: 0.3ex 0.6ex" | [[Farfetch'd|<span class="text-black">Farfetch'd</span>]]
-| style="padding: 0.3ex 0.6ex" | '''352'''
+| class="hidden-xs" | 0083
+| [[File:Minim0083.png|Farfetch'd|40px|link=Farfetch'd]]
+| [[Farfetch'd|<span class="text-black">Farfetch'd</span>]]
+| '''352'''
 |- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0096
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0096.png|Drowzee|40px|link=Drowzee]]
-| style="padding: 0.3ex 0.6ex" | [[Drowzee|<span class="text-black">Drowzee</span>]]
-| style="padding: 0.3ex 0.6ex" | '''328'''
+| class="hidden-xs" | 0096
+| [[File:Minim0096.png|Drowzee|40px|link=Drowzee]]
+| [[Drowzee|<span class="text-black">Drowzee</span>]]
+| '''328'''
 |- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0097
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0097.png|Hypno|40px|link=Hypno]]
-| style="padding: 0.3ex 0.6ex" | [[Hypno|<span class="text-black">Hypno</span>]]
-| style="padding: 0.3ex 0.6ex" | '''483'''
+| class="hidden-xs" | 0097
+| [[File:Minim0097.png|Hypno|40px|link=Hypno]]
+| [[Hypno|<span class="text-black">Hypno</span>]]
+| '''483'''
 |- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0161
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0161.png|Sentret|40px|link=Sentret]]
-| style="padding: 0.3ex 0.6ex" | [[Sentret|<span class="text-black">Sentret</span>]]
-| style="padding: 0.3ex 0.6ex" | '''215'''
+| class="hidden-xs" | 0161
+| [[File:Minim0161.png|Sentret|40px|link=Sentret]]
+| [[Sentret|<span class="text-black">Sentret</span>]]
+| '''215'''
 |- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0173
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0173.png|Cleffa|40px|link=Cleffa]]
-| style="padding: 0.3ex 0.6ex" | [[Cleffa|<span class="text-black">Cleffa</span>]]
-| style="padding: 0.3ex 0.6ex" | '''218'''
+| class="hidden-xs" | 0173
+| [[File:Minim0173.png|Cleffa|40px|link=Cleffa]]
+| [[Cleffa|<span class="text-black">Cleffa</span>]]
+| '''218'''
 |- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0191
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0191.png|Sunkern|40px|link=Sunkern]]
-| style="padding: 0.3ex 0.6ex" | [[Sunkern|<span class="text-black">Sunkern</span>]]
-| style="padding: 0.3ex 0.6ex" | '''180'''
+| class="hidden-xs" | 0191
+| [[File:Minim0191.png|Sunkern|40px|link=Sunkern]]
+| [[Sunkern|<span class="text-black">Sunkern</span>]]
+| '''180'''
 |- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0201
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0201.png|Unown|40px|link=Unown]]
-| style="padding: 0.3ex 0.6ex" | [[Unown|<span class="text-black">Unown</span>]]
-| style="padding: 0.3ex 0.6ex" | '''336'''
+| class="hidden-xs" | 0201
+| [[File:Minim0201.png|Unown|40px|link=Unown]]
+| [[Unown|<span class="text-black">Unown</span>]]
+| '''336'''
 |- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0208
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0208.png|Steelix|40px|link=Steelix]]
-| style="padding: 0.3ex 0.6ex" | [[Steelix|<span class="text-black">Steelix</span>]]
-| style="padding: 0.3ex 0.6ex" | '''510'''
+| class="hidden-xs" | 0208
+| [[File:Minim0208.png|Steelix|40px|link=Steelix]]
+| [[Steelix|<span class="text-black">Steelix</span>]]
+| '''510'''
 |- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0280
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0280.png|Ralts|40px|link=Ralts]]
-| style="padding: 0.3ex 0.6ex" | [[Ralts|<span class="text-black">Ralts</span>]]
-| style="padding: 0.3ex 0.6ex" | '''198'''
+| class="hidden-xs" | 0280
+| [[File:Minim0280.png|Ralts|40px|link=Ralts]]
+| [[Ralts|<span class="text-black">Ralts</span>]]
+| '''198'''
 |- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0281
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0281.png|Kirlia|40px|link=Kirlia]]
-| style="padding: 0.3ex 0.6ex" | [[Kirlia|<span class="text-black">Kirlia</span>]]
-| style="padding: 0.3ex 0.6ex" | '''278'''
+| class="hidden-xs" | 0281
+| [[File:Minim0281.png|Kirlia|40px|link=Kirlia]]
+| [[Kirlia|<span class="text-black">Kirlia</span>]]
+| '''278'''
 |- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0282
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0282.png|Gardevoir|40px|link=Gardevoir]]
-| style="padding: 0.3ex 0.6ex" | [[Gardevoir|<span class="text-black">Gardevoir</span>]]
-| style="padding: 0.3ex 0.6ex" | '''518'''
+| class="hidden-xs" | 0282
+| [[File:Minim0282.png|Gardevoir|40px|link=Gardevoir]]
+| [[Gardevoir|<span class="text-black">Gardevoir</span>]]
+| '''518'''
 |- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0283
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0283.png|Surskit|40px|link=Surskit]]
-| style="padding: 0.3ex 0.6ex" | [[Surskit|<span class="text-black">Surskit</span>]]
-| style="padding: 0.3ex 0.6ex" | '''269'''
+| class="hidden-xs" | 0283
+| [[File:Minim0283.png|Surskit|40px|link=Surskit]]
+| [[Surskit|<span class="text-black">Surskit</span>]]
+| '''269'''
 |- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0284
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0284.png|Masquerain|40px|link=Masquerain]]
-| style="padding: 0.3ex 0.6ex" | [[Masquerain|<span class="text-black">Masquerain</span>]]
-| style="padding: 0.3ex 0.6ex" | '''414'''
+| class="hidden-xs" | 0284
+| [[File:Minim0284.png|Masquerain|40px|link=Masquerain]]
+| [[Masquerain|<span class="text-black">Masquerain</span>]]
+| '''414'''
 |- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0290
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0290.png|Nincada|40px|link=Nincada]]
-| style="padding: 0.3ex 0.6ex" | [[Nincada|<span class="text-black">Nincada</span>]]
-| style="padding: 0.3ex 0.6ex" | '''266'''
+| class="hidden-xs" | 0290
+| [[File:Minim0290.png|Nincada|40px|link=Nincada]]
+| [[Nincada|<span class="text-black">Nincada</span>]]
+| '''266'''
 |- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0291
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0291.png|Ninjask|40px|link=Ninjask]]
-| style="padding: 0.3ex 0.6ex" | [[Ninjask|<span class="text-black">Ninjask</span>]]
-| style="padding: 0.3ex 0.6ex" | '''456'''
+| class="hidden-xs" | 0291
+| [[File:Minim0291.png|Ninjask|40px|link=Ninjask]]
+| [[Ninjask|<span class="text-black">Ninjask</span>]]
+| '''456'''
 |- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0292
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0292.png|Shedinja|40px|link=Shedinja]]
-| style="padding: 0.3ex 0.6ex" | [[Shedinja|<span class="text-black">Shedinja</span>]]
-| style="padding: 0.3ex 0.6ex" | '''236'''
+| class="hidden-xs" | 0292
+| [[File:Minim0292.png|Shedinja|40px|link=Shedinja]]
+| [[Shedinja|<span class="text-black">Shedinja</span>]]
+| '''236'''
 |- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0296
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0296.png|Makuhita|40px|link=Makuhita]]
-| style="padding: 0.3ex 0.6ex" | [[Makuhita|<span class="text-black">Makuhita</span>]]
-| style="padding: 0.3ex 0.6ex" | '''237'''
+| class="hidden-xs" | 0296
+| [[File:Minim0296.png|Makuhita|40px|link=Makuhita]]
+| [[Makuhita|<span class="text-black">Makuhita</span>]]
+| '''237'''
 |- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0297
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0297.png|Hariyama|40px|link=Hariyama]]
-| style="padding: 0.3ex 0.6ex" | [[Hariyama|<span class="text-black">Hariyama</span>]]
-| style="padding: 0.3ex 0.6ex" | '''474'''
+| class="hidden-xs" | 0297
+| [[File:Minim0297.png|Hariyama|40px|link=Hariyama]]
+| [[Hariyama|<span class="text-black">Hariyama</span>]]
+| '''474'''
 |- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0298
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0298.png|Azurill|40px|link=Azurill]]
-| style="padding: 0.3ex 0.6ex" | [[Azurill|<span class="text-black">Azurill</span>]]
-| style="padding: 0.3ex 0.6ex" | '''190'''
+| class="hidden-xs" | 0298
+| [[File:Minim0298.png|Azurill|40px|link=Azurill]]
+| [[Azurill|<span class="text-black">Azurill</span>]]
+| '''190'''
 |- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0299
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0299.png|Nosepass|40px|link=Nosepass]]
-| style="padding: 0.3ex 0.6ex" | [[Nosepass|<span class="text-black">Nosepass</span>]]
-| style="padding: 0.3ex 0.6ex" | '''375'''
+| class="hidden-xs" | 0299
+| [[File:Minim0299.png|Nosepass|40px|link=Nosepass]]
+| [[Nosepass|<span class="text-black">Nosepass</span>]]
+| '''375'''
 |- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0316
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0316.png|Gulpin|40px|link=Gulpin]]
-| style="padding: 0.3ex 0.6ex" | [[Gulpin|<span class="text-black">Gulpin</span>]]
-| style="padding: 0.3ex 0.6ex" | '''302'''
+| class="hidden-xs" | 0316
+| [[File:Minim0316.png|Gulpin|40px|link=Gulpin]]
+| [[Gulpin|<span class="text-black">Gulpin</span>]]
+| '''302'''
 |- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0317
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0317.png|Swalot|40px|link=Swalot]]
-| style="padding: 0.3ex 0.6ex" | [[Swalot|<span class="text-black">Swalot</span>]]
-| style="padding: 0.3ex 0.6ex" | '''467'''
+| class="hidden-xs" | 0317
+| [[File:Minim0317.png|Swalot|40px|link=Swalot]]
+| [[Swalot|<span class="text-black">Swalot</span>]]
+| '''467'''
 |- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0341
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0341.png|Corphish|40px|link=Corphish]]
-| style="padding: 0.3ex 0.6ex" | [[Corphish|<span class="text-black">Corphish</span>]]
-| style="padding: 0.3ex 0.6ex" | '''308'''
+| class="hidden-xs" | 0341
+| [[File:Minim0341.png|Corphish|40px|link=Corphish]]
+| [[Corphish|<span class="text-black">Corphish</span>]]
+| '''308'''
 |- style="height: 100%;"
-| class="hidden-xs" style="padding: 0.3ex 0.6ex" | 0562
-| style="padding: 0.3ex 0.6ex" | [[File:Minim0562.png|Yamask|40px|link=Yamask]]
-| style="padding: 0.3ex 0.6ex" | [[Yamask|<span class="text-black">Yamask</span>]]
-| style="padding: 0.3ex 0.6ex" | '''303'''
+| class="hidden-xs" | 0562
+| [[File:Minim0562.png|Yamask|40px|link=Yamask]]
+| [[Yamask|<span class="text-black">Yamask</span>]]
+| '''303'''
 |}

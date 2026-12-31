@@ -1,468 +1,468 @@
-{| class="sortable roundy text-center pull-center white-rows bg-gradient" style="border-spacing: 0; padding: 0.3ex; --gradient: var(--c-buio-light, var(--c-sconosciuto-light)), var(--c-buio, var(--c-sconosciuto));"
+{| class="std-table sortable pull-center bg-gradient" style="--gradient: var(--c-buio-light, var(--c-sconosciuto-light)), var(--c-buio, var(--c-sconosciuto));"
 |- class="hidden-sm text-auto"
-! style="padding-top: 0.5ex; padding-bottom: 0.5ex;" | [[Elenco dei Pokémon secondo il Pokédex Nazionale|#]]
+! [[Elenco dei Pokémon secondo il Pokédex Nazionale|#]]
 ! Pok&eacute;mon
 ! [[Tipo|Tipi]]
 ! Prima abilit&agrave;
 ! Seconda abilit&agrave;
 ! Abilit&agrave; speciale
-|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center" style="margin-top: 0.5rem;"
+|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center"
 | class="min-width-sm-20" data-sort-value="0023" | [[File:Minim0023.png|Ekans|40px|link=Ekans]]
 | class="text-black min-width-sm-40 min-width-xs-80" | [[Ekans]]
-| class="min-width-xl-20 width-sm-40 width-xs-100" style="padding: 1ex 0.8ex;" | <div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-70 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-veleno-dark, var(--c-sconosciuto-dark)), var(--c-veleno, var(--c-sconosciuto)); padding: 0 0.5ex; height: 100%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Veleno|Veleno]]</div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>[[Muta]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Agitazione]]
-|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center" style="margin-top: 0.5rem;"
+| class="min-width-xl-20 width-sm-40 width-xs-100" | <div class="box-list"><div class="inline-block-sm min-width-sm-70 min-width-xs-70 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-veleno-dark, var(--c-sconosciuto-dark)), var(--c-veleno, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Veleno|Veleno]]</div></div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>[[Muta]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Agitazione]]
+|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center"
 | class="min-width-sm-20" data-sort-value="0024" | [[File:Minim0024.png|Arbok|40px|link=Arbok]]
 | class="text-black min-width-sm-40 min-width-xs-80" | [[Arbok]]
-| class="min-width-xl-20 width-sm-40 width-xs-100" style="padding: 1ex 0.8ex;" | <div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-70 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-veleno-dark, var(--c-sconosciuto-dark)), var(--c-veleno, var(--c-sconosciuto)); padding: 0 0.5ex; height: 100%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Veleno|Veleno]]</div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>[[Muta]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Agitazione]]
-|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center" style="margin-top: 0.5rem;"
+| class="min-width-xl-20 width-sm-40 width-xs-100" | <div class="box-list"><div class="inline-block-sm min-width-sm-70 min-width-xs-70 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-veleno-dark, var(--c-sconosciuto-dark)), var(--c-veleno, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Veleno|Veleno]]</div></div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>[[Muta]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Agitazione]]
+|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center"
 | class="min-width-sm-20" data-sort-value="0058" | [[File:Minim0058.png|Growlithe|40px|link=Growlithe]]
 | class="text-black min-width-sm-40 min-width-xs-80" | [[Growlithe]]
-| class="min-width-xl-20 width-sm-40 width-xs-100" style="padding: 1ex 0.8ex;" | <div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-70 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-fuoco-dark, var(--c-sconosciuto-dark)), var(--c-fuoco, var(--c-sconosciuto)); padding: 0 0.5ex; height: 100%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Fuoco|Fuoco]]</div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>[[Fuocardore]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Giustizia]]
-|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center" style="margin-top: 0.5rem;"
+| class="min-width-xl-20 width-sm-40 width-xs-100" | <div class="box-list"><div class="inline-block-sm min-width-sm-70 min-width-xs-70 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-fuoco-dark, var(--c-sconosciuto-dark)), var(--c-fuoco, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Fuoco|Fuoco]]</div></div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>[[Fuocardore]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Giustizia]]
+|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center"
 | class="min-width-sm-20" data-sort-value="0058" | [[File:Minim0058H.png|Growlithe|40px|link=Growlithe]]
 | class="text-black min-width-sm-40 min-width-xs-80" | [[Growlithe]]<div class="small-text black-text">[[Forma di Hisui#Growlithe|Forma di Hisui]]</div>
-| class="min-width-xl-20 width-sm-40 width-xs-100" style="padding: 1ex 0.8ex;" | <div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-fuoco-dark, var(--c-sconosciuto-dark)), var(--c-fuoco, var(--c-sconosciuto)); padding: 0 0.5ex; height: 50%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Fuoco|Fuoco]]</div><div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-roccia-dark, var(--c-sconosciuto-dark)), var(--c-roccia, var(--c-sconosciuto)); padding: 0 0.5ex; height: 50%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Roccia|Roccia]]</div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>[[Fuocardore]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Testadura]]
-|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center" style="margin-top: 0.5rem;"
+| class="min-width-xl-20 width-sm-40 width-xs-100" | <div class="box-list"><div class="inline-block-sm min-width-sm-70 min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-fuoco-dark, var(--c-sconosciuto-dark)), var(--c-fuoco, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Fuoco|Fuoco]]</div><div class="inline-block-sm min-width-sm-70 min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-roccia-dark, var(--c-sconosciuto-dark)), var(--c-roccia, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Roccia|Roccia]]</div></div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>[[Fuocardore]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Testadura]]
+|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center"
 | class="min-width-sm-20" data-sort-value="0059" | [[File:Minim0059.png|Arcanine|40px|link=Arcanine]]
 | class="text-black min-width-sm-40 min-width-xs-80" | [[Arcanine]]
-| class="min-width-xl-20 width-sm-40 width-xs-100" style="padding: 1ex 0.8ex;" | <div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-70 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-fuoco-dark, var(--c-sconosciuto-dark)), var(--c-fuoco, var(--c-sconosciuto)); padding: 0 0.5ex; height: 100%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Fuoco|Fuoco]]</div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>[[Fuocardore]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Giustizia]]
-|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center" style="margin-top: 0.5rem;"
+| class="min-width-xl-20 width-sm-40 width-xs-100" | <div class="box-list"><div class="inline-block-sm min-width-sm-70 min-width-xs-70 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-fuoco-dark, var(--c-sconosciuto-dark)), var(--c-fuoco, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Fuoco|Fuoco]]</div></div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>[[Fuocardore]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Giustizia]]
+|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center"
 | class="min-width-sm-20" data-sort-value="0059" | [[File:Minim0059H.png|Arcanine|40px|link=Arcanine]]
 | class="text-black min-width-sm-40 min-width-xs-80" | [[Arcanine]]<div class="small-text black-text">[[Forma di Hisui#Arcanine|Forma di Hisui]]</div>
-| class="min-width-xl-20 width-sm-40 width-xs-100" style="padding: 1ex 0.8ex;" | <div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-fuoco-dark, var(--c-sconosciuto-dark)), var(--c-fuoco, var(--c-sconosciuto)); padding: 0 0.5ex; height: 50%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Fuoco|Fuoco]]</div><div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-roccia-dark, var(--c-sconosciuto-dark)), var(--c-roccia, var(--c-sconosciuto)); padding: 0 0.5ex; height: 50%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Roccia|Roccia]]</div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>[[Fuocardore]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Testadura]]
-|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center" style="margin-top: 0.5rem;"
+| class="min-width-xl-20 width-sm-40 width-xs-100" | <div class="box-list"><div class="inline-block-sm min-width-sm-70 min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-fuoco-dark, var(--c-sconosciuto-dark)), var(--c-fuoco, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Fuoco|Fuoco]]</div><div class="inline-block-sm min-width-sm-70 min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-roccia-dark, var(--c-sconosciuto-dark)), var(--c-roccia, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Roccia|Roccia]]</div></div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>[[Fuocardore]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Testadura]]
+|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center"
 | class="min-width-sm-20" data-sort-value="0128" | [[File:Minim0128.png|Tauros|40px|link=Tauros]]
 | class="text-black min-width-sm-40 min-width-xs-80" | [[Tauros]]
-| class="min-width-xl-20 width-sm-40 width-xs-100" style="padding: 1ex 0.8ex;" | <div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-70 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-normale-dark, var(--c-sconosciuto-dark)), var(--c-normale, var(--c-sconosciuto)); padding: 0 0.5ex; height: 100%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Normale|Normale]]</div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Seconda abilit&agrave;</div><div>Nessuna<sup>III</sup></div><div>[[Grancollera]]<sup>IV-IX</sup></div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Forzabruta]]
-|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center" style="margin-top: 0.5rem;"
+| class="min-width-xl-20 width-sm-40 width-xs-100" | <div class="box-list"><div class="inline-block-sm min-width-sm-70 min-width-xs-70 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-normale-dark, var(--c-sconosciuto-dark)), var(--c-normale, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Normale|Normale]]</div></div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Seconda abilit&agrave;</div><div>Nessuna<sup>III</sup></div><div>[[Grancollera]]<sup>IV-IX</sup></div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Forzabruta]]
+|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center"
 | class="min-width-sm-20" data-sort-value="0128" | [[File:Minim0128C.png|Tauros|40px|link=Tauros]]
 | class="text-black min-width-sm-40 min-width-xs-80" | [[Tauros]]<div class="small-text black-text">[[Forma di Paldea#Tauros|Forma di Paldea Varietà Combattiva]]</div>
-| class="min-width-xl-20 width-sm-40 width-xs-100" style="padding: 1ex 0.8ex;" | <div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-70 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-lotta-dark, var(--c-sconosciuto-dark)), var(--c-lotta, var(--c-sconosciuto)); padding: 0 0.5ex; height: 100%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Lotta|Lotta]]</div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>[[Grancollera]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Ruminante]]
-|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center" style="margin-top: 0.5rem;"
+| class="min-width-xl-20 width-sm-40 width-xs-100" | <div class="box-list"><div class="inline-block-sm min-width-sm-70 min-width-xs-70 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-lotta-dark, var(--c-sconosciuto-dark)), var(--c-lotta, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Lotta|Lotta]]</div></div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>[[Grancollera]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Ruminante]]
+|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center"
 | class="min-width-sm-20" data-sort-value="0128" | [[File:Minim0128I.png|Tauros|40px|link=Tauros]]
 | class="text-black min-width-sm-40 min-width-xs-80" | [[Tauros]]<div class="small-text black-text">[[Forma di Paldea#Tauros|Forma di Paldea Varietà Infuocata]]</div>
-| class="min-width-xl-20 width-sm-40 width-xs-100" style="padding: 1ex 0.8ex;" | <div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-lotta-dark, var(--c-sconosciuto-dark)), var(--c-lotta, var(--c-sconosciuto)); padding: 0 0.5ex; height: 50%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Lotta|Lotta]]</div><div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-fuoco-dark, var(--c-sconosciuto-dark)), var(--c-fuoco, var(--c-sconosciuto)); padding: 0 0.5ex; height: 50%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Fuoco|Fuoco]]</div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>[[Grancollera]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Ruminante]]
-|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center" style="margin-top: 0.5rem;"
+| class="min-width-xl-20 width-sm-40 width-xs-100" | <div class="box-list"><div class="inline-block-sm min-width-sm-70 min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-lotta-dark, var(--c-sconosciuto-dark)), var(--c-lotta, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Lotta|Lotta]]</div><div class="inline-block-sm min-width-sm-70 min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-fuoco-dark, var(--c-sconosciuto-dark)), var(--c-fuoco, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Fuoco|Fuoco]]</div></div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>[[Grancollera]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Ruminante]]
+|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center"
 | class="min-width-sm-20" data-sort-value="0128" | [[File:Minim0128A.png|Tauros|40px|link=Tauros]]
 | class="text-black min-width-sm-40 min-width-xs-80" | [[Tauros]]<div class="small-text black-text">[[Forma di Paldea#Tauros|Forma di Paldea Varietà Acquatica]]</div>
-| class="min-width-xl-20 width-sm-40 width-xs-100" style="padding: 1ex 0.8ex;" | <div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-lotta-dark, var(--c-sconosciuto-dark)), var(--c-lotta, var(--c-sconosciuto)); padding: 0 0.5ex; height: 50%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Lotta|Lotta]]</div><div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-acqua-dark, var(--c-sconosciuto-dark)), var(--c-acqua, var(--c-sconosciuto)); padding: 0 0.5ex; height: 50%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Acqua|Acqua]]</div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>[[Grancollera]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Ruminante]]
-|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center" style="margin-top: 0.5rem;"
+| class="min-width-xl-20 width-sm-40 width-xs-100" | <div class="box-list"><div class="inline-block-sm min-width-sm-70 min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-lotta-dark, var(--c-sconosciuto-dark)), var(--c-lotta, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Lotta|Lotta]]</div><div class="inline-block-sm min-width-sm-70 min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-acqua-dark, var(--c-sconosciuto-dark)), var(--c-acqua, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Acqua|Acqua]]</div></div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>[[Grancollera]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Ruminante]]
+|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center"
 | class="min-width-sm-20" data-sort-value="0130" | [[File:Minim0130.png|Gyarados|40px|link=Gyarados]]
 | class="text-black min-width-sm-40 min-width-xs-80" | [[Gyarados]]
-| class="min-width-xl-20 width-sm-40 width-xs-100" style="padding: 1ex 0.8ex;" | <div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-acqua-dark, var(--c-sconosciuto-dark)), var(--c-acqua, var(--c-sconosciuto)); padding: 0 0.5ex; height: 50%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Acqua|Acqua]]</div><div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-volante-dark, var(--c-sconosciuto-dark)), var(--c-volante, var(--c-sconosciuto)); padding: 0 0.5ex; height: 50%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Volante|Volante]]</div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>Nessuna
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Arroganza]]
-|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center" style="margin-top: 0.5rem;"
+| class="min-width-xl-20 width-sm-40 width-xs-100" | <div class="box-list"><div class="inline-block-sm min-width-sm-70 min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-acqua-dark, var(--c-sconosciuto-dark)), var(--c-acqua, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Acqua|Acqua]]</div><div class="inline-block-sm min-width-sm-70 min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-volante-dark, var(--c-sconosciuto-dark)), var(--c-volante, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Volante|Volante]]</div></div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>Nessuna
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Arroganza]]
+|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center"
 | class="min-width-sm-20" data-sort-value="0209" | [[File:Minim0209.png|Snubbull|40px|link=Snubbull]]
 | class="text-black min-width-sm-40 min-width-xs-80" | [[Snubbull]]
-| class="min-width-xl-20 width-sm-40 width-xs-100" style="padding: 1ex 0.8ex;" | <div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-70 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-folletto-dark, var(--c-sconosciuto-dark)), var(--c-folletto, var(--c-sconosciuto)); padding: 0 0.5ex; height: 100%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Folletto|Folletto]]</div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>[[Fugafacile]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Paura]]
-|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center" style="margin-top: 0.5rem;"
+| class="min-width-xl-20 width-sm-40 width-xs-100" | <div class="box-list"><div class="inline-block-sm min-width-sm-70 min-width-xs-70 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-folletto-dark, var(--c-sconosciuto-dark)), var(--c-folletto, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Folletto|Folletto]]</div></div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>[[Fugafacile]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Paura]]
+|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center"
 | class="min-width-sm-20" data-sort-value="0210" | [[File:Minim0210.png|Granbull|40px|link=Granbull]]
 | class="text-black min-width-sm-40 min-width-xs-80" | [[Granbull]]
-| class="min-width-xl-20 width-sm-40 width-xs-100" style="padding: 1ex 0.8ex;" | <div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-70 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-folletto-dark, var(--c-sconosciuto-dark)), var(--c-folletto, var(--c-sconosciuto)); padding: 0 0.5ex; height: 100%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Folletto|Folletto]]</div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Seconda abilit&agrave;</div><div>Nessuna<sup>III</sup></div><div>[[Piedisvelti]]<sup>IV-IX</sup></div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Paura]]
-|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center" style="margin-top: 0.5rem;"
+| class="min-width-xl-20 width-sm-40 width-xs-100" | <div class="box-list"><div class="inline-block-sm min-width-sm-70 min-width-xs-70 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-folletto-dark, var(--c-sconosciuto-dark)), var(--c-folletto, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Folletto|Folletto]]</div></div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Seconda abilit&agrave;</div><div>Nessuna<sup>III</sup></div><div>[[Piedisvelti]]<sup>IV-IX</sup></div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Paura]]
+|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center"
 | class="min-width-sm-20" data-sort-value="0211" | [[File:Minim0211.png|Qwilfish|40px|link=Qwilfish]]
 | class="text-black min-width-sm-40 min-width-xs-80" | [[Qwilfish]]
-| class="min-width-xl-20 width-sm-40 width-xs-100" style="padding: 1ex 0.8ex;" | <div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-acqua-dark, var(--c-sconosciuto-dark)), var(--c-acqua, var(--c-sconosciuto)); padding: 0 0.5ex; height: 50%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Acqua|Acqua]]</div><div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-veleno-dark, var(--c-sconosciuto-dark)), var(--c-veleno, var(--c-sconosciuto)); padding: 0 0.5ex; height: 50%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Veleno|Veleno]]</div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Velenopunte]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>[[Nuotovelox]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Prepotenza]]
-|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center" style="margin-top: 0.5rem;"
+| class="min-width-xl-20 width-sm-40 width-xs-100" | <div class="box-list"><div class="inline-block-sm min-width-sm-70 min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-acqua-dark, var(--c-sconosciuto-dark)), var(--c-acqua, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Acqua|Acqua]]</div><div class="inline-block-sm min-width-sm-70 min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-veleno-dark, var(--c-sconosciuto-dark)), var(--c-veleno, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Veleno|Veleno]]</div></div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Velenopunte]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>[[Nuotovelox]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Prepotenza]]
+|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center"
 | class="min-width-sm-20" data-sort-value="0211" | [[File:Minim0211H.png|Qwilfish|40px|link=Qwilfish]]
 | class="text-black min-width-sm-40 min-width-xs-80" | [[Qwilfish]]<div class="small-text black-text">[[Forma di Hisui#Qwilfish|Forma di Hisui]]</div>
-| class="min-width-xl-20 width-sm-40 width-xs-100" style="padding: 1ex 0.8ex;" | <div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-buio-dark, var(--c-sconosciuto-dark)), var(--c-buio, var(--c-sconosciuto)); padding: 0 0.5ex; height: 50%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Buio|Buio]]</div><div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-veleno-dark, var(--c-sconosciuto-dark)), var(--c-veleno, var(--c-sconosciuto)); padding: 0 0.5ex; height: 50%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Veleno|Veleno]]</div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Velenopunte]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>[[Nuotovelox]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Prepotenza]]
-|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center" style="margin-top: 0.5rem;"
+| class="min-width-xl-20 width-sm-40 width-xs-100" | <div class="box-list"><div class="inline-block-sm min-width-sm-70 min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-buio-dark, var(--c-sconosciuto-dark)), var(--c-buio, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Buio|Buio]]</div><div class="inline-block-sm min-width-sm-70 min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-veleno-dark, var(--c-sconosciuto-dark)), var(--c-veleno, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Veleno|Veleno]]</div></div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Velenopunte]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>[[Nuotovelox]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Prepotenza]]
+|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center"
 | class="min-width-sm-20" data-sort-value="0234" | [[File:Minim0234.png|Stantler|40px|link=Stantler]]
 | class="text-black min-width-sm-40 min-width-xs-80" | [[Stantler]]
-| class="min-width-xl-20 width-sm-40 width-xs-100" style="padding: 1ex 0.8ex;" | <div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-70 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-normale-dark, var(--c-sconosciuto-dark)), var(--c-normale, var(--c-sconosciuto)); padding: 0 0.5ex; height: 100%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Normale|Normale]]</div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Seconda abilit&agrave;</div><div>Nessuna<sup>III</sup></div><div>[[Indagine]]<sup>IV-IX</sup></div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Mangiaerba]]
-|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center" style="margin-top: 0.5rem;"
+| class="min-width-xl-20 width-sm-40 width-xs-100" | <div class="box-list"><div class="inline-block-sm min-width-sm-70 min-width-xs-70 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-normale-dark, var(--c-sconosciuto-dark)), var(--c-normale, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Normale|Normale]]</div></div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Seconda abilit&agrave;</div><div>Nessuna<sup>III</sup></div><div>[[Indagine]]<sup>IV-IX</sup></div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Mangiaerba]]
+|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center"
 | class="min-width-sm-20" data-sort-value="0237" | [[File:Minim0237.png|Hitmontop|40px|link=Hitmontop]]
 | class="text-black min-width-sm-40 min-width-xs-80" | [[Hitmontop]]
-| class="min-width-xl-20 width-sm-40 width-xs-100" style="padding: 1ex 0.8ex;" | <div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-70 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-lotta-dark, var(--c-sconosciuto-dark)), var(--c-lotta, var(--c-sconosciuto)); padding: 0 0.5ex; height: 100%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Lotta|Lotta]]</div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Seconda abilit&agrave;</div><div>Nessuna<sup>III</sup></div><div>[[Tecnico]]<sup>IV-IX</sup></div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Cuordeciso]]
-|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center" style="margin-top: 0.5rem;"
+| class="min-width-xl-20 width-sm-40 width-xs-100" | <div class="box-list"><div class="inline-block-sm min-width-sm-70 min-width-xs-70 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-lotta-dark, var(--c-sconosciuto-dark)), var(--c-lotta, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Lotta|Lotta]]</div></div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Seconda abilit&agrave;</div><div>Nessuna<sup>III</sup></div><div>[[Tecnico]]<sup>IV-IX</sup></div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Cuordeciso]]
+|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center"
 | class="min-width-sm-20" data-sort-value="0262" | [[File:Minim0262.png|Mightyena|40px|link=Mightyena]]
 | class="text-black min-width-sm-40 min-width-xs-80" | [[Mightyena]]
-| class="min-width-xl-20 width-sm-40 width-xs-100" style="padding: 1ex 0.8ex;" | <div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-70 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-buio-dark, var(--c-sconosciuto-dark)), var(--c-buio, var(--c-sconosciuto)); padding: 0 0.5ex; height: 100%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Buio|Buio]]</div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Seconda abilit&agrave;</div><div>Nessuna<sup>III</sup></div><div>[[Piedisvelti]]<sup>IV-IX</sup></div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Arroganza]]
-|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center" style="margin-top: 0.5rem;"
+| class="min-width-xl-20 width-sm-40 width-xs-100" | <div class="box-list"><div class="inline-block-sm min-width-sm-70 min-width-xs-70 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-buio-dark, var(--c-sconosciuto-dark)), var(--c-buio, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Buio|Buio]]</div></div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Seconda abilit&agrave;</div><div>Nessuna<sup>III</sup></div><div>[[Piedisvelti]]<sup>IV-IX</sup></div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Arroganza]]
+|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center"
 | class="min-width-sm-20" data-sort-value="0284" | [[File:Minim0284.png|Masquerain|40px|link=Masquerain]]
 | class="text-black min-width-sm-40 min-width-xs-80" | [[Masquerain]]
-| class="min-width-xl-20 width-sm-40 width-xs-100" style="padding: 1ex 0.8ex;" | <div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-coleot-dark, var(--c-sconosciuto-dark)), var(--c-coleot, var(--c-sconosciuto)); padding: 0 0.5ex; height: 50%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Coleot|Coleot]]</div><div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-volante-dark, var(--c-sconosciuto-dark)), var(--c-volante, var(--c-sconosciuto)); padding: 0 0.5ex; height: 50%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Volante|Volante]]</div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>Nessuna
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Agitazione]]
-|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center" style="margin-top: 0.5rem;"
+| class="min-width-xl-20 width-sm-40 width-xs-100" | <div class="box-list"><div class="inline-block-sm min-width-sm-70 min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-coleot-dark, var(--c-sconosciuto-dark)), var(--c-coleot, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Coleot|Coleot]]</div><div class="inline-block-sm min-width-sm-70 min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-volante-dark, var(--c-sconosciuto-dark)), var(--c-volante, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Volante|Volante]]</div></div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>Nessuna
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Agitazione]]
+|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center"
 | class="min-width-sm-20" data-sort-value="0303" | [[File:Minim0303.png|Mawile|40px|link=Mawile]]
 | class="text-black min-width-sm-40 min-width-xs-80" | [[Mawile]]
-| class="min-width-xl-20 width-sm-40 width-xs-100" style="padding: 1ex 0.8ex;" | <div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-acciaio-dark, var(--c-sconosciuto-dark)), var(--c-acciaio, var(--c-sconosciuto)); padding: 0 0.5ex; height: 50%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Acciaio|Acciaio]]</div><div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-folletto-dark, var(--c-sconosciuto-dark)), var(--c-folletto, var(--c-sconosciuto)); padding: 0 0.5ex; height: 50%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Folletto|Folletto]]</div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Ipertaglio]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>[[Prepotenza]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Forzabruta]]
-|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center" style="margin-top: 0.5rem;"
+| class="min-width-xl-20 width-sm-40 width-xs-100" | <div class="box-list"><div class="inline-block-sm min-width-sm-70 min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-acciaio-dark, var(--c-sconosciuto-dark)), var(--c-acciaio, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Acciaio|Acciaio]]</div><div class="inline-block-sm min-width-sm-70 min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-folletto-dark, var(--c-sconosciuto-dark)), var(--c-folletto, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Folletto|Folletto]]</div></div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Ipertaglio]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>[[Prepotenza]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Forzabruta]]
+|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center"
 | class="min-width-sm-20" data-sort-value="0310" | [[File:Minim0310M.png|Manectric|40px|link=Manectric]]
 | class="text-black min-width-sm-40 min-width-xs-80" | [[Manectric]]<div class="small-text black-text">[[Megaevoluzione#Manectric|MegaManectric]]</div>
-| class="min-width-xl-20 width-sm-40 width-xs-100" style="padding: 1ex 0.8ex;" | <div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-70 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-elettro-dark, var(--c-sconosciuto-dark)), var(--c-elettro, var(--c-sconosciuto)); padding: 0 0.5ex; height: 100%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Elettro|Elettro]]</div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>Nessuna
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>Nessuna
-|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center" style="margin-top: 0.5rem;"
+| class="min-width-xl-20 width-sm-40 width-xs-100" | <div class="box-list"><div class="inline-block-sm min-width-sm-70 min-width-xs-70 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-elettro-dark, var(--c-sconosciuto-dark)), var(--c-elettro, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Elettro|Elettro]]</div></div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>Nessuna
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>Nessuna
+|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center"
 | class="min-width-sm-20" data-sort-value="0373" | [[File:Minim0373.png|Salamence|40px|link=Salamence]]
 | class="text-black min-width-sm-40 min-width-xs-80" | [[Salamence]]
-| class="min-width-xl-20 width-sm-40 width-xs-100" style="padding: 1ex 0.8ex;" | <div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-drago-dark, var(--c-sconosciuto-dark)), var(--c-drago, var(--c-sconosciuto)); padding: 0 0.5ex; height: 50%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Drago|Drago]]</div><div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-volante-dark, var(--c-sconosciuto-dark)), var(--c-volante, var(--c-sconosciuto)); padding: 0 0.5ex; height: 50%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Volante|Volante]]</div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>Nessuna
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Arroganza]]
-|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center" style="margin-top: 0.5rem;"
+| class="min-width-xl-20 width-sm-40 width-xs-100" | <div class="box-list"><div class="inline-block-sm min-width-sm-70 min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-drago-dark, var(--c-sconosciuto-dark)), var(--c-drago, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Drago|Drago]]</div><div class="inline-block-sm min-width-sm-70 min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-volante-dark, var(--c-sconosciuto-dark)), var(--c-volante, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Volante|Volante]]</div></div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>Nessuna
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Arroganza]]
+|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center"
 | class="min-width-sm-20" data-sort-value="0397" | [[File:Minim0397.png|Staravia|40px|link=Staravia]]
 | class="text-black min-width-sm-40 min-width-xs-80" | [[Staravia]]
-| class="min-width-xl-20 width-sm-40 width-xs-100" style="padding: 1ex 0.8ex;" | <div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-normale-dark, var(--c-sconosciuto-dark)), var(--c-normale, var(--c-sconosciuto)); padding: 0 0.5ex; height: 50%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Normale|Normale]]</div><div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-volante-dark, var(--c-sconosciuto-dark)), var(--c-volante, var(--c-sconosciuto)); padding: 0 0.5ex; height: 50%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Volante|Volante]]</div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>Nessuna
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Temerarietà]]
-|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center" style="margin-top: 0.5rem;"
+| class="min-width-xl-20 width-sm-40 width-xs-100" | <div class="box-list"><div class="inline-block-sm min-width-sm-70 min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-normale-dark, var(--c-sconosciuto-dark)), var(--c-normale, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Normale|Normale]]</div><div class="inline-block-sm min-width-sm-70 min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-volante-dark, var(--c-sconosciuto-dark)), var(--c-volante, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Volante|Volante]]</div></div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>Nessuna
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Temerarietà]]
+|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center"
 | class="min-width-sm-20" data-sort-value="0398" | [[File:Minim0398.png|Staraptor|40px|link=Staraptor]]
 | class="text-black min-width-sm-40 min-width-xs-80" | [[Staraptor]]
-| class="min-width-xl-20 width-sm-40 width-xs-100" style="padding: 1ex 0.8ex;" | <div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-normale-dark, var(--c-sconosciuto-dark)), var(--c-normale, var(--c-sconosciuto)); padding: 0 0.5ex; height: 50%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Normale|Normale]]</div><div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-volante-dark, var(--c-sconosciuto-dark)), var(--c-volante, var(--c-sconosciuto)); padding: 0 0.5ex; height: 50%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Volante|Volante]]</div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>Nessuna
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Temerarietà]]
-|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center" style="margin-top: 0.5rem;"
+| class="min-width-xl-20 width-sm-40 width-xs-100" | <div class="box-list"><div class="inline-block-sm min-width-sm-70 min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-normale-dark, var(--c-sconosciuto-dark)), var(--c-normale, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Normale|Normale]]</div><div class="inline-block-sm min-width-sm-70 min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-volante-dark, var(--c-sconosciuto-dark)), var(--c-volante, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Volante|Volante]]</div></div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>Nessuna
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Temerarietà]]
+|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center"
 | class="min-width-sm-20" data-sort-value="0403" | [[File:Minim0403.png|Shinx|40px|link=Shinx]]
 | class="text-black min-width-sm-40 min-width-xs-80" | [[Shinx]]
-| class="min-width-xl-20 width-sm-40 width-xs-100" style="padding: 1ex 0.8ex;" | <div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-70 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-elettro-dark, var(--c-sconosciuto-dark)), var(--c-elettro, var(--c-sconosciuto)); padding: 0 0.5ex; height: 100%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Elettro|Elettro]]</div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Antagonismo]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>[[Prepotenza]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Dentistretti]]
-|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center" style="margin-top: 0.5rem;"
+| class="min-width-xl-20 width-sm-40 width-xs-100" | <div class="box-list"><div class="inline-block-sm min-width-sm-70 min-width-xs-70 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-elettro-dark, var(--c-sconosciuto-dark)), var(--c-elettro, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Elettro|Elettro]]</div></div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Antagonismo]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>[[Prepotenza]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Dentistretti]]
+|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center"
 | class="min-width-sm-20" data-sort-value="0404" | [[File:Minim0404.png|Luxio|40px|link=Luxio]]
 | class="text-black min-width-sm-40 min-width-xs-80" | [[Luxio]]
-| class="min-width-xl-20 width-sm-40 width-xs-100" style="padding: 1ex 0.8ex;" | <div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-70 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-elettro-dark, var(--c-sconosciuto-dark)), var(--c-elettro, var(--c-sconosciuto)); padding: 0 0.5ex; height: 100%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Elettro|Elettro]]</div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Antagonismo]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>[[Prepotenza]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Dentistretti]]
-|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center" style="margin-top: 0.5rem;"
+| class="min-width-xl-20 width-sm-40 width-xs-100" | <div class="box-list"><div class="inline-block-sm min-width-sm-70 min-width-xs-70 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-elettro-dark, var(--c-sconosciuto-dark)), var(--c-elettro, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Elettro|Elettro]]</div></div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Antagonismo]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>[[Prepotenza]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Dentistretti]]
+|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center"
 | class="min-width-sm-20" data-sort-value="0405" | [[File:Minim0405.png|Luxray|40px|link=Luxray]]
 | class="text-black min-width-sm-40 min-width-xs-80" | [[Luxray]]
-| class="min-width-xl-20 width-sm-40 width-xs-100" style="padding: 1ex 0.8ex;" | <div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-70 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-elettro-dark, var(--c-sconosciuto-dark)), var(--c-elettro, var(--c-sconosciuto)); padding: 0 0.5ex; height: 100%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Elettro|Elettro]]</div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Antagonismo]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>[[Prepotenza]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Dentistretti]]
-|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center" style="margin-top: 0.5rem;"
+| class="min-width-xl-20 width-sm-40 width-xs-100" | <div class="box-list"><div class="inline-block-sm min-width-sm-70 min-width-xs-70 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-elettro-dark, var(--c-sconosciuto-dark)), var(--c-elettro, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Elettro|Elettro]]</div></div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Antagonismo]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>[[Prepotenza]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Dentistretti]]
+|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center"
 | class="min-width-sm-20" data-sort-value="0507" | [[File:Minim0507.png|Herdier|40px|link=Herdier]]
 | class="text-black min-width-sm-40 min-width-xs-80" | [[Herdier]]
-| class="min-width-xl-20 width-sm-40 width-xs-100" style="padding: 1ex 0.8ex;" | <div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-70 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-normale-dark, var(--c-sconosciuto-dark)), var(--c-normale, var(--c-sconosciuto)); padding: 0 0.5ex; height: 100%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Normale|Normale]]</div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>[[Remasabbia]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Nervisaldi]]
-|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center" style="margin-top: 0.5rem;"
+| class="min-width-xl-20 width-sm-40 width-xs-100" | <div class="box-list"><div class="inline-block-sm min-width-sm-70 min-width-xs-70 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-normale-dark, var(--c-sconosciuto-dark)), var(--c-normale, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Normale|Normale]]</div></div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>[[Remasabbia]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Nervisaldi]]
+|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center"
 | class="min-width-sm-20" data-sort-value="0508" | [[File:Minim0508.png|Stoutland|40px|link=Stoutland]]
 | class="text-black min-width-sm-40 min-width-xs-80" | [[Stoutland]]
-| class="min-width-xl-20 width-sm-40 width-xs-100" style="padding: 1ex 0.8ex;" | <div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-70 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-normale-dark, var(--c-sconosciuto-dark)), var(--c-normale, var(--c-sconosciuto)); padding: 0 0.5ex; height: 100%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Normale|Normale]]</div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>[[Remasabbia]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Nervisaldi]]
-|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center" style="margin-top: 0.5rem;"
+| class="min-width-xl-20 width-sm-40 width-xs-100" | <div class="box-list"><div class="inline-block-sm min-width-sm-70 min-width-xs-70 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-normale-dark, var(--c-sconosciuto-dark)), var(--c-normale, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Normale|Normale]]</div></div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>[[Remasabbia]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Nervisaldi]]
+|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center"
 | class="min-width-sm-20" data-sort-value="0551" | [[File:Minim0551.png|Sandile|40px|link=Sandile]]
 | class="text-black min-width-sm-40 min-width-xs-80" | [[Sandile]]
-| class="min-width-xl-20 width-sm-40 width-xs-100" style="padding: 1ex 0.8ex;" | <div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-terra-dark, var(--c-sconosciuto-dark)), var(--c-terra, var(--c-sconosciuto)); padding: 0 0.5ex; height: 50%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Terra|Terra]]</div><div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-buio-dark, var(--c-sconosciuto-dark)), var(--c-buio, var(--c-sconosciuto)); padding: 0 0.5ex; height: 50%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Buio|Buio]]</div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>[[Arroganza]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Grancollera]]
-|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center" style="margin-top: 0.5rem;"
+| class="min-width-xl-20 width-sm-40 width-xs-100" | <div class="box-list"><div class="inline-block-sm min-width-sm-70 min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-terra-dark, var(--c-sconosciuto-dark)), var(--c-terra, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Terra|Terra]]</div><div class="inline-block-sm min-width-sm-70 min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-buio-dark, var(--c-sconosciuto-dark)), var(--c-buio, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Buio|Buio]]</div></div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>[[Arroganza]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Grancollera]]
+|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center"
 | class="min-width-sm-20" data-sort-value="0552" | [[File:Minim0552.png|Krokorok|40px|link=Krokorok]]
 | class="text-black min-width-sm-40 min-width-xs-80" | [[Krokorok]]
-| class="min-width-xl-20 width-sm-40 width-xs-100" style="padding: 1ex 0.8ex;" | <div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-terra-dark, var(--c-sconosciuto-dark)), var(--c-terra, var(--c-sconosciuto)); padding: 0 0.5ex; height: 50%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Terra|Terra]]</div><div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-buio-dark, var(--c-sconosciuto-dark)), var(--c-buio, var(--c-sconosciuto)); padding: 0 0.5ex; height: 50%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Buio|Buio]]</div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>[[Arroganza]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Grancollera]]
-|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center" style="margin-top: 0.5rem;"
+| class="min-width-xl-20 width-sm-40 width-xs-100" | <div class="box-list"><div class="inline-block-sm min-width-sm-70 min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-terra-dark, var(--c-sconosciuto-dark)), var(--c-terra, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Terra|Terra]]</div><div class="inline-block-sm min-width-sm-70 min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-buio-dark, var(--c-sconosciuto-dark)), var(--c-buio, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Buio|Buio]]</div></div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>[[Arroganza]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Grancollera]]
+|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center"
 | class="min-width-sm-20" data-sort-value="0553" | [[File:Minim0553.png|Krookodile|40px|link=Krookodile]]
 | class="text-black min-width-sm-40 min-width-xs-80" | [[Krookodile]]
-| class="min-width-xl-20 width-sm-40 width-xs-100" style="padding: 1ex 0.8ex;" | <div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-terra-dark, var(--c-sconosciuto-dark)), var(--c-terra, var(--c-sconosciuto)); padding: 0 0.5ex; height: 50%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Terra|Terra]]</div><div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-buio-dark, var(--c-sconosciuto-dark)), var(--c-buio, var(--c-sconosciuto)); padding: 0 0.5ex; height: 50%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Buio|Buio]]</div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>[[Arroganza]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Grancollera]]
-|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center" style="margin-top: 0.5rem;"
+| class="min-width-xl-20 width-sm-40 width-xs-100" | <div class="box-list"><div class="inline-block-sm min-width-sm-70 min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-terra-dark, var(--c-sconosciuto-dark)), var(--c-terra, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Terra|Terra]]</div><div class="inline-block-sm min-width-sm-70 min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-buio-dark, var(--c-sconosciuto-dark)), var(--c-buio, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Buio|Buio]]</div></div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>[[Arroganza]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Grancollera]]
+|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center"
 | class="min-width-sm-20" data-sort-value="0559" | [[File:Minim0559.png|Scraggy|40px|link=Scraggy]]
 | class="text-black min-width-sm-40 min-width-xs-80" | [[Scraggy]]
-| class="min-width-xl-20 width-sm-40 width-xs-100" style="padding: 1ex 0.8ex;" | <div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-buio-dark, var(--c-sconosciuto-dark)), var(--c-buio, var(--c-sconosciuto)); padding: 0 0.5ex; height: 50%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Buio|Buio]]</div><div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-lotta-dark, var(--c-sconosciuto-dark)), var(--c-lotta, var(--c-sconosciuto)); padding: 0 0.5ex; height: 50%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Lotta|Lotta]]</div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Muta]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>[[Arroganza]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Prepotenza]]
-|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center" style="margin-top: 0.5rem;"
+| class="min-width-xl-20 width-sm-40 width-xs-100" | <div class="box-list"><div class="inline-block-sm min-width-sm-70 min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-buio-dark, var(--c-sconosciuto-dark)), var(--c-buio, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Buio|Buio]]</div><div class="inline-block-sm min-width-sm-70 min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-lotta-dark, var(--c-sconosciuto-dark)), var(--c-lotta, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Lotta|Lotta]]</div></div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Muta]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>[[Arroganza]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Prepotenza]]
+|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center"
 | class="min-width-sm-20" data-sort-value="0560" | [[File:Minim0560.png|Scrafty|40px|link=Scrafty]]
 | class="text-black min-width-sm-40 min-width-xs-80" | [[Scrafty]]
-| class="min-width-xl-20 width-sm-40 width-xs-100" style="padding: 1ex 0.8ex;" | <div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-buio-dark, var(--c-sconosciuto-dark)), var(--c-buio, var(--c-sconosciuto)); padding: 0 0.5ex; height: 50%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Buio|Buio]]</div><div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-lotta-dark, var(--c-sconosciuto-dark)), var(--c-lotta, var(--c-sconosciuto)); padding: 0 0.5ex; height: 50%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Lotta|Lotta]]</div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Muta]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>[[Arroganza]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Prepotenza]]
-|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center" style="margin-top: 0.5rem;"
+| class="min-width-xl-20 width-sm-40 width-xs-100" | <div class="box-list"><div class="inline-block-sm min-width-sm-70 min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-buio-dark, var(--c-sconosciuto-dark)), var(--c-buio, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Buio|Buio]]</div><div class="inline-block-sm min-width-sm-70 min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-lotta-dark, var(--c-sconosciuto-dark)), var(--c-lotta, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Lotta|Lotta]]</div></div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Muta]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>[[Arroganza]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Prepotenza]]
+|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center"
 | class="min-width-sm-20" data-sort-value="0560" | [[File:Minim0560M.png|Scrafty|40px|link=Scrafty]]
 | class="text-black min-width-sm-40 min-width-xs-80" | [[Scrafty]]<div class="small-text black-text">[[Megaevoluzione#Scrafty|MegaScrafty]]</div>
-| class="min-width-xl-20 width-sm-40 width-xs-100" style="padding: 1ex 0.8ex;" | <div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-buio-dark, var(--c-sconosciuto-dark)), var(--c-buio, var(--c-sconosciuto)); padding: 0 0.5ex; height: 50%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Buio|Buio]]</div><div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-lotta-dark, var(--c-sconosciuto-dark)), var(--c-lotta, var(--c-sconosciuto)); padding: 0 0.5ex; height: 50%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Lotta|Lotta]]</div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>Nessuna
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>Nessuna
-|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center" style="margin-top: 0.5rem;"
+| class="min-width-xl-20 width-sm-40 width-xs-100" | <div class="box-list"><div class="inline-block-sm min-width-sm-70 min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-buio-dark, var(--c-sconosciuto-dark)), var(--c-buio, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Buio|Buio]]</div><div class="inline-block-sm min-width-sm-70 min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-lotta-dark, var(--c-sconosciuto-dark)), var(--c-lotta, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Lotta|Lotta]]</div></div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>Nessuna
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>Nessuna
+|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center"
 | class="min-width-sm-20" data-sort-value="0645" | [[File:Minim0645T.png|Landorus|40px|link=Landorus]]
 | class="text-black min-width-sm-40 min-width-xs-80" | [[Landorus]]<div class="small-text black-text">[[Landorus/Forme|Forma Totem]]</div>
-| class="min-width-xl-20 width-sm-40 width-xs-100" style="padding: 1ex 0.8ex;" | <div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-terra-dark, var(--c-sconosciuto-dark)), var(--c-terra, var(--c-sconosciuto)); padding: 0 0.5ex; height: 50%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Terra|Terra]]</div><div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-volante-dark, var(--c-sconosciuto-dark)), var(--c-volante, var(--c-sconosciuto)); padding: 0 0.5ex; height: 50%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Volante|Volante]]</div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>Nessuna
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>Nessuna
-|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center" style="margin-top: 0.5rem;"
+| class="min-width-xl-20 width-sm-40 width-xs-100" | <div class="box-list"><div class="inline-block-sm min-width-sm-70 min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-terra-dark, var(--c-sconosciuto-dark)), var(--c-terra, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Terra|Terra]]</div><div class="inline-block-sm min-width-sm-70 min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-volante-dark, var(--c-sconosciuto-dark)), var(--c-volante, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Volante|Volante]]</div></div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>Nessuna
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>Nessuna
+|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center"
 | class="min-width-sm-20" data-sort-value="0725" | [[File:Minim0725.png|Litten|40px|link=Litten]]
 | class="text-black min-width-sm-40 min-width-xs-80" | [[Litten]]
-| class="min-width-xl-20 width-sm-40 width-xs-100" style="padding: 1ex 0.8ex;" | <div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-70 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-fuoco-dark, var(--c-sconosciuto-dark)), var(--c-fuoco, var(--c-sconosciuto)); padding: 0 0.5ex; height: 100%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Fuoco|Fuoco]]</div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Aiutofuoco]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>Nessuna
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Prepotenza]]
-|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center" style="margin-top: 0.5rem;"
+| class="min-width-xl-20 width-sm-40 width-xs-100" | <div class="box-list"><div class="inline-block-sm min-width-sm-70 min-width-xs-70 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-fuoco-dark, var(--c-sconosciuto-dark)), var(--c-fuoco, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Fuoco|Fuoco]]</div></div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Aiutofuoco]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>Nessuna
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Prepotenza]]
+|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center"
 | class="min-width-sm-20" data-sort-value="0726" | [[File:Minim0726.png|Torracat|40px|link=Torracat]]
 | class="text-black min-width-sm-40 min-width-xs-80" | [[Torracat]]
-| class="min-width-xl-20 width-sm-40 width-xs-100" style="padding: 1ex 0.8ex;" | <div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-70 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-fuoco-dark, var(--c-sconosciuto-dark)), var(--c-fuoco, var(--c-sconosciuto)); padding: 0 0.5ex; height: 100%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Fuoco|Fuoco]]</div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Aiutofuoco]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>Nessuna
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Prepotenza]]
-|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center" style="margin-top: 0.5rem;"
+| class="min-width-xl-20 width-sm-40 width-xs-100" | <div class="box-list"><div class="inline-block-sm min-width-sm-70 min-width-xs-70 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-fuoco-dark, var(--c-sconosciuto-dark)), var(--c-fuoco, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Fuoco|Fuoco]]</div></div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Aiutofuoco]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>Nessuna
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Prepotenza]]
+|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center"
 | class="min-width-sm-20" data-sort-value="0727" | [[File:Minim0727.png|Incineroar|40px|link=Incineroar]]
 | class="text-black min-width-sm-40 min-width-xs-80" | [[Incineroar]]
-| class="min-width-xl-20 width-sm-40 width-xs-100" style="padding: 1ex 0.8ex;" | <div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-fuoco-dark, var(--c-sconosciuto-dark)), var(--c-fuoco, var(--c-sconosciuto)); padding: 0 0.5ex; height: 50%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Fuoco|Fuoco]]</div><div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-buio-dark, var(--c-sconosciuto-dark)), var(--c-buio, var(--c-sconosciuto)); padding: 0 0.5ex; height: 50%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Buio|Buio]]</div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Aiutofuoco]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>Nessuna
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Prepotenza]]
-|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center" style="margin-top: 0.5rem;"
+| class="min-width-xl-20 width-sm-40 width-xs-100" | <div class="box-list"><div class="inline-block-sm min-width-sm-70 min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-fuoco-dark, var(--c-sconosciuto-dark)), var(--c-fuoco, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Fuoco|Fuoco]]</div><div class="inline-block-sm min-width-sm-70 min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-buio-dark, var(--c-sconosciuto-dark)), var(--c-buio, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Buio|Buio]]</div></div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Aiutofuoco]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>Nessuna
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Prepotenza]]
+|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center"
 | class="min-width-sm-20" data-sort-value="0899" | [[File:Minim0899.png|Wyrdeer|40px|link=Wyrdeer]]
 | class="text-black min-width-sm-40 min-width-xs-80" | [[Wyrdeer]]
-| class="min-width-xl-20 width-sm-40 width-xs-100" style="padding: 1ex 0.8ex;" | <div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-normale-dark, var(--c-sconosciuto-dark)), var(--c-normale, var(--c-sconosciuto)); padding: 0 0.5ex; height: 50%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Normale|Normale]]</div><div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-psico-dark, var(--c-sconosciuto-dark)), var(--c-psico, var(--c-sconosciuto)); padding: 0 0.5ex; height: 50%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Psico|Psico]]</div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>[[Indagine]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Mangiaerba]]
-|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center" style="margin-top: 0.5rem;"
+| class="min-width-xl-20 width-sm-40 width-xs-100" | <div class="box-list"><div class="inline-block-sm min-width-sm-70 min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-normale-dark, var(--c-sconosciuto-dark)), var(--c-normale, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Normale|Normale]]</div><div class="inline-block-sm min-width-sm-70 min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-psico-dark, var(--c-sconosciuto-dark)), var(--c-psico, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Psico|Psico]]</div></div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>[[Indagine]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Mangiaerba]]
+|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center"
 | class="min-width-sm-20" data-sort-value="0904" | [[File:Minim0904.png|Overqwil|40px|link=Overqwil]]
 | class="text-black min-width-sm-40 min-width-xs-80" | [[Overqwil]]
-| class="min-width-xl-20 width-sm-40 width-xs-100" style="padding: 1ex 0.8ex;" | <div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-buio-dark, var(--c-sconosciuto-dark)), var(--c-buio, var(--c-sconosciuto)); padding: 0 0.5ex; height: 50%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Buio|Buio]]</div><div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-veleno-dark, var(--c-sconosciuto-dark)), var(--c-veleno, var(--c-sconosciuto)); padding: 0 0.5ex; height: 50%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Veleno|Veleno]]</div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Velenopunte]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>[[Nuotovelox]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Prepotenza]]
-|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center" style="margin-top: 0.5rem;"
+| class="min-width-xl-20 width-sm-40 width-xs-100" | <div class="box-list"><div class="inline-block-sm min-width-sm-70 min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-buio-dark, var(--c-sconosciuto-dark)), var(--c-buio, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Buio|Buio]]</div><div class="inline-block-sm min-width-sm-70 min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-veleno-dark, var(--c-sconosciuto-dark)), var(--c-veleno, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Veleno|Veleno]]</div></div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Velenopunte]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>[[Nuotovelox]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Prepotenza]]
+|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center"
 | class="min-width-sm-20" data-sort-value="0931" | [[File:Minim0931.png|Squawkabilly|40px|link=Squawkabilly]]
 | class="text-black min-width-sm-40 min-width-xs-80" | [[Squawkabilly]]<div class="small-text black-text">[[Squawkabilly/Forme|Piume Verdi]]</div>
-| class="min-width-xl-20 width-sm-40 width-xs-100" style="padding: 1ex 0.8ex;" | <div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-normale-dark, var(--c-sconosciuto-dark)), var(--c-normale, var(--c-sconosciuto)); padding: 0 0.5ex; height: 50%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Normale|Normale]]</div><div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-volante-dark, var(--c-sconosciuto-dark)), var(--c-volante, var(--c-sconosciuto)); padding: 0 0.5ex; height: 50%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Volante|Volante]]</div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>[[Tuttafretta]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Dentistretti]]
-|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center" style="margin-top: 0.5rem;"
+| class="min-width-xl-20 width-sm-40 width-xs-100" | <div class="box-list"><div class="inline-block-sm min-width-sm-70 min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-normale-dark, var(--c-sconosciuto-dark)), var(--c-normale, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Normale|Normale]]</div><div class="inline-block-sm min-width-sm-70 min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-volante-dark, var(--c-sconosciuto-dark)), var(--c-volante, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Volante|Volante]]</div></div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>[[Tuttafretta]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Dentistretti]]
+|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center"
 | class="min-width-sm-20" data-sort-value="0931" | [[File:Minim0931A.png|Squawkabilly|40px|link=Squawkabilly]]
 | class="text-black min-width-sm-40 min-width-xs-80" | [[Squawkabilly]]<div class="small-text black-text">[[Squawkabilly/Forme|Piume Azzurre]]</div>
-| class="min-width-xl-20 width-sm-40 width-xs-100" style="padding: 1ex 0.8ex;" | <div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-normale-dark, var(--c-sconosciuto-dark)), var(--c-normale, var(--c-sconosciuto)); padding: 0 0.5ex; height: 50%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Normale|Normale]]</div><div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-volante-dark, var(--c-sconosciuto-dark)), var(--c-volante, var(--c-sconosciuto)); padding: 0 0.5ex; height: 50%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Volante|Volante]]</div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>[[Tuttafretta]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Dentistretti]]
-|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center" style="margin-top: 0.5rem;"
+| class="min-width-xl-20 width-sm-40 width-xs-100" | <div class="box-list"><div class="inline-block-sm min-width-sm-70 min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-normale-dark, var(--c-sconosciuto-dark)), var(--c-normale, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Normale|Normale]]</div><div class="inline-block-sm min-width-sm-70 min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-volante-dark, var(--c-sconosciuto-dark)), var(--c-volante, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Volante|Volante]]</div></div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>[[Tuttafretta]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Dentistretti]]
+|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center"
 | class="min-width-sm-20" data-sort-value="0931" | [[File:Minim0931G.png|Squawkabilly|40px|link=Squawkabilly]]
 | class="text-black min-width-sm-40 min-width-xs-80" | [[Squawkabilly]]<div class="small-text black-text">[[Squawkabilly/Forme|Piume Gialle]]</div>
-| class="min-width-xl-20 width-sm-40 width-xs-100" style="padding: 1ex 0.8ex;" | <div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-normale-dark, var(--c-sconosciuto-dark)), var(--c-normale, var(--c-sconosciuto)); padding: 0 0.5ex; height: 50%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Normale|Normale]]</div><div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-volante-dark, var(--c-sconosciuto-dark)), var(--c-volante, var(--c-sconosciuto)); padding: 0 0.5ex; height: 50%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Volante|Volante]]</div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>[[Tuttafretta]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Forzabruta]]
-|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center" style="margin-top: 0.5rem;"
+| class="min-width-xl-20 width-sm-40 width-xs-100" | <div class="box-list"><div class="inline-block-sm min-width-sm-70 min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-normale-dark, var(--c-sconosciuto-dark)), var(--c-normale, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Normale|Normale]]</div><div class="inline-block-sm min-width-sm-70 min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-volante-dark, var(--c-sconosciuto-dark)), var(--c-volante, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Volante|Volante]]</div></div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>[[Tuttafretta]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Forzabruta]]
+|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center"
 | class="min-width-sm-20" data-sort-value="0931" | [[File:Minim0931B.png|Squawkabilly|40px|link=Squawkabilly]]
 | class="text-black min-width-sm-40 min-width-xs-80" | [[Squawkabilly]]<div class="small-text black-text">[[Squawkabilly/Forme|Piume Bianche]]</div>
-| class="min-width-xl-20 width-sm-40 width-xs-100" style="padding: 1ex 0.8ex;" | <div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-normale-dark, var(--c-sconosciuto-dark)), var(--c-normale, var(--c-sconosciuto)); padding: 0 0.5ex; height: 50%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Normale|Normale]]</div><div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-volante-dark, var(--c-sconosciuto-dark)), var(--c-volante, var(--c-sconosciuto)); padding: 0 0.5ex; height: 50%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Volante|Volante]]</div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>[[Tuttafretta]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Forzabruta]]
-|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center" style="margin-top: 0.5rem;"
+| class="min-width-xl-20 width-sm-40 width-xs-100" | <div class="box-list"><div class="inline-block-sm min-width-sm-70 min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-normale-dark, var(--c-sconosciuto-dark)), var(--c-normale, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Normale|Normale]]</div><div class="inline-block-sm min-width-sm-70 min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-volante-dark, var(--c-sconosciuto-dark)), var(--c-volante, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Volante|Volante]]</div></div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>[[Tuttafretta]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Forzabruta]]
+|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center"
 | class="min-width-sm-20" data-sort-value="0942" | [[File:Minim0942.png|Maschiff|40px|link=Maschiff]]
 | class="text-black min-width-sm-40 min-width-xs-80" | [[Maschiff]]
-| class="min-width-xl-20 width-sm-40 width-xs-100" style="padding: 1ex 0.8ex;" | <div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-70 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-buio-dark, var(--c-sconosciuto-dark)), var(--c-buio, var(--c-sconosciuto)); padding: 0 0.5ex; height: 100%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Buio|Buio]]</div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>[[Fugafacile]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Sorveglianza]]
-|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center" style="margin-top: 0.5rem;"
+| class="min-width-xl-20 width-sm-40 width-xs-100" | <div class="box-list"><div class="inline-block-sm min-width-sm-70 min-width-xs-70 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-buio-dark, var(--c-sconosciuto-dark)), var(--c-buio, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Buio|Buio]]</div></div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>[[Fugafacile]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Sorveglianza]]
+|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center"
 | class="min-width-sm-20" data-sort-value="0943" | [[File:Minim0943.png|Mabosstiff|40px|link=Mabosstiff]]
 | class="text-black min-width-sm-40 min-width-xs-80" | [[Mabosstiff]]
-| class="min-width-xl-20 width-sm-40 width-xs-100" style="padding: 1ex 0.8ex;" | <div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-70 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-buio-dark, var(--c-sconosciuto-dark)), var(--c-buio, var(--c-sconosciuto)); padding: 0 0.5ex; height: 100%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Buio|Buio]]</div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>[[Cane da Guardia]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Sorveglianza]]
+| class="min-width-xl-20 width-sm-40 width-xs-100" | <div class="box-list"><div class="inline-block-sm min-width-sm-70 min-width-xs-70 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-buio-dark, var(--c-sconosciuto-dark)), var(--c-buio, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Buio|Buio]]</div></div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Prepotenza]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>[[Cane da Guardia]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Sorveglianza]]
 |-
-! class="text-left font-small" colspan="6" style="padding: 0.3ex 0.3em;" |
+! class="text-left font-small" colspan="6" |
 * Le abilità in ''corsivo'' sono ottenibili solo in determinate circostanze.
 |}
-{| class="sortable roundy text-center pull-center white-rows bg-gradient" style="border-spacing: 0; padding: 0.3ex; --gradient: var(--c-spettro-light, var(--c-sconosciuto-light)), var(--c-spettro, var(--c-sconosciuto));"
+{| class="std-table sortable pull-center bg-gradient" style="--gradient: var(--c-spettro-light, var(--c-sconosciuto-light)), var(--c-spettro, var(--c-sconosciuto));"
 |- class="hidden-sm text-auto"
-! style="padding-top: 0.5ex; padding-bottom: 0.5ex;" | [[Elenco dei Pokémon secondo il Pokédex Nazionale|#]]
+! [[Elenco dei Pokémon secondo il Pokédex Nazionale|#]]
 ! Pok&eacute;mon
 ! [[Tipo|Tipi]]
 ! Prima abilit&agrave;
 ! Seconda abilit&agrave;
 ! Abilit&agrave; speciale
-|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center" style="margin-top: 0.5rem;"
+|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center"
 | class="min-width-sm-20" data-sort-value="0094" | [[File:Minim0094M.png|Gengar|40px|link=Gengar]]
 | class="text-black min-width-sm-40 min-width-xs-80" | [[Gengar]]<div class="small-text black-text">[[Megaevoluzione#Gengar|MegaGengar]]</div>
-| class="min-width-xl-20 width-sm-40 width-xs-100" style="padding: 1ex 0.8ex;" | <div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-spettro-dark, var(--c-sconosciuto-dark)), var(--c-spettro, var(--c-sconosciuto)); padding: 0 0.5ex; height: 50%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Spettro|Spettro]]</div><div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-veleno-dark, var(--c-sconosciuto-dark)), var(--c-veleno, var(--c-sconosciuto)); padding: 0 0.5ex; height: 50%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Veleno|Veleno]]</div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Pedinombra]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>Nessuna
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>Nessuna
-|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center" style="margin-top: 0.5rem;"
+| class="min-width-xl-20 width-sm-40 width-xs-100" | <div class="box-list"><div class="inline-block-sm min-width-sm-70 min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-spettro-dark, var(--c-sconosciuto-dark)), var(--c-spettro, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Spettro|Spettro]]</div><div class="inline-block-sm min-width-sm-70 min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-veleno-dark, var(--c-sconosciuto-dark)), var(--c-veleno, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Veleno|Veleno]]</div></div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Pedinombra]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>Nessuna
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>Nessuna
+|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center"
 | class="min-width-sm-20" data-sort-value="0202" | [[File:Minim0202.png|Wobbuffet|40px|link=Wobbuffet]]
 | class="text-black min-width-sm-40 min-width-xs-80" | [[Wobbuffet]]
-| class="min-width-xl-20 width-sm-40 width-xs-100" style="padding: 1ex 0.8ex;" | <div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-70 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-psico-dark, var(--c-sconosciuto-dark)), var(--c-psico, var(--c-sconosciuto)); padding: 0 0.5ex; height: 100%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Psico|Psico]]</div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Pedinombra]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>Nessuna
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Telepatia]]
-|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center" style="margin-top: 0.5rem;"
+| class="min-width-xl-20 width-sm-40 width-xs-100" | <div class="box-list"><div class="inline-block-sm min-width-sm-70 min-width-xs-70 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-psico-dark, var(--c-sconosciuto-dark)), var(--c-psico, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Psico|Psico]]</div></div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Pedinombra]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>Nessuna
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Telepatia]]
+|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center"
 | class="min-width-sm-20" data-sort-value="0360" | [[File:Minim0360.png|Wynaut|40px|link=Wynaut]]
 | class="text-black min-width-sm-40 min-width-xs-80" | [[Wynaut]]
-| class="min-width-xl-20 width-sm-40 width-xs-100" style="padding: 1ex 0.8ex;" | <div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-70 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-psico-dark, var(--c-sconosciuto-dark)), var(--c-psico, var(--c-sconosciuto)); padding: 0 0.5ex; height: 100%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Psico|Psico]]</div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Pedinombra]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>Nessuna
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Telepatia]]
-|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center" style="margin-top: 0.5rem;"
+| class="min-width-xl-20 width-sm-40 width-xs-100" | <div class="box-list"><div class="inline-block-sm min-width-sm-70 min-width-xs-70 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-psico-dark, var(--c-sconosciuto-dark)), var(--c-psico, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Psico|Psico]]</div></div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Pedinombra]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>Nessuna
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Telepatia]]
+|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center"
 | class="min-width-sm-20" data-sort-value="0574" | [[File:Minim0574.png|Gothita|40px|link=Gothita]]
 | class="text-black min-width-sm-40 min-width-xs-80" | [[Gothita]]
-| class="min-width-xl-20 width-sm-40 width-xs-100" style="padding: 1ex 0.8ex;" | <div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-70 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-psico-dark, var(--c-sconosciuto-dark)), var(--c-psico, var(--c-sconosciuto)); padding: 0 0.5ex; height: 100%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Psico|Psico]]</div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Indagine]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Seconda abilit&agrave;</div><div>Nessuna<sup>V</sup></div><div>[[Tenacia]]<sup>VI-IX</sup></div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Pedinombra]]
-|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center" style="margin-top: 0.5rem;"
+| class="min-width-xl-20 width-sm-40 width-xs-100" | <div class="box-list"><div class="inline-block-sm min-width-sm-70 min-width-xs-70 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-psico-dark, var(--c-sconosciuto-dark)), var(--c-psico, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Psico|Psico]]</div></div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Indagine]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Seconda abilit&agrave;</div><div>Nessuna<sup>V</sup></div><div>[[Tenacia]]<sup>VI-IX</sup></div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Pedinombra]]
+|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center"
 | class="min-width-sm-20" data-sort-value="0575" | [[File:Minim0575.png|Gothorita|40px|link=Gothorita]]
 | class="text-black min-width-sm-40 min-width-xs-80" | [[Gothorita]]
-| class="min-width-xl-20 width-sm-40 width-xs-100" style="padding: 1ex 0.8ex;" | <div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-70 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-psico-dark, var(--c-sconosciuto-dark)), var(--c-psico, var(--c-sconosciuto)); padding: 0 0.5ex; height: 100%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Psico|Psico]]</div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Indagine]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Seconda abilit&agrave;</div><div>Nessuna<sup>V</sup></div><div>[[Tenacia]]<sup>VI-IX</sup></div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Pedinombra]]
-|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center" style="margin-top: 0.5rem;"
+| class="min-width-xl-20 width-sm-40 width-xs-100" | <div class="box-list"><div class="inline-block-sm min-width-sm-70 min-width-xs-70 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-psico-dark, var(--c-sconosciuto-dark)), var(--c-psico, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Psico|Psico]]</div></div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Indagine]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Seconda abilit&agrave;</div><div>Nessuna<sup>V</sup></div><div>[[Tenacia]]<sup>VI-IX</sup></div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Pedinombra]]
+|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center"
 | class="min-width-sm-20" data-sort-value="0576" | [[File:Minim0576.png|Gothitelle|40px|link=Gothitelle]]
 | class="text-black min-width-sm-40 min-width-xs-80" | [[Gothitelle]]
-| class="min-width-xl-20 width-sm-40 width-xs-100" style="padding: 1ex 0.8ex;" | <div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-70 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-psico-dark, var(--c-sconosciuto-dark)), var(--c-psico, var(--c-sconosciuto)); padding: 0 0.5ex; height: 100%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Psico|Psico]]</div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Indagine]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Seconda abilit&agrave;</div><div>Nessuna<sup>V</sup></div><div>[[Tenacia]]<sup>VI-IX</sup></div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Pedinombra]]
-|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center" style="margin-top: 0.5rem;"
+| class="min-width-xl-20 width-sm-40 width-xs-100" | <div class="box-list"><div class="inline-block-sm min-width-sm-70 min-width-xs-70 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-psico-dark, var(--c-sconosciuto-dark)), var(--c-psico, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Psico|Psico]]</div></div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Indagine]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Seconda abilit&agrave;</div><div>Nessuna<sup>V</sup></div><div>[[Tenacia]]<sup>VI-IX</sup></div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Pedinombra]]
+|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center"
 | class="min-width-sm-20" data-sort-value="0607" | [[File:Minim0607.png|Litwick|40px|link=Litwick]]
 | class="text-black min-width-sm-40 min-width-xs-80" | [[Litwick]]
-| class="min-width-xl-20 width-sm-40 width-xs-100" style="padding: 1ex 0.8ex;" | <div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-spettro-dark, var(--c-sconosciuto-dark)), var(--c-spettro, var(--c-sconosciuto)); padding: 0 0.5ex; height: 50%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Spettro|Spettro]]</div><div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-fuoco-dark, var(--c-sconosciuto-dark)), var(--c-fuoco, var(--c-sconosciuto)); padding: 0 0.5ex; height: 50%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Fuoco|Fuoco]]</div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Fuocardore]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>[[Corpodifuoco]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Abilit&agrave; speciali</div><div>[[Pedinombra]]<sup>V</sup></div><div>[[Intrapasso]]<sup>VI-IX</sup></div>
-|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center" style="margin-top: 0.5rem;"
+| class="min-width-xl-20 width-sm-40 width-xs-100" | <div class="box-list"><div class="inline-block-sm min-width-sm-70 min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-spettro-dark, var(--c-sconosciuto-dark)), var(--c-spettro, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Spettro|Spettro]]</div><div class="inline-block-sm min-width-sm-70 min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-fuoco-dark, var(--c-sconosciuto-dark)), var(--c-fuoco, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Fuoco|Fuoco]]</div></div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Fuocardore]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>[[Corpodifuoco]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Abilit&agrave; speciali</div><div>[[Pedinombra]]<sup>V</sup></div><div>[[Intrapasso]]<sup>VI-IX</sup></div>
+|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center"
 | class="min-width-sm-20" data-sort-value="0608" | [[File:Minim0608.png|Lampent|40px|link=Lampent]]
 | class="text-black min-width-sm-40 min-width-xs-80" | [[Lampent]]
-| class="min-width-xl-20 width-sm-40 width-xs-100" style="padding: 1ex 0.8ex;" | <div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-spettro-dark, var(--c-sconosciuto-dark)), var(--c-spettro, var(--c-sconosciuto)); padding: 0 0.5ex; height: 50%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Spettro|Spettro]]</div><div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-fuoco-dark, var(--c-sconosciuto-dark)), var(--c-fuoco, var(--c-sconosciuto)); padding: 0 0.5ex; height: 50%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Fuoco|Fuoco]]</div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Fuocardore]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>[[Corpodifuoco]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Abilit&agrave; speciali</div><div>[[Pedinombra]]<sup>V</sup></div><div>[[Intrapasso]]<sup>VI-IX</sup></div>
-|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center" style="margin-top: 0.5rem;"
+| class="min-width-xl-20 width-sm-40 width-xs-100" | <div class="box-list"><div class="inline-block-sm min-width-sm-70 min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-spettro-dark, var(--c-sconosciuto-dark)), var(--c-spettro, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Spettro|Spettro]]</div><div class="inline-block-sm min-width-sm-70 min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-fuoco-dark, var(--c-sconosciuto-dark)), var(--c-fuoco, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Fuoco|Fuoco]]</div></div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Fuocardore]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>[[Corpodifuoco]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Abilit&agrave; speciali</div><div>[[Pedinombra]]<sup>V</sup></div><div>[[Intrapasso]]<sup>VI-IX</sup></div>
+|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center"
 | class="min-width-sm-20" data-sort-value="0609" | [[File:Minim0609.png|Chandelure|40px|link=Chandelure]]
 | class="text-black min-width-sm-40 min-width-xs-80" | [[Chandelure]]
-| class="min-width-xl-20 width-sm-40 width-xs-100" style="padding: 1ex 0.8ex;" | <div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-spettro-dark, var(--c-sconosciuto-dark)), var(--c-spettro, var(--c-sconosciuto)); padding: 0 0.5ex; height: 50%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Spettro|Spettro]]</div><div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-fuoco-dark, var(--c-sconosciuto-dark)), var(--c-fuoco, var(--c-sconosciuto)); padding: 0 0.5ex; height: 50%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Fuoco|Fuoco]]</div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Fuocardore]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>[[Corpodifuoco]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Abilit&agrave; speciali</div><div>[[Pedinombra]]<sup>V</sup></div><div>[[Intrapasso]]<sup>VI-IX</sup></div>
+| class="min-width-xl-20 width-sm-40 width-xs-100" | <div class="box-list"><div class="inline-block-sm min-width-sm-70 min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-spettro-dark, var(--c-sconosciuto-dark)), var(--c-spettro, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Spettro|Spettro]]</div><div class="inline-block-sm min-width-sm-70 min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-fuoco-dark, var(--c-sconosciuto-dark)), var(--c-fuoco, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Fuoco|Fuoco]]</div></div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Fuocardore]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>[[Corpodifuoco]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Abilit&agrave; speciali</div><div>[[Pedinombra]]<sup>V</sup></div><div>[[Intrapasso]]<sup>VI-IX</sup></div>
 |-
-! class="text-left font-small" colspan="6" style="padding: 0.3ex 0.3em;" |
+! class="text-left font-small" colspan="6" |
 * Le abilità in ''corsivo'' sono ottenibili solo in determinate circostanze.
 |}
-{| class="sortable roundy text-center pull-center white-rows bg-gradient" style="border-spacing: 0; padding: 0.3ex; --gradient: var(--c-terra-light, var(--c-sconosciuto-light)), var(--c-terra, var(--c-sconosciuto));"
+{| class="std-table sortable pull-center bg-gradient" style="--gradient: var(--c-terra-light, var(--c-sconosciuto-light)), var(--c-terra, var(--c-sconosciuto));"
 |- class="hidden-sm text-auto"
-! style="padding-top: 0.5ex; padding-bottom: 0.5ex;" | [[Elenco dei Pokémon secondo il Pokédex Nazionale|#]]
+! [[Elenco dei Pokémon secondo il Pokédex Nazionale|#]]
 ! Pok&eacute;mon
 ! [[Tipo|Tipi]]
 ! Prima abilit&agrave;
 ! Seconda abilit&agrave;
 ! Abilit&agrave; speciale
-|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center" style="margin-top: 0.5rem;"
+|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center"
 | class="min-width-sm-20" data-sort-value="0718" | [[File:Minim0718D.png|Zygarde|40px|link=Zygarde]]
 | class="text-black min-width-sm-40 min-width-xs-80" | [[Zygarde]]<div class="small-text black-text">[[Zygarde/Forme|Forma 10%]]</div>
-| class="min-width-xl-20 width-sm-40 width-xs-100" style="padding: 1ex 0.8ex;" | <div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-drago-dark, var(--c-sconosciuto-dark)), var(--c-drago, var(--c-sconosciuto)); padding: 0 0.5ex; height: 50%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Drago|Drago]]</div><div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-terra-dark, var(--c-sconosciuto-dark)), var(--c-terra, var(--c-sconosciuto)); padding: 0 0.5ex; height: 50%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Terra|Terra]]</div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Frangiaura]]<div>''[[Sciamefusione]]''</div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>Nessuna
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>Nessuna
-|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center" style="margin-top: 0.5rem;"
+| class="min-width-xl-20 width-sm-40 width-xs-100" | <div class="box-list"><div class="inline-block-sm min-width-sm-70 min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-drago-dark, var(--c-sconosciuto-dark)), var(--c-drago, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Drago|Drago]]</div><div class="inline-block-sm min-width-sm-70 min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-terra-dark, var(--c-sconosciuto-dark)), var(--c-terra, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Terra|Terra]]</div></div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Frangiaura]]<div>''[[Sciamefusione]]''</div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>Nessuna
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>Nessuna
+|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center"
 | class="min-width-sm-20" data-sort-value="0718" | [[File:Minim0718.png|Zygarde|40px|link=Zygarde]]
 | class="text-black min-width-sm-40 min-width-xs-80" | [[Zygarde]]<div class="small-text black-text">[[Zygarde/Forme|Forma 50%]]</div>
-| class="min-width-xl-20 width-sm-40 width-xs-100" style="padding: 1ex 0.8ex;" | <div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-drago-dark, var(--c-sconosciuto-dark)), var(--c-drago, var(--c-sconosciuto)); padding: 0 0.5ex; height: 50%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Drago|Drago]]</div><div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-terra-dark, var(--c-sconosciuto-dark)), var(--c-terra, var(--c-sconosciuto)); padding: 0 0.5ex; height: 50%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Terra|Terra]]</div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Frangiaura]]<div>''[[Sciamefusione]]''</div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>Nessuna
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>Nessuna
+| class="min-width-xl-20 width-sm-40 width-xs-100" | <div class="box-list"><div class="inline-block-sm min-width-sm-70 min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-drago-dark, var(--c-sconosciuto-dark)), var(--c-drago, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Drago|Drago]]</div><div class="inline-block-sm min-width-sm-70 min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-terra-dark, var(--c-sconosciuto-dark)), var(--c-terra, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Terra|Terra]]</div></div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Frangiaura]]<div>''[[Sciamefusione]]''</div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>Nessuna
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>Nessuna
 |-
-! class="text-left font-small" colspan="6" style="padding: 0.3ex 0.3em;" |
+! class="text-left font-small" colspan="6" |
 * Le abilità in ''corsivo'' sono ottenibili solo in determinate circostanze.
 |}
-{| class="sortable roundy text-center pull-center white-rows bg-gradient" style="border-spacing: 0; padding: 0.3ex; --gradient: var(--c-acqua-light, var(--c-sconosciuto-light)), var(--c-acqua, var(--c-sconosciuto));"
+{| class="std-table sortable pull-center bg-gradient" style="--gradient: var(--c-acqua-light, var(--c-sconosciuto-light)), var(--c-acqua, var(--c-sconosciuto));"
 |- class="hidden-sm text-auto"
-! style="padding-top: 0.5ex; padding-bottom: 0.5ex;" | [[Elenco dei Pokémon secondo il Pokédex Nazionale|#]]
+! [[Elenco dei Pokémon secondo il Pokédex Nazionale|#]]
 ! Pok&eacute;mon
 ! [[Tipo|Tipi]]
 ! Prima abilit&agrave;
 ! Seconda abilit&agrave;
 ! Abilit&agrave; speciale
-|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center" style="margin-top: 0.5rem;"
+|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center"
 | class="min-width-sm-20" data-sort-value="0658" | [[File:Minim0658.png|Greninja|40px|link=Greninja]]
 | class="text-black min-width-sm-40 min-width-xs-80" | [[Greninja]]
-| class="min-width-xl-20 width-sm-40 width-xs-100" style="padding: 1ex 0.8ex;" | <div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-acqua-dark, var(--c-sconosciuto-dark)), var(--c-acqua, var(--c-sconosciuto)); padding: 0 0.5ex; height: 50%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Acqua|Acqua]]</div><div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-buio-dark, var(--c-sconosciuto-dark)), var(--c-buio, var(--c-sconosciuto)); padding: 0 0.5ex; height: 50%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Buio|Buio]]</div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Acquaiuto]]<div>''[[Morfosintonia]]''</div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>Nessuna
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Mutatipo]]
-|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center" style="margin-top: 0.5rem;"
+| class="min-width-xl-20 width-sm-40 width-xs-100" | <div class="box-list"><div class="inline-block-sm min-width-sm-70 min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-acqua-dark, var(--c-sconosciuto-dark)), var(--c-acqua, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Acqua|Acqua]]</div><div class="inline-block-sm min-width-sm-70 min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-buio-dark, var(--c-sconosciuto-dark)), var(--c-buio, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Buio|Buio]]</div></div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Acquaiuto]]<div>''[[Morfosintonia]]''</div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>Nessuna
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>[[Mutatipo]]
+|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center"
 | class="min-width-sm-20" data-sort-value="0658" | [[File:Minim0658A.png|Greninja|40px|link=Greninja]]
 | class="text-black min-width-sm-40 min-width-xs-80" | [[Greninja]]<div class="small-text black-text">[[Greninja/Forme|Forma Ash]]</div>
-| class="min-width-xl-20 width-sm-40 width-xs-100" style="padding: 1ex 0.8ex;" | <div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-acqua-dark, var(--c-sconosciuto-dark)), var(--c-acqua, var(--c-sconosciuto)); padding: 0 0.5ex; height: 50%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Acqua|Acqua]]</div><div class="inline-block-sm min-width-sm-70 inline-block-xs min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-buio-dark, var(--c-sconosciuto-dark)), var(--c-buio, var(--c-sconosciuto)); padding: 0 0.5ex; height: 50%; margin-bottom: 0.2ex; margin-left: 0.2ex; font-size: 90%;">[[Buio|Buio]]</div>
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Morfosintonia]]
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>Nessuna
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>Nessuna
+| class="min-width-xl-20 width-sm-40 width-xs-100" | <div class="box-list"><div class="inline-block-sm min-width-sm-70 min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-acqua-dark, var(--c-sconosciuto-dark)), var(--c-acqua, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Acqua|Acqua]]</div><div class="inline-block-sm min-width-sm-70 min-width-xs-35 roundy-5 text-center bg-gradient text-auto" style="--gradient: var(--c-buio-dark, var(--c-sconosciuto-dark)), var(--c-buio, var(--c-sconosciuto)); font-size: 90%; padding: 0 0.5ex;">[[Buio|Buio]]</div></div>
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Prima abilit&agrave;</div>[[Morfosintonia]]
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>Nessuna
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>Nessuna
 |-
-! class="text-left font-small" colspan="6" style="padding: 0.3ex 0.3em;" |
+! class="text-left font-small" colspan="6" |
 * Le abilità in ''corsivo'' sono ottenibili solo in determinate circostanze.
 |}
