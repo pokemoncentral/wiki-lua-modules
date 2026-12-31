@@ -65,7 +65,7 @@ ml.strings = {
 	BOOLYES = '✔',
 
 	HEADERBASE = [=[
-{| class="roundy text-center white-rows roundy-footer bg-gradient" style="${bg} border-spacing: 0; padding: 0.3ex;"
+{| class="roundy std-table roundy-footer bg-gradient" style="${bg} border-spacing: 0; padding: 0.3ex;"
 ! class="roundytl hidden-xs" rowspan="${rs}" | #
 ! rowspan="${rs}" colspan="2" | Pokémon
 ! class="hidden-sm" rowspan="${rs}" | Tipo

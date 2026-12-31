@@ -1,4 +1,4 @@
-{| class="white-rows text-center bg-gradient text-auto" style="--gradient: var(--c-elettro-light, var(--c-sconosciuto-light)), var(--c-elettro, var(--c-sconosciuto));"
+{| class="std-table bg-gradient text-auto" style="--gradient: var(--c-elettro-light, var(--c-sconosciuto-light)), var(--c-elettro, var(--c-sconosciuto));"
 |-
 ! class="hidden-xs" rowspan="2" | #
 ! rowspan="2" | Pokémon
@@ -178,7 +178,7 @@
 * Le mosse segnate al livello "Evo" possono essere apprese al momento dell'evoluzione.
 * Le mosse segnate al livello "R" possono essere apprese solo tramite Ricordamosse.
 |}
-{| class="white-rows text-center bg-gradient text-auto" style="--gradient: var(--c-buio-light, var(--c-sconosciuto-light)), var(--c-buio, var(--c-sconosciuto));"
+{| class="std-table bg-gradient text-auto" style="--gradient: var(--c-buio-light, var(--c-sconosciuto-light)), var(--c-buio, var(--c-sconosciuto));"
 |-
 ! class="hidden-xs" rowspan="2" | #
 ! rowspan="2" | Pokémon
@@ -241,7 +241,7 @@
 * I Pokémon in '''grassetto''' sono quelli che ricevono il [[bonus di tipo]] dalla mossa.
 * I Pokémon in ''corsivo'' sono quelli con evoluzioni o [[Differenze di forma|forme alternative]] che ricevono il bonus di tipo.
 |}
-{| class="white-rows text-center bg-gradient text-auto" style="--gradient: var(--c-ghiaccio-light, var(--c-sconosciuto-light)), var(--c-ghiaccio, var(--c-sconosciuto));"
+{| class="std-table bg-gradient text-auto" style="--gradient: var(--c-ghiaccio-light, var(--c-sconosciuto-light)), var(--c-ghiaccio, var(--c-sconosciuto));"
 |-
 ! class="hidden-xs" rowspan="2" | #
 ! rowspan="2" | Pokémon
@@ -369,7 +369,7 @@
 * I Pokémon in '''grassetto''' sono quelli che ricevono il [[bonus di tipo]] dalla mossa.
 * I Pokémon in ''corsivo'' sono quelli con evoluzioni o [[Differenze di forma|forme alternative]] che ricevono il bonus di tipo.
 |}
-{| class="white-rows text-center bg-gradient text-auto" style="--gradient: var(--c-drago-light, var(--c-sconosciuto-light)), var(--c-drago, var(--c-sconosciuto));"
+{| class="std-table bg-gradient text-auto" style="--gradient: var(--c-drago-light, var(--c-sconosciuto-light)), var(--c-drago, var(--c-sconosciuto));"
 |-
 ! class="hidden-xs" rowspan="2" | #
 ! rowspan="2" | Pokémon
@@ -500,7 +500,7 @@
 * I Pokémon in '''grassetto''' sono quelli che ricevono il [[bonus di tipo]] dalla mossa.
 * I Pokémon in ''corsivo'' sono quelli con evoluzioni o [[Differenze di forma|forme alternative]] che ricevono il bonus di tipo.
 |}
-{| class="white-rows text-center bg-gradient text-auto" style="--gradient: var(--c-volante-light, var(--c-sconosciuto-light)), var(--c-volante, var(--c-sconosciuto));"
+{| class="std-table bg-gradient text-auto" style="--gradient: var(--c-volante-light, var(--c-sconosciuto-light)), var(--c-volante, var(--c-sconosciuto));"
 |-
 ! class="hidden-xs" rowspan="1" | #
 ! rowspan="1" | Pokémon
@@ -551,7 +551,7 @@
 * I Pokémon in '''grassetto''' sono quelli che ricevono il [[bonus di tipo]] dalla mossa.
 * I Pokémon in ''corsivo'' sono quelli con evoluzioni o [[Differenze di forma|forme alternative]] che ricevono il bonus di tipo.
 |}
-{| class="white-rows text-center bg-gradient text-auto" style="--gradient: var(--c-normale-light, var(--c-sconosciuto-light)), var(--c-normale, var(--c-sconosciuto));"
+{| class="std-table bg-gradient text-auto" style="--gradient: var(--c-normale-light, var(--c-sconosciuto-light)), var(--c-normale, var(--c-sconosciuto));"
 |-
 ! class="hidden-xs" rowspan="1" | #
 ! rowspan="1" | Pokémon
@@ -574,7 +574,7 @@
 * I Pokémon in '''grassetto''' sono quelli che ricevono il [[bonus di tipo]] dalla mossa.
 * I Pokémon in ''corsivo'' sono quelli con evoluzioni o [[Differenze di forma|forme alternative]] che ricevono il bonus di tipo.
 |}
-{| class="white-rows text-center bg-gradient text-auto" style="--gradient: var(--c-veleno-light, var(--c-sconosciuto-light)), var(--c-veleno, var(--c-sconosciuto));"
+{| class="std-table bg-gradient text-auto" style="--gradient: var(--c-veleno-light, var(--c-sconosciuto-light)), var(--c-veleno, var(--c-sconosciuto));"
 |-
 ! class="hidden-xs" rowspan="2" | #
 ! rowspan="2" | Pokémon

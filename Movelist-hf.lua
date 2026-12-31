@@ -21,7 +21,7 @@ local mtdata = require("Machines-data")
 
 j.strings = {
     HEADERBASE = [=[
-{| class="white-rows text-center bg-gradient text-auto" style="${bg}"
+{| class="std-table bg-gradient text-auto" style="${bg}"
 |-
 ! class="hidden-xs" rowspan="${rs}" | #
 ! rowspan="${rs}" | Pokémon
