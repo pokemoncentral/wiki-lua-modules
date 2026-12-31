@@ -287,15 +287,15 @@ local function header(pars, kind)
     return txt.interp(
         [=[
 <div class="text-center max-width-xl-100">
-<div class="roundy text-center inline-block max-width-xl-100 bg-gradient text-auto" style="${bg} padding: 0.2em;">
-<div class="flex-row-center-around flex-wrap" style="padding: 0.5ex;">
+<div class="roundy text-center inline-block max-width-xl-100 bg-gradient text-auto" style="${bg} padding: 0;">
+<div class="flex-row-center-around flex-wrap" style="padding: var(--space);">
 <div><span class="big-font"><span class="big-font">'''${gentitle}&nbsp;generazione'''</span></span></div>
-<div class="text-center" style="font-weight: bold; padding: 0.5ex;">
-<div class="small-font" style="margin-top: 0.5ex;">Altre&nbsp;generazioni:</div>
+<div class="text-center" style="font-weight: bold; padding: var(--space);">
+<div class="small-font" style="margin-top: var(--space);">Altre&nbsp;generazioni:</div>
 <div>${links}</div>
 </div>
 </div>
-<div style="overflow-x: auto; margin: 0 0.3ex;">
+<div style="overflow-x: auto;">
 {| class="std-table pull-center width-xl-100 bg-gradient" style="${bg} margin-top: 0; border-radius: 0;"
 |- class="text-center"
 ${low_row}]=],
@@ -317,7 +317,7 @@ local function footer(pars, kind)
     return txt.interp(
         [=[
 |}</div>
-<div class="text-left small-font" style="line-height: 1em; padding: 0 0.5ex 1ex;">
+<div class="text-left small-font" style="line-height: 1em; padding: 0 var(--space) calc(var(--space) * 2);">
 ${kindrows}
 *Il '''grassetto''' indica una mossa che ha il [[bonus di tipo]] quando viene usata da un ${poke}.
 *Il ''corsivo'' indica una mossa che ha il bonus di tipo solo quando viene usata da un${form} di ${poke}.${last}
@@ -347,10 +347,10 @@ d.levelhLGPE = function(frame)
     return txt.interp(
         [=[
 <div class="text-center max-width-xl-100">
-<div class="roundy text-center inline-block max-width-xl-100 bg-gradient text-auto" style="${bg} padding: 0.2em;">
-<div class="flex-row-center-around flex-wrap" style="padding: 0.5ex;"><div class="big-font"><span class="big-font">'''Settima&nbsp;generazione: [[Pokémon: Let's Go, Pikachu! e Let's Go, Eevee!|LGPE]]'''</span></div>
+<div class="roundy text-center inline-block max-width-xl-100 bg-gradient text-auto" style="${bg} padding: 0;">
+<div class="flex-row-center-around flex-wrap" style="padding: var(--space);"><div class="big-font"><span class="big-font">'''Settima&nbsp;generazione: [[Pokémon: Let's Go, Pikachu! e Let's Go, Eevee!|LGPE]]'''</span></div>
 </div>
-<div style="overflow-x: auto; margin: 0 0.3ex;">
+<div style="overflow-x: auto;">
 {| class="std-table pull-center width-xl-100 bg-gradient" style="${bg} margin-top: 0; border-radius: 0;"
 |- class="text-center"
 ! colspan="2" | [[Livello|Lv.]]
@@ -376,15 +376,15 @@ d.levelhLPA = function(frame)
     return txt.interp(
         [=[
 <div class="text-center max-width-xl-100">
-<div class="roundy text-center inline-block max-width-xl-100 bg-gradient text-auto" style="${bg} padding: 0.2em;">
-<div class="flex-row-center-around flex-wrap" style="padding: 0.5ex;">
+<div class="roundy text-center inline-block max-width-xl-100 bg-gradient text-auto" style="${bg} padding: 0;">
+<div class="flex-row-center-around flex-wrap" style="padding: var(--space);">
 <div class="big-font"><span class="big-font">'''Ottava&nbsp;generazione: [[Leggende Pokémon: Arceus|LPA]]'''</span></div>
-<div class="text-center" style="font-weight: bold; padding: 0.5ex;">
-<div class="small-font" style="margin-top: 0.5ex;">Altre&nbsp;generazioni:</div>
+<div class="text-center" style="font-weight: bold; padding: var(--space);">
+<div class="small-font" style="margin-top: var(--space);">Altre&nbsp;generazioni:</div>
 <div>${links}</div>
 </div>
 </div>
-<div style="overflow-x: auto; margin: 0 0.3ex;">
+<div style="overflow-x: auto;">
 {| class="std-table pull-center width-xl-100 bg-gradient" style="${bg} margin-top: 0; border-radius: 0;"
 |- class="text-center"
 ! colspan="2" | [[Livello|Lv.]]
@@ -423,10 +423,10 @@ d.tmhLGPE = function(frame)
     return txt.interp(
         [=[
 <div class="text-center max-width-xl-100">
-<div class="roundy text-center inline-block max-width-xl-100 bg-gradient text-auto" style="${bg} padding: 0.2em;">
-<div class="flex-row-center-around flex-wrap" style="padding: 0.5ex;"><div class="big-font"><span class="big-font">'''Settima&nbsp;generazione: [[Pokémon: Let's Go, Pikachu! e Let's Go, Eevee!|LGPE]]'''</span></div>
+<div class="roundy text-center inline-block max-width-xl-100 bg-gradient text-auto" style="${bg} padding: 0;">
+<div class="flex-row-center-around flex-wrap" style="padding: var(--space);"><div class="big-font"><span class="big-font">'''Settima&nbsp;generazione: [[Pokémon: Let's Go, Pikachu! e Let's Go, Eevee!|LGPE]]'''</span></div>
 </div>
-<div style="overflow-x: auto; margin: 0 0.3ex;">
+<div style="overflow-x: auto;">
 {| class="std-table pull-center width-xl-100 bg-gradient" style="${bg} margin-top: 0; border-radius: 0;"
 |- class="text-center"
 ! [[MT]]
@@ -467,15 +467,15 @@ d.tutorhLPA = function(frame)
     return txt.interp(
         [=[
 <div class="text-center max-width-xl-100">
-<div class="roundy text-center inline-block max-width-xl-100 bg-gradient text-auto" style="${bg} padding: 0.2em;">
-<div class="flex-row-center-around flex-wrap" style="padding: 0.5ex;">
+<div class="roundy text-center inline-block max-width-xl-100 bg-gradient text-auto" style="${bg} padding: 0;">
+<div class="flex-row-center-around flex-wrap" style="padding: var(--space);">
 <div class="big-font"><span class="big-font">'''Ottava&nbsp;generazione: [[Leggende Pokémon: Arceus|LPA]]'''</span></div>
-<div class="text-center" style="font-weight: bold; padding: 0.5ex;">
-<div class="small-font" style="margin-top: 0.5ex;">Altre&nbsp;generazioni:</div>
+<div class="text-center" style="font-weight: bold; padding: var(--space);">
+<div class="small-font" style="margin-top: var(--space);">Altre&nbsp;generazioni:</div>
 <div>${links}</div>
 </div>
 </div>
-<div style="overflow-x: auto; margin: 0 0.3ex;">
+<div style="overflow-x: auto;">
 {| class="std-table pull-center width-xl-100 bg-gradient" style="${bg} margin-top: 0; border-radius: 0;"
 |- class="text-center"
 ! colspan = "1" | &nbsp;[[Videogiochi Pokémon|Gioco]]&nbsp;
@@ -536,7 +536,7 @@ d.levelfLPA = function(frame)
     return txt.interp(
         [=[
 |}</div>
-<div class="text-left small-font" style="line-height: 1em; padding: 0 0.5ex 1ex;">
+<div class="text-left small-font" style="line-height: 1em; padding: 0 var(--space) calc(var(--space) * 2);">
 ${kindrows}
 *Il '''grassetto''' indica una mossa che ha il [[bonus di tipo]] quando viene usata da un ${poke}.
 *Il ''corsivo'' indica una mossa che ha il bonus di tipo solo quando viene usata da un'evoluzione o una [[Differenze di forma|forma alternativa]] di ${poke}
@@ -586,7 +586,7 @@ d.tutorfLPA = function(frame)
     return txt.interp(
         [=[
 |}</div>
-<div class="text-left small-font" style="line-height: 1em; padding: 0 0.5ex 1ex;">
+<div class="text-left small-font" style="line-height: 1em; padding: 0 var(--space) calc(var(--space) * 2);">
 ${kindrows}
 *Il '''grassetto''' indica una mossa che ha il [[bonus di tipo]] quando viene usata da un ${poke}.
 *Il ''corsivo'' indica una mossa che ha il bonus di tipo solo quando viene usata da un'evoluzione o una [[Differenze di forma|forma alternativa]] di ${poke}
@@ -627,7 +627,7 @@ d.alltm = function(frame)
     return txt.interp(
         [=[
 <div class="mw-collapsible mw-collapsed">
-<div class="text-center" style="margin-bottom: 0.5ex;">'''${poke} può imparare qualsiasi ${movekind} in ${gen} generazione.'''</div>
+<div class="text-center" style="margin-bottom: var(--space);">'''${poke} può imparare qualsiasi ${movekind} in ${gen} generazione.'''</div>
 <div class="mw-collapsible-content">]=],
         {
             poke = p[1] or "Questo Pokémon",

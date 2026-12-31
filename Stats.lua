@@ -61,12 +61,12 @@ local strings = {
 ${box}
 </div>]],
 
-    boxStats = [=[{| class="bg-gradient text-auto roundy text-center${align}${width}" style="border-spacing: 0 0.3ex; padding: 0.3ex 0.5ex; font-weight: bolder; ${bg}"
-! colspan="2" ${rs}style="padding: 0.3ex 0.8ex;" | Statistiche base${values}
+    boxStats = [=[{| class="bg-gradient text-auto roundy text-center${align}${width}" style="border-spacing: 0 calc(var(--space) / 2); padding: var(--space); --cell: calc(var(--space) / 2) calc(var(--space) * 1.5); font-weight: bolder; ${bg}"
+! colspan="2" ${rs}style="padding: var(--cell);" | Statistiche base${values}
 ${stats}
 |-
-| style="padding: 0.3ex 0.8ex;" | Totale
-| class="text-left" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex;" | ${total}${footer}
+| style="padding: var(--cell);" | Totale
+| class="text-left" style="padding: var(--cell); padding-left: calc(var(--space) * 3);" | ${total}${footer}
 |}]=],
 
     catSpecToBoth = "[[Categoria:Pokémon la cui statistica Speciali è diventata sia Attacco Speciale che Difesa Speciale|${display}]]",
@@ -91,15 +91,15 @@ ${stats}
 
     headerValues = [=[
 
-! colspan="3" class="min-width-xl-30 hidden-xs" style="padding: 0.3ex 0.8ex;" | Valori
+! colspan="3" class="min-width-xl-30 hidden-xs" style="padding: var(--cell);" | Valori
 |-
-! class="hidden-xs" style="width: 0.1ex; padding: 0;" | &nbsp;
-! class="hidden-xs text-small" style="padding: 0.3ex 0.8ex;" | Lv. 50
-! class="hidden-xs text-small" style="padding: 0.3ex 0.8ex;" | Lv. 100]=],
+! class="hidden-xs" style="width: var(--space); padding: 0;" |
+! class="hidden-xs text-small" style="padding: var(--cell);" | Lv. 50
+! class="hidden-xs text-small" style="padding: var(--cell);" | Lv. 100]=],
 
     oldValueFooter = [=[
 
-* La statistica <span class="bg" style="--bg: ${stat_color}; padding: 0 0.3ex;">${stat}</span> di questo Pokémon ${when} era pari a '''${old_value}'''.]=],
+* La statistica <span class="bg" style="--bg: ${stat_color}; padding: 0 calc(var(--space) / 2);">${stat}</span> di questo Pokémon ${when} era pari a '''${old_value}'''.]=],
 
     singleGenFooter = [=[in [[${gen} generazione]]]=],
     beforeGenFooter = [=[prima della [[${gen} generazione]]]=],
@@ -113,15 +113,15 @@ ${stats}
 
     statBounds = [=[
 
-| class="hidden-xs" | &nbsp;
-| class="${rleft}text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: ${bg};" | ${min50}—${max50}
-| class="${rright}text-small hidden-xs bg text-auto" style="padding: 0.3ex 0.8ex; white-space: nowrap; --bg: ${bg};" | ${min100}—${max100}]=],
+| class="hidden-xs" style="padding: 0;" |
+| class="${rleft}text-small hidden-xs bg text-auto" style="padding: var(--cell); white-space: nowrap; --bg: ${bg};" | ${min50}—${max50}
+| class="${rright}text-small hidden-xs bg text-auto" style="padding: var(--cell); white-space: nowrap; --bg: ${bg};" | ${min100}—${max100}]=],
 
     statRow = [=[|-
-| class="${rleft}bg" style="width: 5.5em; padding: 0.3ex 0.8ex; --bg: ${light};" | [[Statistiche#${link}|<span class="text-color" style="--text: ${normale};">${stat}</span>]]
-| class="${rright}bg" style="padding: 0.3ex 0.8ex 0.3ex 1.8ex; min-width: 9em; --bg: ${light};" | ${statBar}${bounds}]=],
+| class="${rleft}bg" style="width: 5.5em; padding: var(--cell); --bg: ${light};" | [[Statistiche#${link}|<span class="text-color" style="--text: ${normale};">${stat}</span>]]
+| class="${rright}bg" style="padding: var(--cell); padding-left: calc(var(--space) * 3); min-width: 9em; --bg: ${light};" | ${statBar}${bounds}]=],
 
-    totalLink = [=[<div class="flex flex-nowrap flex-row flex-main-start flex-items-center">${tot}<span class="text-small text-center" style="margin-left: 2ex;">[[:Categoria:Pokémon con statistiche base totali di ${tot}|Altri Pokémon con questo totale]]</span></div>]=],
+    totalLink = [=[<div class="flex flex-nowrap flex-row flex-main-start flex-items-center">${tot}<span class="text-small text-center" style="margin-left: calc(var(--space) * 3);">[[:Categoria:Pokémon con statistiche base totali di ${tot}|Altri Pokémon con questo totale]]</span></div>]=],
 }
 
 --[[
