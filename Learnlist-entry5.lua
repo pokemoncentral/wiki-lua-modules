@@ -52,7 +52,7 @@ z.tm = function(frame)
     return txt.interp(
         table.concat({
             [=[|-
-| style="padding: 0.1em 0.3em;" | <span class="hidden-xs">[[File:${img} ${tipo} Sprite Zaino.png]]</span>[[${p1}|<span class="text-black">${p1}</span>]]${games}]=],
+| <span class="hidden-xs">[[File:${img} ${tipo} Sprite Zaino.png]]</span>[[${p1}|<span class="text-black">${p1}</span>]]${games}]=],
             lib.categoryentry(
                 p[9] or "",
                 p[2] or "Purogelo",
@@ -82,7 +82,7 @@ z.breed = function(frame)
     return txt.interp(
         table.concat({
             [=[|-
-| style="padding: 0.1em 0.3em;" | ${fathers}]=],
+| ${fathers}]=],
             lib.categoryentry(
                 p[8] or "",
                 p[2] or "Lanciafiamme",
@@ -153,7 +153,7 @@ z.event = function(frame)
     return txt.interp(
         table.concat({
             [[|-
-| style="padding: 0.1em 0.3em;" | ${p1}${p10}]],
+| ${p1}${p10}]],
             lib.categoryentry(
                 p[9] or "",
                 p[2] or "Bora",

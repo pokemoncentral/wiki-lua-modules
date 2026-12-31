@@ -64,12 +64,12 @@ end
 local rightColumns = function(moveData, pokeTypes, relatedTypes, nameNotes)
     return string.interp(
         [=[
-| class="text-black" style="padding: 0.1em 0.3em;" | ${stab}[[${name}]]${stab}${nameNotes}
-| class="height-100" style="padding: 0.8ex 0.3ex;" | ${type}
-| class="height-100" style="padding: 0.8ex 0.3ex;" | ${category}
-| style="padding: 0.1em 0.3em;" | ${power}
-| style="padding: 0.1em 0.3em;" | ${recharge}
-| style="padding: 0.1em 0.3em;" | ${range}]=],
+| class="text-black" | ${stab}[[${name}]]${stab}${nameNotes}
+| class="height-100" | ${type}
+| class="height-100" | ${category}
+| ${power}
+| ${recharge}
+| ${range}]=],
         {
             name = moveData.name,
             stab = computeSTAB(moveData, pokeTypes, relatedTypes),
@@ -87,8 +87,8 @@ local levelEntry = function(level, plusLevel, moveName, pokeTypes, relatedTypes)
     return string.interp(
         [=[
 |-
-| class="text-black" style="padding: 0.1em 0.3em;" | ${level}
-| class="text-black" style="padding: 0.1em 0.3em;" | ${plusLevel}
+| class="text-black" | ${level}
+| class="text-black" | ${plusLevel}
 ${rightColumns}]=],
         {
             level = level,
@@ -120,8 +120,8 @@ l.level = function(frame)
 <div>${links}</div>
 </div>
 </div>
-<div style="overflow-x: auto; margin: 0 0.3ex;">
-{| class="white-rows max-width-xl-100 width-xl-100 no-border-spacing" style="margin-top: 0; background: transparent;"
+<div class="bg-white" style="overflow-x: auto; margin: 0 0.3ex;">
+{| class="std-table width-xl-100 bg-gradient" style="${bg} margin-top: 0; border-radius: 0;"
 |- class="text-center"
 ! colspan="2" | [[Livello]]
 ! rowspan="2" | [[Mossa]]
@@ -164,7 +164,7 @@ local tmEntry = function(tm, moveName, isAlphaPlus, pokeTypes, relatedTypes)
     return string.interp(
         [=[
 |-
-| class="text-black" style="padding: 0.1em 0.3em;" | [[File:MT_${type}_VI_Sprite_Zaino.png]] [[${tm}]]
+| class="text-black" | [[File:MT_${type}_VI_Sprite_Zaino.png]] [[${tm}]]
 ${rightColumns}]=],
         {
             tm = tm,
@@ -203,8 +203,8 @@ l.tm = function(frame)
 <div>${links}</div>
 </div>
 </div>
-<div style="overflow-x: auto; margin: 0 0.3ex;">
-{| class="white-rows max-width-xl-100 width-xl-100 no-border-spacing" style="margin-top: 0; background: transparent;"
+<div class="bg-white" style="overflow-x: auto; margin: 0 0.3ex;">
+{| class="std-table width-xl-100 bg-gradient" style="${bg} margin-top: 0; border-radius: 0;"
 |- class="text-center"
 ! [[MT]]
 ! [[Mossa]]
@@ -245,7 +245,7 @@ local eventEntry = function(event, moveName, pokeTypes, relatedTypes)
     return string.interp(
         [=[
 |-
-| style="padding: 0.1em 0.3em;" | ${event}
+| ${event}
 ${rightColumns}]=],
         {
             event = event,
@@ -276,8 +276,8 @@ l.event = function(frame)
 <div>${links}</div>
 </div>
 </div>
-<div style="overflow-x: auto; margin: 0 0.3ex;">
-{| class="white-rows max-width-xl-100 width-xl-100 no-border-spacing" style="margin-top: 0; background: transparent;"
+<div class="bg-white" style="overflow-x: auto; margin: 0 0.3ex;">
+{| class="std-table width-xl-100 bg-gradient" style="${bg} margin-top: 0; border-radius: 0;"
 |- class="text-center"
 ! Evento
 ! [[Mossa]]

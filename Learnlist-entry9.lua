@@ -46,7 +46,7 @@ local entryGen = 9 -- This is a constant
 
 local strings = {
     TMENTRYCELL = [=[|-
-| class="black-text" style="padding: 0.1em 0.3em;" | ${content} ]=],
+| class="black-text" | ${content} ]=],
     TMIMGLINK = [=[<span class="hidden-xs">[[File:${kind} ${tipo} VIII Sprite Zaino.png]]</span>[[${kind}${num}]]]=],
     TMSLASH = [[&nbsp;/&nbsp;]],
     BREEDENTRY = "|-",

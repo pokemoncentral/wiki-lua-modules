@@ -101,10 +101,10 @@ k.Entry.__tostring = function(this)
     return txt.interp(
         [=[| class="min-width-sm-20" data-sort-value="${ndex}" | ${static}
 | class="text-black min-width-sm-40 min-width-xs-80" | [[${name}]]${form}
-| class="min-width-xl-20 width-sm-40 width-xs-100" style="padding: 1ex 0.8ex;" | ${types}
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Prima abilit&agrave;</div>${abil1}${abilEv}
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>${abil2}
-| class="text-black min-width-sm-33" style="padding: 0.3ex;" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>${abild}]=],
+| class="min-width-xl-20 width-sm-40 width-xs-100" | ${types}
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Prima abilit&agrave;</div>${abil1}${abilEv}
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Seconda abilit&agrave;</div>${abil2}
+| class="text-black min-width-sm-33" | <div class="visible-sm text-small">Abilit&agrave; speciali</div>${abild}]=],
         {
             ndex = this.ndex and txt.ff(this.ndex) or "???",
             static = ms.staticLua({
@@ -133,9 +133,9 @@ k.headers = {}
 -- Wikicode for list header: it takes the color name
 k.headers.makeHeader = function(color)
     return txt.interp(
-        [=[{| class="sortable roundy text-center pull-center white-rows bg-gradient" style="border-spacing: 0; padding: 0.3ex; ${bg}"
+        [=[{| class="std-table sortable pull-center bg-gradient" style="${bg}"
 |- class="hidden-sm text-auto"
-! style="padding-top: 0.5ex; padding-bottom: 0.5ex;" | [[Elenco dei Pokémon secondo il Pokédex Nazionale|#]]
+! [[Elenco dei Pokémon secondo il Pokédex Nazionale|#]]
 ! Pok&eacute;mon
 ! [[Tipo|Tipi]]
 ! Prima abilit&agrave;
@@ -148,11 +148,11 @@ k.headers.makeHeader = function(color)
 end
 
 k.headers.separator =
-    '|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center" style="margin-top: 0.5rem;"'
+    '|- class="roundy flex-sm flex-row flex-wrap flex-main-stretch flex-items-center"'
 
 k.headers.makeFooter = function()
     return [=[|-
-! class="text-left font-small" colspan="6" style="padding: 0.3ex 0.3em;" |
+! class="text-left font-small" colspan="6" |
 * Le abilità in ''corsivo'' sono ottenibili solo in determinate circostanze.
 |}]=]
 end

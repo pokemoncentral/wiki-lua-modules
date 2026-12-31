@@ -140,8 +140,8 @@ g.Entry.__tostring = function(this)
     return txt.interp(
         [=[| class="min-width-xs-20" | ${ndex}
 | class="min-width-xs-20" | ${static}
-| class="min-width-xs-60" style="padding: 0 0.5em;" | [[${name}]]${form}
-| class="min-width-xl-${typesWidth} width-xs-100" style="padding: 1ex 0.8ex; height: 100%;" | ${types}${groups}]=],
+| class="min-width-xs-60" | [[${name}]]${form}
+| class="min-width-xl-${typesWidth} width-xs-100" style="height: 100%;" | ${types}${groups}]=],
         {
             ndex = this.ndex and txt.ff(this.ndex) or "???",
             static = ms.staticLua({
@@ -229,9 +229,9 @@ to print the correct amount of group columns.
 --]]
 local makeHeader = function(group, groupsCount)
     return txt.interp(
-        [=[{| class="roundy-corners sortable pull-center text-center white-rows bg-gradient" style="border-spacing: 0; padding: 0.3ex; ${bg}"
+        [=[{| class="std-table sortable pull-center bg-gradient" style="${bg}"
 |- class="hidden-xs text-auto"
-! style="padding-top: 0.5ex; padding-bottom: 0.5ex; padding-left: 0.5ex;" | [[Elenco dei Pokémon secondo il Pokédex Nazionale|#]]
+! [[Elenco dei Pokémon secondo il Pokédex Nazionale|#]]
 ! class="unsortable" | &nbsp;
 ! [[Pokémon]]
 ! [[Tipo]]
@@ -268,7 +268,7 @@ g.makeGroupTable = function(group, Entry, header, headerGenerator)
                 group,
                 Entry == g.SingleGroupEntry and 1 or 2
             ),
-            separator = '|- class="roundy flex-xs flex-wrap flex-main-center flex-items-center" style="margin: 0.5rem 0; height: 100%;"',
+            separator = '|- class="roundy flex-xs flex-wrap flex-main-center flex-items-center" style="height: 100%;"',
         }),
     }, "\n")
 end

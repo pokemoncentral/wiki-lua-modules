@@ -21,17 +21,23 @@ the same structures as arseClasses and parseStyles return.
 local predefs = {
     ['one-box-cell'] = {
         classes = {},
-        styles = {['height'] = '100%', ['padding'] = '1ex 0.8ex'}
+        styles = {}
     },
 
     ['type-cell'] = {
         classes = {},
-        styles = {['padding'] = '1.2ex 0.6ex 1.2ex 0'}
+        styles = {}
     }
 }
 
 -- This table contains utility functions dealing with responsive design.
 local responsive = {}
+
+-- Wraps boxes in the list that spaces them: one above the other on desktops,
+-- side by side on mobiles.
+local boxList = function(boxes)
+    return table.concat({'<div class="box-list">', boxes, '</div>'})
+end
 
 --[[
 
@@ -59,19 +65,15 @@ Return:
 responsive.twoBoxes = function(box1, box2, bp)
     local boxesCount = box2 and 2 or 1
 
-    local classes = {'inline-block-xs', string.interp('min-width-${bp}-${wd}',
+    local classes = {string.interp('min-width-${bp}-${wd}',
         {bp = bp or 'xs', wd = 70 / boxesCount})}
-    local styles = {['margin-bottom'] = '0.2ex', ['margin-left'] = '0.2ex',
-        ['height'] = 100 / boxesCount .. '%'}
 
-    -- Adding classes and styles to box1.
+    -- Adding classes to box1.
     box1[5] = table.merge(css.parseClasses(box1[5] or {}), classes)
-    box1[6] = table.merge(css.parseStyles(box1[6] or {}), styles)
 
-    -- Adding classes and styles to box2, if defined.
+    -- Adding classes to box2, if defined.
     if box2 then
         box2[5] = table.merge(css.parseClasses(box2[5] or {}), classes)
-        box2[6] = table.merge(css.parseStyles(box2[6] or {}), styles)
     end
 
     return box1, box2
@@ -153,12 +155,12 @@ r.twoBoxesLua = function(box1, box2, bp, concat)
     box1 = box.boxLua(table.unpack(box1))
 
     if not box2 then
-        return box1
+        return boxList(box1)
     end
 
     box2 = box.boxLua(table.unpack(box2))
     if concat then
-        return box1 .. box2
+        return boxList(box1 .. box2)
     end
     return box1, box2
 end

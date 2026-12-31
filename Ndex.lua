@@ -103,12 +103,9 @@ n.Entry.__tostring = function(this)
         ms = ms.staticLua({ msidx }),
         name = this.name,
         form = formtag,
-        types = box.listTipoLua(
-            table.concat(types, ", "),
-            "thin",
-            "width-xl-100",
-            "margin: 0 0.2ex 0.2ex 0;"
-        ),
+        types = '<div class="box-list">'
+            .. box.listTipoLua(table.concat(types, ", "), "thin", "width-xl-100")
+            .. "</div>",
     })
 end
 
@@ -165,12 +162,9 @@ n.manualEntry = function(frame)
         ms = ms.staticLua({ msidx }),
         name = name,
         form = formtag,
-        types = box.listTipoLua(
-            table.concat(types, ", "),
-            "thin",
-            "width-xl-100",
-            "margin: 0 0.2ex 0.2ex 0;"
-        ),
+        types = '<div class="box-list">'
+            .. box.listTipoLua(table.concat(types, ", "), "thin", "width-xl-100")
+            .. "</div>",
     })
 end
 

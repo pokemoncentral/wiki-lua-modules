@@ -70,7 +70,7 @@ end)
 
 -- Strings for printing
 entry.strings = {
-    CELLBOX = [[| class="height-100" style="padding: 0.8ex 0.3ex;${cs}" | <div class="text-center height-100 roundy-5 vert-middle ${class}" style="${bg} padding: 0 0.3ex;">${cnt}</div>]],
+    CELLBOX = [[| class="height-100${cs}" | <div class="text-center height-100 roundy-5 vert-middle ${class}" style="${bg} padding: 0 0.3ex;">${cnt}</div>]],
 }
 
 -- Sorted background colors of tutor cells
@@ -448,10 +448,9 @@ entry.head = function(ndex, args)
     return txt.interp(
         [=[|- class="height-100"
 | class="hidden-xs" | ${num}
-| ${ani}
-| <span class="hidden-xs">${stab}[[${name}]]${stab}${notes}${forml}</span>
-| class="hidden-sm height-100" style="padding: 0.8ex 0.3ex;" | ${types}
-| class="hidden-sm height-100" style="padding: 0.8ex 0.3ex;" | ${groups}
+| <div class="flex flex-row flex-nowrap flex-items-center flex-main-center">${ani}<div class="flex-item-fill hidden-xs">${stab}[[${name}]]${stab}${notes}${forml}</div></div>
+| class="hidden-sm height-100" | ${types}
+| class="hidden-sm height-100" | ${groups}
 ]=],
         {
             num = gen.ndexToString(tonumber(ndexFigures)),

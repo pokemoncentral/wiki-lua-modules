@@ -273,7 +273,7 @@ function p.row(frame)
     local abilityOut = ""
     if ability then
         abilityOut = "\n"
-            .. '| class="width-xl-10 width-md-33" style="padding: 0.2em;" | <div class="visible-md">'
+            .. '| class="width-xl-10 width-md-33" | <div class="visible-md">'
             .. TQ
             .. "[[Abilità]]:"
             .. TQ
@@ -303,8 +303,8 @@ function p.row(frame)
 
     local cell = '<div class="width-xl-100 width-md-50 width-xs-100" style="padding: 0.1em;">'
     local lines = {
-        '|- class="flex-md flex-row flex-wrap flex-main-center flex-items-center roundy" style="margin-top: 0.3em;"',
-        '| class="width-xl-5 width-md-50" style="padding: 0.2em;" data-sort-value="'
+        '|- class="flex-md flex-row flex-wrap flex-main-center flex-items-center roundy"',
+        '| class="width-xl-5 width-md-50" data-sort-value="'
             .. (args[1] or "")
             .. '" | <div class="visible-md">'
             .. TQ
@@ -313,7 +313,7 @@ function p.row(frame)
             .. TQ
             .. "</div>"
             .. arg(args, 1, "000"),
-        '| class="width-xl-10 width-md-50" style="padding: 0.2em;" data-sort-value="'
+        '| class="width-xl-10 width-md-50" data-sort-value="'
             .. (args[2] or "")
             .. '" | '
             .. msCell(
@@ -323,7 +323,7 @@ function p.row(frame)
             ),
         '| class="width-xl-15 width-md-'
             .. (ability and "33" or "50")
-            .. '" style="padding: 0.2em;" data-sort-value="'
+            .. '" data-sort-value="'
             .. (item or "")
             .. '" | <div class="visible-md">'
             .. TQ
@@ -334,7 +334,7 @@ function p.row(frame)
             .. abilityOut,
         '| class="width-xl-10 width-md-'
             .. (ability and "33" or "50")
-            .. '" style="padding: 0.2em;" data-sort-value="'
+            .. '" data-sort-value="'
             .. (args[12] or "")
             .. '" | <div class="visible-md">'
             .. TQ
@@ -342,7 +342,7 @@ function p.row(frame)
             .. TQ
             .. "</div>"
             .. (truthy(args[12]) and args[12] or "&#8212;"),
-        '| class="width-xl-20 width-md-100" style="padding: 0.3em;" | <div class="visible-md">'
+        '| class="width-xl-20 width-md-100" | <div class="visible-md">'
             .. TQ
             .. "[[Mossa|Mosse]]:"
             .. TQ
@@ -355,7 +355,7 @@ function p.row(frame)
         "</div>",
         '| class="width-xl-'
             .. (ability and "30" or "40")
-            .. ' width-md-100" style="padding: 0em;" | <div class="visible-md">'
+            .. ' width-md-100" | <div class="visible-md">'
             .. TQ
             .. (args.stats == "yes" and "[[Statistiche]]" or "[[Punti base]]")
             .. ":"

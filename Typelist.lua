@@ -63,7 +63,7 @@ g.Entry.__tostring = function(this)
     return txt.interp(
         [=[| class="width-xs-20" | ${ndex}
 | class="width-xs-20" | ${static}
-| class="width-xs-60" style="padding: 0.5ex 0.5em;" | [[${name}]]${form}
+| class="width-xs-60" | [[${name}]]${form}
 ${types}]=],
         {
             ndex = gen.ndexToString(this.ndex),
@@ -174,9 +174,9 @@ types, to print the correct amount of type columns.
 --]]
 local makeHeader = function(type, typesCount)
     return txt.interp(
-        [=[{| class="roundy sortable pull-center text-center roundy-footer white-rows bg-gradient text-auto" style="border-spacing: 0; padding: 0.3ex; ${bg}"
+        [=[{| class="std-table sortable pull-center bg-gradient text-auto" style="${bg}"
 |- class="hidden-xs"
-! style="padding-top: 0.5ex; padding-bottom: 0.5ex; padding-left: 0.5ex;" | [[Elenco dei Pokémon secondo il Pokédex Nazionale|#]]
+! [[Elenco dei Pokémon secondo il Pokédex Nazionale|#]]
 ! class="unsortable" | &nbsp;
 ! [[Pokémon]]
 ${types}]=],
@@ -204,7 +204,7 @@ g.makeTypeTable = function(type, Entry, header)
             entryArgs = type,
             makeEntry = Entry.new,
             header = makeHeader(type, Entry == g.MonoTypeEntry and 1 or 2),
-            separator = '|- class="roundy flex-xs flex-row flex-wrap flex-main-center flex-items-center" style="margin: 0.5rem 0;"',
+            separator = '|- class="roundy flex-xs flex-row flex-wrap flex-main-center flex-items-center"',
         }),
     }, "\n")
 end

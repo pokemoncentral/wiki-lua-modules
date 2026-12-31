@@ -54,11 +54,11 @@ local sup = require("Sup-data")
 
 local strings = {
     TMENTRYCELL = [=[|-
-| class="black-text" style="padding: 0.1em 0.3em;" | ${content} ]=],
+| class="black-text" | ${content} ]=],
     TMIMGLINK = [=[<span class="hidden-xs">[[File:${kind} ${tipo} VIII Sprite Zaino.png]]</span>[[${kind}${num}]]]=],
     TMSLASH = [[&nbsp;/&nbsp;]],
-    BREEDENTRY = '|-\n| style="padding: 0.1em 0.3em;" | ${p1}',
-    -- EVENTENTRY = '|-\n| style="padding: 0.1em 0.3em;" | ${p1}${p10}',
+    BREEDENTRY = '|-\n| ${p1}',
+    -- EVENTENTRY = '|-\n| ${p1}${p10}',
 }
 
 -- Compute the displayed STAB from the input.

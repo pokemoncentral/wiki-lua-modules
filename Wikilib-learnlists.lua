@@ -26,7 +26,7 @@ local strings = {
     GAMELEVELCELL = "| ",
     -- Wikicode per gli entrynull
     ENTRYNULL = [[|-
-! class="bg-white" style="padding: 0.1em 0.3em;" colspan="${cs}" | Questo Pokémon non impara nessuna mossa ${ending}.]],
+! class="bg-white" colspan="${cs}" | Questo Pokémon non impara nessuna mossa ${ending}.]],
 }
 
 -- local trimOnly = {'x v zA'}
@@ -370,11 +370,11 @@ lib.basicentry = function(stab, mossa, notes, tipo, pw, acc, pp)
         tipobox = box.boxLua(tipo, tipo, "sconosciuto", "thick")
     end
     return txt.interp(
-        [=[|| style="padding: 0.3em;" class="text-black" | ${stab}${mossa}${stab}${notes}
-| style="padding: 0.8ex 0.3ex; height: 100%;" | ${tipo}
-| style="padding: 0.1em 0.3em;" | ${pw}
-| style="padding: 0.1em 0.3em;" | ${acc}%
-| style="padding: 0.1em 0.3em;" | ${pp}]=],
+        [=[|| class="text-black" | ${stab}${mossa}${stab}${notes}
+| style="height: 100%;" | ${tipo}
+| ${pw}
+| ${acc}%
+| ${pp}]=],
         {
             mossa = mossa == "&nbsp;" and mossa
                 or table.concat({ "[[", mossa, "]]" }),
@@ -405,12 +405,12 @@ lib.categoryentry = function(stab, mossa, notes, tipo, cat, pw, acc, pp)
     return txt.interp(
         [=[
 
-| class="text-black" style="padding: 0.1em 0.3em;" | ${stab}${mossa}${stab}${notes}
-| class="height-100" style="padding: 0.8ex 0.3ex;" | ${tipo}
-| class="height-100" style="padding: 0.8ex 0.3ex;" | ${cat}
-| style="padding: 0.1em 0.3em;" | ${pw}
-| style="padding: 0.1em 0.3em;" | ${acc}%
-| style="padding: 0.1em 0.3em;" | ${pp}]=],
+| class="text-black" | ${stab}${mossa}${stab}${notes}
+| class="height-100" | ${tipo}
+| class="height-100" | ${cat}
+| ${pw}
+| ${acc}%
+| ${pp}]=],
         {
             mossa = mossa == "&nbsp;" and mossa
                 or table.concat({ "[[", mossa, "]]" }),
@@ -435,13 +435,13 @@ a dire virtù, fascino e, se passato, intralcio
 --]]
 lib.contestentry = function(gara, fash, intr)
     return txt.interp(
-        [=[|| style="padding: 0.8ex 0.3ex; height: 100%;" | ${gara}
-| style="padding: 0.1em 0.3em;" | ${fash}${intr}]=],
+        [=[|| style="height: 100%;" | ${gara}
+| ${fash}${intr}]=],
         {
             gara = box.boxLua(gara, gara .. " (gara)", gara, { "thick" }),
             fash = lib.concathearts(fash, false),
             intr = intr and table.concat({
-                ' || style="padding: 0.3em;" | ',
+                ' || ',
                 lib.concathearts(intr, true),
             }) or "",
         }
@@ -562,7 +562,7 @@ lib.tutorgames = function(games)
 				colore del gioco dalla sigla
 			--]]
         local gameData = sig[game[1]][1]
-        local cell = { '| style="padding: 0.8ex 0.5ex;" |' }
+        local cell = { '|' }
 
         if game[2] == "Yes" then
             if gameData.display[2] then
@@ -570,7 +570,7 @@ lib.tutorgames = function(games)
                     cell,
                     txt.interp(
                         [=[
-<div class="text-center roundy-5 bg-gradient text-auto" style="--gradient: ${color1}, ${color2}; padding: 0 0.5ex; margin-bottom: 0.2ex;">[[${gamesLink}|<span style="padding: 0.3em 0;">'''${game1sig}'''</span><span style="padding: 0.3em 0;">'''${game2sig}'''</span>]]</div>]=],
+<div class="text-center roundy-5 bg-gradient text-auto" style="--gradient: ${color1}, ${color2}; padding: 0 0.5ex;">[[${gamesLink}|<span style="padding: 0.3em 0;">'''${game1sig}'''</span><span style="padding: 0.3em 0;">'''${game2sig}'''</span>]]</div>]=],
                         {
                             color1 = css.color(gameData.display[1][2], "dark"),
                             color2 = css.color(gameData.display[2][2], "dark"),
@@ -585,7 +585,7 @@ lib.tutorgames = function(games)
                     cell,
                     txt.interp(
                         [=[
-<div class="text-center roundy-5 bg-gradient text-auto" style="--gradient: ${color1}, ${color2}; padding: 0 0.5ex; margin-bottom: 0.2ex;">[[${gamesLink}|<span style="padding: 0.3em 0;">'''${gamesig}'''</span>]]</div>]=],
+<div class="text-center roundy-5 bg-gradient text-auto" style="--gradient: ${color1}, ${color2}; padding: 0 0.5ex;">[[${gamesLink}|<span style="padding: 0.3em 0;">'''${gamesig}'''</span>]]</div>]=],
                         {
                             color1 = css.color(gameData.display[1][2], "dark"),
                             color2 = css.color(gameData.display[1][2]),
@@ -654,7 +654,7 @@ lib.preevodata = function(pars, gen)
     end
     return txt.interp(
         [=[|-
-| style="padding: 0.1em 0.3em;" | ${ani}${tt}${ani1}${tt1}]=],
+| ${ani}${tt}${ani1}${tt1}]=],
         {
             ani = ms.staticLua({
                 ndex = pars[1] or "000",

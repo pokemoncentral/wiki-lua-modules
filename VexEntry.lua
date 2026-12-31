@@ -78,9 +78,9 @@ v.VexEntry = function(args)
     return txt.interp(
         [=[
 |-
-| style="padding: 0.5em;" | <div class="flex flex-row flex-nowrap flex-items-center"><div class="bg-radial inline-block roundy-full" style="--shape: circle closest-side; ${gradient}">${ms}</div>
+| <div class="flex flex-row flex-nowrap flex-items-center"><div class="bg-radial inline-block roundy-full" style="--shape: circle closest-side; ${gradient}">${ms}</div>
 <span class="flex-item-fill" style="padding-left: 0.3em;">[[${pkmn}]]${formLink}</span></div>
-| style="padding: 0.5em;" | ${abbr1}${abbr2}${abbr3}${abbr4}
+| ${abbr1}${abbr2}${abbr3}${abbr4}
 ]=],
         {
             gradient = css.gradient(pokedata.type1, pokedata.type2),

@@ -21,15 +21,15 @@ local mtdata = require("Machines-data")
 
 j.strings = {
     HEADERBASE = [=[
-{| class="roundy text-center white-rows roundy-footer no-border-spacing bg-gradient text-auto" style="${bg} padding: 0.3em;"
+{| class="white-rows text-center bg-gradient text-auto" style="${bg}"
 |-
-! class="roundytl hidden-xs" rowspan="${rs}" | #
-! rowspan="${rs}" colspan="2" | Pokémon
+! class="hidden-xs" rowspan="${rs}" | #
+! rowspan="${rs}" | Pokémon
 ! class="hidden-sm" rowspan="${rs}" | Tipo
-! class="hidden-sm" style="padding: 0 0.7ex;" rowspan="${rs}" | Gruppo Uova
-! class="roundytr" colspan="${cs}" | ]=],
+! class="hidden-sm" rowspan="${rs}" | Gruppo Uova
+! colspan="${cs}" | ]=],
     HEADERTM = [=[
-! class="roundytop bg text-auto" style="--bg: ${bg}; min-width: 4ex; line-height: 1em; position: sticky; top: 0; z-index: 10;" colspan="${cs}" | [[${genl} generazione|${genr}]]<div class="text-small">${tm}</div>
+! class="roundy-top bg text-auto" style="--bg: ${bg}; min-width: 4ex; line-height: 1em;" colspan="${cs}" | [[${genl} generazione|${genr}]]<div class="text-small">${tm}</div>
 ]=],
 }
 
@@ -81,7 +81,7 @@ local cells = {}
 
 cells.level = function(gen)
     local str =
-        '! class="roundytop bg text-auto" style="--bg: ${bg}; min-width: 4ex; position: sticky; top: 0; z-index: 10;" colspan="${cs}" | [[${genl} generazione|${genr}]]\n'
+        '! class="roundy-top bg text-auto" style="--bg: ${bg}; min-width: 4ex;" colspan="${cs}" | [[${genl} generazione|${genr}]]\n'
     local row = {}
     for a = gen, gendata.latest do
         table.insert(
@@ -101,7 +101,7 @@ end
 
 cells.tm = function(gen, tms)
     local str =
-        '! class="roundytop bg text-auto" style="--bg: ${bg}; min-width: 4ex; line-height: 1em; position: sticky; top: 0; z-index: 10;" colspan="${cs}" | [[${genl} generazione|${genr}]]<div class="text-small">${tm}</div>\n'
+        '! class="roundy-top bg text-auto" style="--bg: ${bg}; min-width: 4ex; line-height: 1em;" colspan="${cs}" | [[${genl} generazione|${genr}]]<div class="text-small">${tm}</div>\n'
     local row = {}
     local l
     for a = gen, gendata.latest do
@@ -125,7 +125,7 @@ end
 
 cells.breed = function(gen)
     local str =
-        '! class="roundytop bg text-auto" style="--bg: ${bg}; min-width: 4ex; position: sticky; top: 0; z-index: 10;" colspan="${cs}" | [[${genl} generazione|${genr}]]\n'
+        '! class="roundy-top bg text-auto" style="--bg: ${bg}; min-width: 4ex;" colspan="${cs}" | [[${genl} generazione|${genr}]]\n'
     local row = {}
     for a = gen, gendata.latest do
         table.insert(
@@ -145,7 +145,7 @@ end
 
 cells.tutor = function(gen, gms)
     local str =
-        '! class="roundytop bg text-auto" style="--bg: ${bg}; min-width: 6ex; position: sticky; top: 0; z-index: 10;" | ${game}\n'
+        '! class="roundy-top bg text-auto" style="--bg: ${bg}; min-width: 6ex;" | ${game}\n'
     local row = {}
     for a in ipairs(gms) do
         if gms[a] == "yes" then
@@ -269,13 +269,13 @@ j.shadowh = function(frame)
     local game = p[1] or "xd"
 
     local colo = txt.interp(
-        '\n! class="roundytop bg text-auto" style="--bg: ${bg}; width: 100px; position: sticky; top: 0; z-index: 10;" | [[Pokémon Colosseum|C]]\n',
+        '\n! class="roundy-top bg text-auto" style="--bg: ${bg}; width: 100px;" | [[Pokémon Colosseum|C]]\n',
         { bg = css.color("colo") }
     )
     return txt.interp(
         [=[${str}Livello
 |-${colo}
-! class="roundytop bg text-auto" style="--bg: ${bg}; width: 100px; position: sticky; top: 0; z-index: 10;" | [[Pokémon XD: Tempesta Oscura|XD]]]=],
+! class="roundy-top bg text-auto" style="--bg: ${bg}; width: 100px;" | [[Pokémon XD: Tempesta Oscura|XD]]]=],
         {
             str = j.headers(
                 "xd",
@@ -305,7 +305,7 @@ end
 
 j.footer = function()
     return foot({
-        cs = 5 + cs.level(1),
+        cs = 4 + cs.level(1),
         last = "",
     })
 end
@@ -314,7 +314,7 @@ end
 
 j.levelf = function()
     return foot({
-        cs = 5 + cs.level(1),
+        cs = 4 + cs.level(1),
         last = [=[
 
 * Le mosse segnate al livello "Evo" possono essere apprese al momento dell'evoluzione.
@@ -326,7 +326,7 @@ end
 
 j.breedf = function()
     return foot({
-        cs = 5 + cs.level(1),
+        cs = 4 + cs.level(1),
         last = [=[
 
 * Premendo su ✔ è possibile vedere i genitori da cui il Pokémon può imparare la mossa.]=],
@@ -341,7 +341,6 @@ j.div = function(frame)
     local genColor = gendata[gen].region
     return txt.interp(
         [=[
-
 |-
 ! class="bg-gradient text-auto" colspan="6" style="${bg}" | [[${genl} generazione|<span class="text-color" style="--text: ${tc}">${genl} generazione</span>]]]=],
         {
@@ -420,7 +419,7 @@ j.alltm = function(frame)
 
     return txt.interp(
         [=[ |-
-! colspan="${cs}" class="text-black bg-white" style="padding: 0 1ex;" | ''Tutti'' i Pokémon che possono apprendere mosse tramite [[MT]]${genderlesspre} possono imparare ${move}${except}.${exceptCategory}]=],
+! colspan="${cs}" class="text-black bg-white" | ''Tutti'' i Pokémon che possono apprendere mosse tramite [[MT]]${genderlesspre} possono imparare ${move}${except}.${exceptCategory}]=],
         {
             cs = cs,
             genderlesspre = genderless and " e hanno un [[sesso]]" or "",
