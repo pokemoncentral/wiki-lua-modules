@@ -41,10 +41,9 @@ end
 -- le tab vanno dentro il riquadro, non sul gradiente dell'infobox
 local box = function(content)
     return table.concat({
-        '<div class="width-xl-100" style="padding: 0.2em;">',
-        '<div class="roundy bg-white text-center" style="padding: 0.5em;">',
+        '<div class="width-xl-100 roundy bg-white text-center">',
         content,
-        "</div></div>",
+        "</div>",
     })
 end
 
@@ -131,7 +130,7 @@ tabs.main = function(frame)
             size,
             "|class=img-fluid]]",
             e.desc and table.concat({
-                '<div class="small-text">',
+                '<div class="small-text box-text">',
                 e.desc,
                 "</div>",
             }) or "",
