@@ -49,19 +49,18 @@ n.Entry = oop.makeClass(lists.PokeLabelledEntry)
 n.Entry.strings = {
     ENTRY = string.gsub(
         [=[
-<div class="width-xl-33 width-md-50 width-sm-100" style="padding: 0.2em;">
-<div class="flex flex-row flex-wrap flex-items-center flex-main-stretch roundy bg-white height-100 vert-middle" style="padding-right: 0.2em; padding-top: 0.1em;"><!--
---><div class="width-xl-15" style="padding: 0.3ex;">#${ndex}</div><!--
+<div class="flex flex-row flex-items-center flex-main-stretch roundy bg-white" style="gap: var(--space); padding: var(--space);"><!--
+--><div class="width-xl-15" style="white-space: nowrap;">#${ndex}</div><!--
 --><div class="width-xl-15">${ms}</div><!--
---><div class="text-center width-xl-30" style="padding: 0.3ex;">[[${name}]]${form}</div><!--
---><div class="width-xl-30" style="padding: 0.3ex;">${types}</div>
-</div></div>]=],
+--><div class="width-xl-30">[[${name}]]${form}</div><!--
+--><div class="width-xl-30">${types}</div>
+</div>]=],
         "<!%-%-\n%-%->",
         ""
     ),
 
     HEADER = [=[
-<div class="bg-gradient roundy pull-center text-center flex flex-row flex-wrap flex-items-stretch flex-main-space-evenly width-xl-100" style="${bg} padding: 0.2em;">]=],
+<div class="box-grid roundy text-center bg-gradient" style="${bg} padding: var(--space);">]=],
 }
 
 n.Entry.new = function(pokedata, name)
