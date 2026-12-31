@@ -36,18 +36,18 @@ local moves = require("Move-data")
 local strings = {
     MAIN_BOX = [=[
 <br class="clear-all" />
-<div class="roundy pull-center text-center mw-collapsible${collapsed} width-xl-55 width-md-75 width-sm-100 bg-gradient" style="${bg} padding: 0.5ex; padding-bottom: 0.01ex;">
-<div class="roundy text-center text-auto" style="font-weight: bold; margin-bottom: 0.5ex;">[[MT]] nelle varie generazioni</div>
-<div class="mw-collapsible-content">${mtGens}
+<div class="roundy pull-center text-center mw-collapsible${collapsed} width-xl-55 width-md-75 width-sm-100 bg-gradient" style="${bg}">
+<div class="text-auto" style="font-weight: bold;">[[MT]] nelle varie generazioni</div>
+<div class="mw-collapsible-content flex flex-column gap">${mtGens}
 </div></div>
 [[Categoria:Mosse Macchina]]]=],
     GEN_BOX = [=[
-<div class="roundy text-center pull-center text-small bg" style="--bg: ${bg}; width: ${wd}; padding: 0.5ex; margin-bottom: 0.5ex;">
+<div class="roundy text-center pull-center text-small flex flex-column gap bg" style="--bg: ${bg}; width: ${wd};">
 ${listmt}${listmn}${listdt}
 </div>]=],
     LIST_BOX = [=[
-<div class="text-black" style="margin-top: 2px; font-weight: bold;">[[${kind}]] di [[${gen} generazione]]</div>
-<div class="${roundy} bg-neutral" style="margin-bottom: 2px; padding: 0px 2px;">${list}</div>
+<div class="text-black" style="font-weight: bold;">[[${kind}]] di [[${gen} generazione]]</div>
+<div class="roundy box-text bg-neutral">${list}</div>
 ]=],
 }
 
@@ -111,20 +111,16 @@ local function MTGen(gen, width)
         gen = gens[gen].ext,
         listmt = txt.interp(strings.LIST_BOX, {
             kind = "MT",
-            roundy = (machines[gen].MN or machines[gen].DT) and ""
-                or "roundybottom",
             list = makeMachinesList(machines[gen].MT, gen),
             gen = gens[gen].ext,
         }),
         listmn = machines[gen].MN and txt.interp(strings.LIST_BOX, {
             kind = "MN",
-            roundy = "roundybottom",
             list = makeMachinesList(machines[gen].MN, gen),
             gen = gens[gen].ext,
         }) or "",
         listdt = machines[gen].DT and txt.interp(strings.LIST_BOX, {
             kind = "DT",
-            roundy = "roundybottom",
             list = makeMachinesList(machines[gen].DT, gen),
             gen = gens[gen].ext,
         }) or "",
@@ -156,7 +152,7 @@ m.MTCompatto = function(frame)
         color = multigen.getGenValue(moveData.type)
         for gen, genMc in ipairs(machines) do
             if tab.deepSearch(genMc, move) then
-                table.insert(gens, MTGen(gen, "auto"))
+                table.insert(gens, MTGen(gen, "100%"))
             end
         end
     else
@@ -164,7 +160,7 @@ m.MTCompatto = function(frame)
         gens = mw.text.split(params[1], "", true)
         table.sort(gens)
         gens = tab.map(gens, function(gen)
-            return MTGen(tonumber(gen), "auto")
+            return MTGen(tonumber(gen), "100%")
         end)
     end
 

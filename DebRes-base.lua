@@ -43,16 +43,16 @@ dr.EffTable = oop.makeClass(list.Labelled)
 dr.EffTable.strings = {
 
     -- Wikicode for the external DebRes box
-    DEBRES_CONTAINER = [[<div class="roundy pull-center text-center overflow-auto width-xl-80 width-md-100 bg-gradient text-auto" style="padding: 0.5ex; padding-bottom: 0.01ex; ${bg}">${effBoxes}${foot}</div>]],
+    DEBRES_CONTAINER = [[<div class="roundy pull-center text-center overflow-auto flex flex-column width-xl-80 width-md-100 bg-gradient text-auto" style="gap: calc(var(--space) * 2); ${bg}">${effBoxes}${foot}</div>]],
 
     -- Wikicode for the beginning of a box (Weaknesses, Resistances, etc)
-    BOX_INIT = [=[<div style="padding: 0.5em 0;"><span class="inline-block align-middle text-center width-xl-30 width-xs-100" style="padding: 0.3em;">'''${text}'''</span><div class="inline-block align-middle width-xl-70 width-xs-100" style="padding: 0;">]=],
+    BOX_INIT = [=[<div class="flex flex-nowrap flex-xs-wrap flex-items-center gap"><div class="width-xl-30 width-xs-100">'''${text}'''</div><div class="flex-item-fill width-xs-100 flex flex-column gap">]=],
 
     -- Wikicode for an effextiveness line
-    BOX_LINE = [=[<div class="flex flex-row flex-wrap flex-items-stretch width-xl-100" style="padding: 0.1em;"><div class="roundy vert-middle width-xl-5 width-md-10 width-xs-100 bg-white" style="padding: 0 0.2em;"><span>${eff}&times;</span></div><div class="text-left text-center-xs width-xl-95 width-md-90 width-xs-100" style="padding-left: 0.2em;">${types}</div></div>]=],
+    BOX_LINE = [=[<div class="flex flex-nowrap flex-xs-wrap gap"><div class="roundy bg-white width-xl-10 width-xs-100 flex flex-items-center flex-main-center">${eff}&times;</div><div class="flex-item-fill width-xs-100 box-list" style="grid-template-columns: repeat(5, 1fr);">${types}</div></div>]=],
 
     -- Wikicode for footer container
-    FOOTER_CONTAINER = [=[<div class="text-left text-small" style="padding: 0.5em 0; margin: 0;">${lines}</div>]=],
+    FOOTER_CONTAINER = [=[<div class="box-text text-left text-small">${lines}</div>]=],
 }
 
 -- All the possible effectiveness values, considering abilities. Therefore,
@@ -77,16 +77,9 @@ dr.EffTable.typeBoxStyles = {
     classes = {
         "roundy",
         "text-center",
-        "inline-block",
-        "width-xl-15",
-        "width-md-20",
-        "width-sm-35",
-        "width-xs-45",
     },
     styles = {
-        ["margin"] = "0.3ex",
-        ["padding"] = "0.3ex 0",
-        ["line-height"] = "3ex",
+        ["flex"] = "0 1 45%", -- on phones, where box-list is a flex row
         ["font-weight"] = "bold",
     },
 }

@@ -46,18 +46,18 @@ Utility strings
 --]]
 
 eb.strings = {
-    BOX_CONTAINER = [=[<div class="text-center"><div class="roundy inline-flex flex-row flex-nowrap flex-items-stretch inline-block-md width-sm-100 bg-gradient text-auto" style="padding: 0.5em; ${background}">${content}</div></div><br style="clear: both;">]=],
-    BOX_CONTAINER_UNRESPONSIVE = [=[<div class="text-center"><div class="roundy inline-flex flex-row flex-nowrap flex-items-center width-sm-100 bg-gradient text-auto" style="padding: 0.5em; ${background}">${content}</div></div><br style="clear: both;">]=],
+    BOX_CONTAINER = [=[<div class="text-center"><div class="roundy inline-flex flex-row flex-nowrap flex-items-stretch inline-block-md width-sm-100 bg-gradient text-auto" style="padding: calc(var(--space) * 2); ${background}">${content}</div></div><br style="clear: both;">]=],
+    BOX_CONTAINER_UNRESPONSIVE = [=[<div class="text-center"><div class="roundy inline-flex flex-row flex-nowrap flex-items-center width-sm-100 bg-gradient text-auto" style="padding: calc(var(--space) * 2); ${background}">${content}</div></div><br style="clear: both;">]=],
 
     ROW_ONE = [=[<div class="vert-middle">${box1}</div>]=],
-    ROW_TWO = [=[<div class="flex-md flex-row flex-nowrap flex-items-center"><div class="width-md-50 vert-middle" style="margin: 0 0.5ex; height: 50%;">${box1}</div><div class="width-md-50 vert-middle" style="margin: 0 0.5ex; height: 50%;">${box2}</div></div>]=],
-    ROW_THREE = [=[<div><div class="grid" style="border-collapse: separate; border-spacing: 0.5ex 0;">${boxes}</div></div>]=],
+    ROW_TWO = [=[<div class="flex-md flex-nowrap flex-items-center" style="gap: calc(var(--space) * 2);"><div class="width-md-50 vert-middle" style="height: 50%;">${box1}</div><div class="width-md-50 vert-middle" style="height: 50%;">${box2}</div></div>]=],
+    ROW_THREE = [=[<div style="display: grid; grid-template-columns: auto auto; align-items: center; gap: calc(var(--space) * 2);">${boxes}</div>]=],
 
-    GRID_ROW = [=[<div><div class="align-middle">${arrow}</div><div class="align-middle">${box}</div></div>]=],
+    GRID_ROW = [=[<div>${arrow}</div><div>${box}</div>]=],
 
-    BOX_POKEMON = [=[<div class="text-center" style="margin: 0.5ex;">${notes}
-<div class="roundy-full inline-block img-fluid white-bg" style="padding: 1ex;"><div class="roundy-full bg-radial" style="padding: 0.5ex; ${background}">${spr}</div></div>
-<div class="small-text" style="padding-top: 0.5ex;">${phase}</div>
+    BOX_POKEMON = [=[<div class="text-center">${notes}
+<div class="roundy-full inline-block img-fluid bg-white" style="padding: calc(var(--space) * 1.5);"><div class="roundy-full bg-radial" style="padding: var(--space); ${background}">${spr}</div></div>
+<div class="small-text">${phase}</div>
 <div>
 <div>[[${name}|${shownName}]]</div>
 <div class="small-text hidden-sm">${type1rect}${type2rect}</div>
@@ -68,9 +68,9 @@ eb.strings = {
     BOX_ARROW_UNRESPONSIVE = [=[${img}<div class="inline-block width-xl-100">${evodesc}${info}</div><div>${desktoparrow}</div>]=],
     BOX_ARROW = [=[${img}<div class="inline-block width-xl-100">${evodesc}${info}</div><div><span class="hidden-md">${desktoparrow}</span><span class="visible-md">${mobilearrow}</span></div>]=],
 
-    SINGLE_ARROW = [=[<div style="margin: 1em 0.5em;">${boxarrow}</div>]=],
-    DOUBLE_ARROW = [=[<div class="inline-block-md"><div class="flex-md flex-row flex-nowrap flex-items-center" style="margin: 1em 0;"><div class="width-md-50" style="padding: 1em;">${boxarrow1}</div><div class="width-md-50" style="padding: 1em;">${boxarrow2}</div></div></div>]=],
-    TRIPLE_ARROW = [=[<div class="flex-md flex-row flex-nowrap flex-items-center"><div class="width-md-30" style="padding: 0.5em; height: 25%;">${boxarrow1}</div><div class="width-md-40 vert-middle" style="height: 50%;"><div>${boxarrow2}</div></div><div class="width-md-30" style="padding: 0.5em; height: 25%;">${boxarrow3}</div></div>]=],
+    SINGLE_ARROW = [=[<div style="margin: calc(var(--space) * 4) calc(var(--space) * 2);">${boxarrow}</div>]=],
+    DOUBLE_ARROW = [=[<div class="inline-block-md"><div class="flex-md flex-row flex-nowrap flex-items-center" style="margin: calc(var(--space) * 4) 0;"><div class="width-md-50" style="padding: calc(var(--space) * 4);">${boxarrow1}</div><div class="width-md-50" style="padding: calc(var(--space) * 4);">${boxarrow2}</div></div></div>]=],
+    TRIPLE_ARROW = [=[<div class="flex-md flex-row flex-nowrap flex-items-center"><div class="width-md-30" style="padding: calc(var(--space) * 2); height: 25%;">${boxarrow1}</div><div class="width-md-40 vert-middle" style="height: 50%;"><div>${boxarrow2}</div></div><div class="width-md-30" style="padding: calc(var(--space) * 2); height: 25%;">${boxarrow3}</div></div>]=],
 
     SMALL_TEXT_NEWLINE = [=[<div class="small-text">${text}</div>]=],
 

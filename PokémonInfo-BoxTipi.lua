@@ -25,8 +25,8 @@ sulle forme che li hanno.
 local TypesBox = oop.makeClass(list.Labelled)
 
 TypesBox.STRINGS = {
-    singleFormBox = '<div class="width-xl-50 text-center" style="box-sizing: border-box; padding: 0.2em;" >${type1}${type2}${forms}</div>',
-    typesBox = '<div class="roundy white-bg flex flex-row flex-wrap flex-main-stretch flex-items-center" style="padding: 0.2em;">',
+    singleFormBox = '<div class="width-xl-50 text-center">${type1}${type2}${forms}</div>',
+    typesBox = '<div class="roundy bg-white flex flex-wrap flex-main-stretch flex-items-center gap">',
 }
 
 -- Table holding forms to ignore (not print)
