@@ -211,7 +211,7 @@ lib.insertnwlns = function(str, linelength, gen, nobox)
                 res,
                 1,
                 txt.interp(
-                    '<div class="roundy-5 mw-collapsible mw-collapsed bg" style="--bg: ${bg}; margin: 0.3em 0;">&nbsp;<div class="mw-collapsible-content">',
+                    '<div class="roundy mw-collapsible mw-collapsed bg" style="--bg: ${bg};">&nbsp;<div class="mw-collapsible-content">',
                     { bg = css.color("background") }
                 )
             )
@@ -221,7 +221,7 @@ lib.insertnwlns = function(str, linelength, gen, nobox)
                 res,
                 1,
                 txt.interp(
-                    '<div class="roundy-5 bg" style="--bg: ${bg}; margin: 0.3em 0;">',
+                    '<div class="roundy bg" style="--bg: ${bg};">',
                     { bg = css.color("background") }
                 )
             )
@@ -246,7 +246,7 @@ lib.toModal = function(str, textDisplay)
     return table.concat({
         '<span class="open-popup-element explain">',
         textDisplay or "✔",
-        '<div class="mfp-hide pull-center max-width-xl-80 roundy bg-white" style="display: table; padding: 0.5em;">',
+        "<div>",
         str,
         "</div></span>",
     })
@@ -406,8 +406,8 @@ lib.categoryentry = function(stab, mossa, notes, tipo, cat, pw, acc, pp)
         [=[
 
 | class="text-black" | ${stab}${mossa}${stab}${notes}
-| class="height-100" | ${tipo}
-| class="height-100" | ${cat}
+| class="height-full" | ${tipo}
+| class="height-full" | ${cat}
 | ${pw}
 | ${acc}%
 | ${pp}]=],
@@ -570,7 +570,7 @@ lib.tutorgames = function(games)
                     cell,
                     txt.interp(
                         [=[
-<div class="text-center roundy-5 bg-gradient text-auto" style="--gradient: ${color1}, ${color2}; padding: 0 0.5ex;">[[${gamesLink}|<span style="padding: 0.3em 0;">'''${game1sig}'''</span><span style="padding: 0.3em 0;">'''${game2sig}'''</span>]]</div>]=],
+<div class="text-center roundy bg-gradient text-auto" style="--gradient: ${color1}, ${color2}; padding: 0 var(--space);">[[${gamesLink}|'''${game1sig}${game2sig}''']]</div>]=],
                         {
                             color1 = css.color(gameData.display[1][2], "dark"),
                             color2 = css.color(gameData.display[2][2], "dark"),
@@ -585,7 +585,7 @@ lib.tutorgames = function(games)
                     cell,
                     txt.interp(
                         [=[
-<div class="text-center roundy-5 bg-gradient text-auto" style="--gradient: ${color1}, ${color2}; padding: 0 0.5ex;">[[${gamesLink}|<span style="padding: 0.3em 0;">'''${gamesig}'''</span>]]</div>]=],
+<div class="text-center roundy bg-gradient text-auto" style="--gradient: ${color1}, ${color2}; padding: 0 var(--space);">[[${gamesLink}|'''${gamesig}''']]</div>]=],
                         {
                             color1 = css.color(gameData.display[1][2], "dark"),
                             color2 = css.color(gameData.display[1][2]),
@@ -601,7 +601,7 @@ lib.tutorgames = function(games)
                     cell,
                     txt.interp(
                         [=[
-[[${gamesLink}|<span class="text-color" style="padding: 0.3em 0; --text: ${game1color};">'''${game1sig}'''</span><span class="text-color" style="padding: 0.3em 0; --text: ${game2color};">'''${game2sig}'''</span>]]]=],
+[[${gamesLink}|<span class="text-color" style="--text: ${game1color};">'''${game1sig}'''</span><span class="text-color" style="--text: ${game2color};">'''${game2sig}'''</span>]]]=],
                         {
                             gamesLink = gameData.link,
                             game1sig = gameData.display[1][1],
@@ -622,7 +622,7 @@ lib.tutorgames = function(games)
                     cell,
                     txt.interp(
                         [=[
-[[${gamesLink}|<span class="text-color" style="padding: 0.3em 0; --text: ${gamecolor};">'''${gamesig}'''</span>]]]=],
+[[${gamesLink}|<span class="text-color" style="--text: ${gamecolor};">'''${gamesig}'''</span>]]]=],
                         {
                             gamesLink = gameData.link,
                             gamesig = gameData.display[1][1],
@@ -788,7 +788,7 @@ on desktop, "Evo" on mobile)
 ---@deprecated use makeLevelText
 lib.makeEvoText = function(t)
     return (t == "Evo" or t == "Evoluzione")
-            and 'Evo<span class="hidden-xs">luzione</span>'
+            and 'Evo<span class="sm:hidden">luzione</span>'
         or t
 end
 
@@ -803,7 +803,7 @@ Pokémon learns a move. Namely, it makes the following things:
 --]]
 lib.makeLevelText = function(t)
     if t == "Evo" or t == "Evoluzione" then
-        return 'Evo<span class="hidden-xs">luzione</span>'
+        return 'Evo<span class="sm:hidden">luzione</span>'
     elseif t == "Ricorda" or t == "R" then
         return "Ricorda"
     else

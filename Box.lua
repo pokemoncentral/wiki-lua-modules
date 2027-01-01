@@ -101,18 +101,18 @@ local w = require('Wikilib')
 --]]
 local predefs = {
     thick = {
-        classes = { "roundy-5", "text-center" },
-        styles = { ["padding"] = "0.5ex" },
+        classes = { "roundy", "text-center" },
+        styles = {},
     },
 
     thin = {
-        classes = { "roundy-5", "text-center" },
-        styles = { ["font-size"] = "90%", ["padding"] = "0 0.5ex" },
+        classes = { "roundy", "text-center" },
+        styles = { ["font-size"] = "90%", ["padding"] = "0 var(--space)" },
     },
 
     tiny = {
-        classes = { "roundy-5", "text-center", "text-small" },
-        styles = { ["padding"] = "0 0.3ex" },
+        classes = { "roundy", "text-center", "text-small" },
+        styles = { ["padding"] = "0 var(--space)" },
     },
 }
 
