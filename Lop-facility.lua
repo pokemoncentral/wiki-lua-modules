@@ -161,7 +161,7 @@ local function bagCell(item)
         .. " Sprite Zaino.png|24px|link="
         .. target
         .. "]]"
-        .. '<span class="flex-item-fill" style="padding-left: 0.3em;">[['
+        .. '<span class="flex-item-fill" style="padding-left: var(--space);">[['
         .. target
         .. "|"
         .. item
@@ -175,7 +175,7 @@ Cella del Pokémon: minisprite più nome, come {{MSlist|…|gen=…|bp=md}}.
 --]]
 local function msCell(ndex, name, gen)
     local sprite = ms.staticLua({ ndex = ndex, gen = gen })
-    local inner = '<span class="flex-item-fill " style="padding-left: 0.3em;">[['
+    local inner = '<span class="flex-item-fill " style="padding-left: var(--space);">[['
         .. name
         .. "]]"
     if forms.getlink(ndex) ~= "" then
@@ -241,11 +241,11 @@ local stats = {
 
 local function statCell(value, stat)
     if not truthy(value) then
-        return "—<br>" .. stat.fallback
+        return "<div>—<br>" .. stat.fallback .. "</div>"
     end
-    return '<div class="roundy-5 bg text-auto" style="--bg: '
+    return '<div class="roundy bg text-auto" style="--bg: '
         .. css.color(stat.color, "light")
-        .. "; padding: 0.1em; color: "
+        .. "; color: "
         .. css.color(stat.color, "dark")
         .. ';">'
         .. value
@@ -298,10 +298,9 @@ function p.row(frame)
         if truthy(args[index]) then
             return moveCell(index, typeIndex)
         end
-        return "&#8212;"
+        return "<div>&#8212;</div>"
     end
 
-    local cell = '<div class="width-xl-100 width-md-50 width-xs-100" style="padding: 0.1em;">'
     local lines = {
         '|- class="flex-md flex-row flex-wrap flex-main-center flex-items-center roundy"',
         '| class="width-xl-5 width-md-50" data-sort-value="'
@@ -347,11 +346,11 @@ function p.row(frame)
             .. "[[Mossa|Mosse]]:"
             .. TQ
             .. "</div>",
-        '<div class="flex flex-row flex-wrap flex-items-stretch flex-main-space-between">',
-        cell .. moveCell(4, 5) .. "</div>",
-        cell .. optionalMove(6, 7) .. "</div>",
-        cell .. optionalMove(8, 9) .. "</div>",
-        cell .. optionalMove(10, 11) .. "</div>",
+        '<div class="box-grid" style="--column: max(12rem, 40%);">',
+        moveCell(4, 5),
+        optionalMove(6, 7),
+        optionalMove(8, 9),
+        optionalMove(10, 11),
         "</div>",
         '| class="width-xl-'
             .. (ability and "30" or "40")
@@ -361,12 +360,10 @@ function p.row(frame)
             .. ":"
             .. TQ
             .. "</div>",
-        '<div class="flex-row-center-stretch flex-wrap" style="margin: 0.2em;">',
+        '<div class="box-grid-6 sm:box-grid-3">',
     }
     for _, stat in ipairs(stats) do
-        lines[#lines + 1] = '<div class="width-xl-15 width-xs-33" style="padding: 0.1em;">'
-            .. statCell(args[stat.index], stat)
-            .. "</div>"
+        lines[#lines + 1] = statCell(args[stat.index], stat)
     end
     lines[#lines + 1] = "</div>"
 
