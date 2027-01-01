@@ -54,10 +54,10 @@ local sup = require("Sup-data")
 
 local strings = {
     TMENTRYCELL = [=[|-
-| class="black-text" | ${content} ]=],
+| ${content} ]=],
     TMIMGLINK = [=[<span class="hidden-xs">[[File:${kind} ${tipo} VIII Sprite Zaino.png]]</span>[[${kind}${num}]]]=],
     TMSLASH = [[&nbsp;/&nbsp;]],
-    BREEDENTRY = '|-\n| ${p1}',
+    BREEDENTRY = "|-\n| ${p1}",
     -- EVENTENTRY = '|-\n| ${p1}${p10}',
 }
 

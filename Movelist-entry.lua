@@ -216,7 +216,7 @@ entry.makeBox = function(text, bgcolor, bold, colspan, tt, abbr)
     text = bold and table.concat({ "'''", text, "'''" }) or text
     local cnt = tt and tt ~= "" and links.tt(text, tt) or text
     return txt.interp(entry.strings.CELLBOX, {
-        class = hasColor and "bg-gradient text-auto" or "text-black",
+        class = hasColor and "bg-gradient text-auto" or "",
         bg = hasColor and css.gradient(bgcolor) or "",
         cs = colspan and colspan ~= 1 and ('" colspan="' .. colspan) or "",
         cnt = abbr and table.concat({

@@ -43,7 +43,7 @@ z.tm = function(frame)
     return txt.interp(
         table.concat({
             [=[|-
-| <span class="hidden-xs">[[File:${img} ${tipo} Sprite Zaino.png]]</span>[[${p1}|<span class="text-black">${p1}</span>]]${games}]=],
+| <span class="hidden-xs">[[File:${img} ${tipo} Sprite Zaino.png]]</span>[[${p1}]]${games}]=],
             lib.basicentry(
                 p[8] or "",
                 p[2] or "Azione",

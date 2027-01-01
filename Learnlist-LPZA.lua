@@ -64,7 +64,7 @@ end
 local rightColumns = function(moveData, pokeTypes, relatedTypes, nameNotes)
     return string.interp(
         [=[
-| class="text-black" | ${stab}[[${name}]]${stab}${nameNotes}
+| ${stab}[[${name}]]${stab}${nameNotes}
 | class="height-100" | ${type}
 | class="height-100" | ${category}
 | ${power}
@@ -87,8 +87,8 @@ local levelEntry = function(level, plusLevel, moveName, pokeTypes, relatedTypes)
     return string.interp(
         [=[
 |-
-| class="text-black" | ${level}
-| class="text-black" | ${plusLevel}
+| ${level}
+| ${plusLevel}
 ${rightColumns}]=],
         {
             level = level,
@@ -120,7 +120,7 @@ l.level = function(frame)
 <div>${links}</div>
 </div>
 </div>
-<div style="overflow-x: auto;">
+<div class="table-scroll">
 {| class="std-table pull-center width-xl-100 bg-gradient" style="${bg} margin-top: 0; border-radius: 0;"
 |- class="text-center"
 ! colspan="2" | [[Livello]]
@@ -164,7 +164,7 @@ local tmEntry = function(tm, moveName, isAlphaPlus, pokeTypes, relatedTypes)
     return string.interp(
         [=[
 |-
-| class="text-black" | [[File:MT_${type}_VI_Sprite_Zaino.png]] [[${tm}]]
+| [[File:MT_${type}_VI_Sprite_Zaino.png]] [[${tm}]]
 ${rightColumns}]=],
         {
             tm = tm,
@@ -203,7 +203,7 @@ l.tm = function(frame)
 <div>${links}</div>
 </div>
 </div>
-<div style="overflow-x: auto;">
+<div class="table-scroll">
 {| class="std-table pull-center width-xl-100 bg-gradient" style="${bg} margin-top: 0; border-radius: 0;"
 |- class="text-center"
 ! [[MT]]
@@ -276,7 +276,7 @@ l.event = function(frame)
 <div>${links}</div>
 </div>
 </div>
-<div style="overflow-x: auto;">
+<div class="table-scroll">
 {| class="std-table pull-center width-xl-100 bg-gradient" style="${bg} margin-top: 0; border-radius: 0;"
 |- class="text-center"
 ! Evento

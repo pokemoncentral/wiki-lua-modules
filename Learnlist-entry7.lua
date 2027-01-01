@@ -61,7 +61,7 @@ z.tm = function(frame)
     return txt.interp(
         table.concat({
             [=[|-
-| <span class="hidden-xs">[[File:${img} ${tipo} VI Sprite Zaino.png]]</span>[[${p1}|<span class="text-black">${p1}</span>]]]=],
+| <span class="hidden-xs">[[File:${img} ${tipo} VI Sprite Zaino.png]]</span>[[${p1}]]]=],
             entry(p[4] or "", p[2] or "Purogelo", lib.makeNotes(p[3] or "")),
         }),
         {

@@ -295,7 +295,7 @@ local function header(pars, kind)
 <div>${links}</div>
 </div>
 </div>
-<div style="overflow-x: auto;">
+<div class="table-scroll">
 {| class="std-table pull-center width-xl-100 bg-gradient" style="${bg} margin-top: 0; border-radius: 0;"
 |- class="text-center"
 ${low_row}]=],
@@ -350,7 +350,7 @@ d.levelhLGPE = function(frame)
 <div class="roundy text-center inline-block max-width-xl-100 bg-gradient text-auto" style="${bg} padding: 0;">
 <div class="flex-row-center-around flex-wrap" style="padding: var(--space);"><div class="big-font"><span class="big-font">'''Settima&nbsp;generazione: [[Pokémon: Let's Go, Pikachu! e Let's Go, Eevee!|LGPE]]'''</span></div>
 </div>
-<div style="overflow-x: auto;">
+<div class="table-scroll">
 {| class="std-table pull-center width-xl-100 bg-gradient" style="${bg} margin-top: 0; border-radius: 0;"
 |- class="text-center"
 ! colspan="2" | [[Livello|Lv.]]
@@ -384,7 +384,7 @@ d.levelhLPA = function(frame)
 <div>${links}</div>
 </div>
 </div>
-<div style="overflow-x: auto;">
+<div class="table-scroll">
 {| class="std-table pull-center width-xl-100 bg-gradient" style="${bg} margin-top: 0; border-radius: 0;"
 |- class="text-center"
 ! colspan="2" | [[Livello|Lv.]]
@@ -426,7 +426,7 @@ d.tmhLGPE = function(frame)
 <div class="roundy text-center inline-block max-width-xl-100 bg-gradient text-auto" style="${bg} padding: 0;">
 <div class="flex-row-center-around flex-wrap" style="padding: var(--space);"><div class="big-font"><span class="big-font">'''Settima&nbsp;generazione: [[Pokémon: Let's Go, Pikachu! e Let's Go, Eevee!|LGPE]]'''</span></div>
 </div>
-<div style="overflow-x: auto;">
+<div class="table-scroll">
 {| class="std-table pull-center width-xl-100 bg-gradient" style="${bg} margin-top: 0; border-radius: 0;"
 |- class="text-center"
 ! [[MT]]
@@ -475,7 +475,7 @@ d.tutorhLPA = function(frame)
 <div>${links}</div>
 </div>
 </div>
-<div style="overflow-x: auto;">
+<div class="table-scroll">
 {| class="std-table pull-center width-xl-100 bg-gradient" style="${bg} margin-top: 0; border-radius: 0;"
 |- class="text-center"
 ! colspan = "1" | &nbsp;[[Videogiochi Pokémon|Gioco]]&nbsp;

@@ -370,7 +370,7 @@ lib.basicentry = function(stab, mossa, notes, tipo, pw, acc, pp)
         tipobox = box.boxLua(tipo, tipo, "sconosciuto", "thick")
     end
     return txt.interp(
-        [=[|| class="text-black" | ${stab}${mossa}${stab}${notes}
+        [=[|| ${stab}${mossa}${stab}${notes}
 | style="height: 100%;" | ${tipo}
 | ${pw}
 | ${acc}%
@@ -405,7 +405,7 @@ lib.categoryentry = function(stab, mossa, notes, tipo, cat, pw, acc, pp)
     return txt.interp(
         [=[
 
-| class="text-black" | ${stab}${mossa}${stab}${notes}
+| ${stab}${mossa}${stab}${notes}
 | class="height-full" | ${tipo}
 | class="height-full" | ${cat}
 | ${pw}
@@ -441,7 +441,7 @@ lib.contestentry = function(gara, fash, intr)
             gara = box.boxLua(gara, gara .. " (gara)", gara, { "thick" }),
             fash = lib.concathearts(fash, false),
             intr = intr and table.concat({
-                ' || ',
+                " || ",
                 lib.concathearts(intr, true),
             }) or "",
         }
@@ -562,7 +562,7 @@ lib.tutorgames = function(games)
 				colore del gioco dalla sigla
 			--]]
         local gameData = sig[game[1]][1]
-        local cell = { '|' }
+        local cell = { "|" }
 
         if game[2] == "Yes" then
             if gameData.display[2] then
