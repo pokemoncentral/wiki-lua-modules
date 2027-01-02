@@ -1,6 +1,6 @@
 -- Blocco immagine dell'infobox delle carte del GCC Pocket.
 -- Con una sola immagine restituisce il riquadro singolo, come Template:Infobox/image;
--- con più immagini genera un gruppo di tab (vedi Template:Tabs e MediaWiki:Common.css).
+-- con più immagini genera un gruppo di tab (vedi Template:Tabs e MediaWiki:Styles.css).
 -- Chiamata dal Template:PokémoncardInfobox:
 -- {{#invoke: PokémoncardInfobox/tabs | main | bordercolor = ... | bordercolor2 = ... | size = ... }}
 -- bordercolor e bordercolor2 sono nomi di colori, come "erba gcc".
@@ -160,9 +160,9 @@ tabs.main = function(frame)
         table.insert(
             header,
             table.concat({
-                '<div class="tabs-select ',
+                '<div class="tabs-label ',
                 labelclass,
-                i == 1 and " tabs-select-active" or "",
+                i == 1 and " tabs-label-active" or "",
                 '" data-tab="',
                 id,
                 '"',
@@ -175,8 +175,8 @@ tabs.main = function(frame)
         table.insert(
             content,
             table.concat({
-                '<div class="tabs-tab',
-                i == 1 and " tabs-tab-active" or "",
+                '<div class="tabs-panel',
+                i == 1 and " tabs-panel-active" or "",
                 '" data-tab="',
                 id,
                 '"',
@@ -190,18 +190,12 @@ tabs.main = function(frame)
     -- bordo sfumato solo se i due colori sono diversi (doppio tipo)
     local grad = border and border2 and border2 ~= border
     return box(table.concat({
-        '<div class="tabs tabs-card-labels',
-        grad and " tabs-grad-border" or "",
+        '<div class="tabs tabs-buttons',
+        grad and " tabs-gradient" or "",
         '" style="',
         border and table.concat({ "border-color: ", border, "; " }) or "",
-        grad and table.concat({
-            "--tabs-border-grad: linear-gradient(to right, ",
-            border,
-            ", ",
-            border2,
-            "); ",
-        }) or "",
-        '--tabs-label-border: solid 0.3em; --tabs-label-gap: 0.2em;"><div class="tabs-header">',
+        grad and table.concat({ "--gradient: ", border, ", ", border2, ";" }) or "",
+        '"><div class="tabs-header">',
         table.concat(header),
         '</div><div class="tabs-content text-center">',
         table.concat(content),
