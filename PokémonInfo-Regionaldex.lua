@@ -99,7 +99,13 @@ end
 local STRINGS = {
     base = [=[<div><div class="small-font">'''[[Elenco dei Pokémon secondo il Pokédex ${pref}${reg}|<span class="text-black">${reg}</span>]]'''</div>#${rdex}</div>]=],
     kalos = [=[<div><div class="small-font">'''[[Elenco dei Pokémon secondo i Pokédex di Kalos#Elenco dei Pokémon secondo il Pokédex di Kalos ${reg}|<span class="text-color" style="--text: ${color}">Kalos</span>]]'''</div>#${ttdex}</div>]=],
+    grid = [=[<div class="box-grid-${columns} sm:box-grid-${phoneColumns}">${dexes}</div>]=],
 }
+
+-- Columns that keep the rows as even as possible, `max` at most
+local function evenColumns(count, max)
+    return math.ceil(count / math.ceil(count / max))
+end
 
 --[[
 
@@ -154,14 +160,11 @@ local function dexlist(dexes)
     for k, v in ipairs(store) do
         store[k] = v
     end
-    if #store > 5 then
-        table.insert(
-            store,
-            1 + math.floor(#store / 2),
-            '<div class="width-xl-100"></div>'
-        )
-    end
-    return table.concat(store)
+    return txt.interp(STRINGS.grid, {
+        columns = evenColumns(#store, 5),
+        phoneColumns = evenColumns(#store, 4),
+        dexes = table.concat(store),
+    })
 end
 
 -- Semplicemente cerca tra tutti i dex se si trova il numero di dex
